@@ -1,43 +1,56 @@
 {
-  "date": "2026-12-04",
+  "date": "2026-12-05",
   "metrics": {
     "sources_scanned": 6,
-    "articles_total": 19,
+    "articles_total": 17,
     "high_priority": 2,
     "by_category": {
-      "economy": 9,
-      "foreign_relations": 10
+      "economy": 8,
+      "foreign_relations": 7,
+      "military": 2
     },
-    "updated_at": "2026-12-04T18:32:51.119215Z"
+    "updated_at": "2026-12-05T18:31:34.176638Z"
   },
   "articles": [
     {
-      "headline": "Nvidia CEO faces Senate scrutiny over China AI chip smuggling",
-      "brief": "Nvidia Chief Executive Jensen Huang faced congressional questioning regarding unauthorized export of advanced AI chips to China, alongside separate allegations involving personal security concerns. The incident underscores ongoing US efforts to enforce export controls on semiconductor technology critical to artificial intelligence development, with significant implications for US-China technology competition and supply chain security.",
+      "headline": "U.S.-China AI Competition Reshapes Global Economic Order",
+      "brief": "The United States and China's race for artificial intelligence dominance is restructuring the global economic landscape, leaving other nations concerned about their strategic position. This technological competition is creating geopolitical divisions as countries must navigate alignment with either superpower. The concentration of AI development among two powers risks fragmenting international economic systems and limiting technological access for the broader international community.",
       "category": "economy",
       "severity": "high",
       "sources_used": [
-        "BBC News"
+        "NYT > World News"
       ],
-      "original_link": "https://www.bbc.co.uk/news/articles/cmrrgn7k29wdo?at_medium=RSS&at_campaign=rss",
-      "published": "Fri, 04 Dec 2026 12:41:08 GMT",
-      "raw_source": "BBC News"
+      "original_link": "https://www.nytimes.com/2026/12/05/world/europe/ai-us-china-arms-race-existential.html",
+      "published": "Sat, 05 Dec 2026 05:01:08 +0000",
+      "raw_source": "NYT > World News"
     },
     {
-      "headline": "China investigates Shanghai party chief, fourth Politburo member under probe",
-      "brief": "Chen Jining, Shanghai's Communist Party chief, has come under investigation by Chinese authorities, making him the fourth current Politburo member to face such scrutiny. This pattern of high-level investigations raises questions about potential instability within China's top leadership and possible implications for succession planning under Xi Jinping. The targeting of senior officials suggests ongoing internal power struggles or anti-corruption efforts that could affect China's political stability.",
+      "headline": "North Korean children's camp accused of Russian indoctrination scheme",
+      "brief": "Switzerland has raised concerns about a North Korean seaside facility allegedly being used to indoctrinate children from Russian-occupied Ukrainian territories. The accusation suggests coordination between North Korea and Russia in efforts to reshape the political views of Ukrainian minors. This incident highlights expanding security concerns regarding foreign powers' activities in occupied territories and potential violations of international norms regarding child welfare.",
       "category": "foreign_relations",
       "severity": "high",
       "sources_used": [
         "Radio Free Asia"
       ],
-      "original_link": "https://rfa.org/english/china/2026/11/25/chen-jining-china-investigation-/",
-      "published": "Wed, 25 Nov 2026 17:13:29 +0000",
+      "original_link": "https://rfa.org/english/korea/2026/11/30/north-korea-songdowon-childrens-camp-sanctions/",
+      "published": "Mon, 30 Nov 2026 23:10:11 +0000",
       "raw_source": "Radio Free Asia"
     },
     {
-      "headline": "China Preparing Strategic Shift as US Policy Transition Approaches",
-      "brief": "China is reportedly preparing for potential changes in US-China relations following the Trump administration's anticipated return to office, with expectations of more confrontational US policies. The preparation suggests Beijing may be positioning itself for increased economic and strategic competition rather than the current period of relative d\u00e9tente. This shift has implications for global trade, technology supply chains, and regional stability in Asia.",
+      "headline": "U.S.-China AI Competition Presents Economic and Strategic Risks",
+      "brief": "The article examines the escalating technological competition between the United States and China in artificial intelligence development and its potential economic consequences. The piece emphasizes the significance of establishing frameworks to prevent a destabilizing tech-driven conflict that could impact global markets and innovation. Strategic coordination on AI governance appears critical to mitigating mutual economic and security vulnerabilities.",
+      "category": "economy",
+      "severity": "medium",
+      "sources_used": [
+        "FA RSS"
+      ],
+      "original_link": "https://www.foreignaffairs.com/china/ai-us-china-endgame-tech-catastrophe-sheehan-singer",
+      "published": "Fri, 27 Nov 2026 04:00:00 -0500",
+      "raw_source": "FA RSS"
+    },
+    {
+      "headline": "China Prepares Strategic Posture Shift Amid Expected US Policy Change",
+      "brief": "China is reportedly positioning itself for a more confrontational relationship following potential changes in US administration policy. The shift suggests Beijing anticipates increased trade tensions and strategic competition, with implications for bilateral economic and security arrangements. This repositioning reflects broader concerns about the sustainability of current diplomatic arrangements.",
       "category": "economy",
       "severity": "medium",
       "sources_used": [
@@ -48,116 +61,56 @@
       "raw_source": "FA RSS"
     },
     {
-      "headline": "North Korea and China deepen strategic partnership during state visit",
-      "brief": "North Korean leader Kim Jong Un made his first state visit to China, resulting in pledges for closer bilateral ties between the two nations. The strengthened China-North Korea relationship has significant implications for regional security dynamics and US diplomatic efforts, particularly as Trump seeks to engage with Kim Jong Un. This development underscores Beijing's continued strategic support for Pyongyang amid ongoing US-North Korea tensions.",
+      "headline": "China's Foreign Minister to Discuss US-China Relations at CSIS",
+      "brief": "China's Minister of Foreign Affairs Wang Yi participated in a CSIS Statesmen's Forum webcast in February 2016 to discuss Chinese foreign policy and bilateral US-China relations. The forum provided a platform for high-level dialogue on strategic issues between the two powers during a period of significant regional tensions.",
       "category": "foreign_relations",
       "severity": "medium",
       "sources_used": [
-        "BBC News"
+        "CSIS"
       ],
-      "original_link": "https://www.bbc.co.uk/news/articles/c6j9myvpx1xvo?at_medium=RSS&at_campaign=rss",
-      "published": "Wed, 02 Dec 2026 05:04:02 GMT",
-      "raw_source": "BBC News"
+      "original_link": "https://www.csis.org/events/statesmens-forum-wang-yi-minister-foreign-affairs-prc",
+      "published": "Fri, 19 Feb 2016 22:13:26 +0000",
+      "raw_source": "CSIS"
     },
     {
-      "headline": "Indonesia President Acknowledges Overlapping South China Sea Claims with China",
-      "brief": "Indonesian President Prabowo publicly stated that Indonesia and China have overlapping maritime claims in the South China Sea, marking a notable shift in Jakarta's diplomatic approach to territorial disputes. This statement signals a more direct acknowledgment of contested areas, potentially indicating a recalibration of Indonesia's position on regional maritime sovereignty issues. The statement carries implications for ASEAN cohesion and great power competition in one of the world's most strategically important waterways.",
-      "category": "foreign_relations",
+      "headline": "Kim Jong Un Completes First State Visit to China",
+      "brief": "North Korean leader Kim Jong Un has concluded his first state visit to China, reportedly returning home with heightened geopolitical confidence. The visit signals strengthened bilateral relations between Pyongyang and Beijing, potentially indicating coordinated diplomatic positioning. The timing and outcome suggest North Korea perceives enhanced strategic support from its primary ally.",
+      "category": "military",
       "severity": "medium",
       "sources_used": [
         "The Diplomat"
       ],
-      "original_link": "https://thediplomat.com/2026/12/prabowo-says-that-china-and-indonesia-have-overlapping-claims-in-south-china-sea/",
-      "published": "Fri, 04 Dec 2026 13:52:00 +0900",
+      "original_link": "https://thediplomat.com/2026/12/confident-kims-state-visit-to-china/",
+      "published": "Sat, 05 Dec 2026 06:08:00 +0900",
       "raw_source": "The Diplomat"
     },
     {
-      "headline": "Taiwan's local elections show mixed results for ruling and opposition parties",
-      "brief": "Taiwan's ruling Democratic Progressive Party (DPP) made electoral gains in traditionally opposition-controlled areas, while the opposition Kuomintang (KMT) maintained control of the northern regions with larger populations. The mixed electoral outcomes suggest divided public sentiment on Taiwan's political direction and cross-strait relations with China heading into future national elections.",
+      "headline": "Kim Jong Un travels to China seeking nuclear program support",
+      "brief": "North Korean leader Kim Jong Un is traveling to China to secure Beijing's backing for Pyongyang's nuclear agenda and to strengthen its negotiating position in potential discussions with Washington. The visit underscores China's continued role as North Korea's primary diplomatic and economic patron, and signals Pyongyang's intent to leverage great power competition in pursuit of its strategic objectives.",
       "category": "foreign_relations",
       "severity": "medium",
       "sources_used": [
         "Radio Free Asia"
       ],
-      "original_link": "https://rfa.org/english/china/2026/11/30/taiwan-local-election-mixed-signals-china/",
-      "published": "Mon, 30 Nov 2026 18:45:56 +0000",
+      "original_link": "https://rfa.org/english/korea/2026/11/30/north-korea-kim-jong-un-china-visit/",
+      "published": "Mon, 30 Nov 2026 17:22:17 +0000",
       "raw_source": "Radio Free Asia"
     },
     {
-      "headline": "Kim Jong Un visits China ahead of G20 summit in Miami",
-      "brief": "North Korean leader Kim Jong Un made a rare state visit to China, with the timing and format suggesting urgency before the G20 meeting in Miami. The disclosed nature of the trip and its strategic timing may indicate preparations for renewed diplomatic engagement with the Trump administration. Experts interpret these diplomatic signals as positioning for potential negotiations on the Korean peninsula.",
+      "headline": "China Uses Tourist Cruises to Assert Paracel Islands Sovereignty",
+      "brief": "China is employing civilian tourism to the disputed Paracel Islands as a soft power strategy to reinforce its sovereignty claims in the South China Sea. This initiative occurs amid Vietnam's diplomatic overtures toward improved relations with China, potentially affecting regional maritime disputes. The move represents China's non-military approach to consolidating territorial assertions in contested waters.",
       "category": "foreign_relations",
       "severity": "medium",
       "sources_used": [
         "Radio Free Asia"
       ],
-      "original_link": "https://rfa.org/english/korea/2026/12/02/north-korea-china-xi-kim-jong-un-state-visit/",
-      "published": "Wed, 02 Dec 2026 05:02:07 +0000",
+      "original_link": "https://rfa.org/english/vietnam/2026/11/25/vietnam-china-paracels-south-china-sea/",
+      "published": "Wed, 25 Nov 2026 08:07:22 +0000",
       "raw_source": "Radio Free Asia"
     },
     {
-      "headline": "US, Philippines Strengthen Supply Chain Resilience Through Strategic Agreement",
-      "brief": "The United States and Philippines signed a five-year Economic Prosperity and Resilience Strategic Objective Agreement aimed at bolstering critical infrastructure and supply chains. The accord represents part of a broader U.S. strategy to reduce dependence on China-centered supply chains, potentially reshaping regional economic relationships and diversifying sourcing networks.",
-      "category": "economy",
-      "severity": "medium",
-      "sources_used": [
-        "The Diplomat"
-      ],
-      "original_link": "https://thediplomat.com/2026/12/us-philippines-sign-5-year-agreement-to-bolster-critical-infrastructure-supply-chains/",
-      "published": "Fri, 04 Dec 2026 08:59:00 +0900",
-      "raw_source": "The Diplomat"
-    },
-    {
-      "headline": "China-Japan Bilateral Relations May Stabilize Following APEC Summit",
-      "brief": "A diplomatic encounter between China and Japan at the recent Shenzhen APEC summit, though described as chilly, may provide an opportunity for the two nations to pursue stabilization of their bilateral relationship. The significance lies in the potential for diplomatic engagement to address ongoing tensions and establish a foundation for improved relations between two major Asia-Pacific powers.",
-      "category": "foreign_relations",
-      "severity": "medium",
-      "sources_used": [
-        "The Diplomat"
-      ],
-      "original_link": "https://thediplomat.com/2026/12/can-china-and-japan-reset-relations-after-the-shenzhen-apec-summit/",
-      "published": "Fri, 04 Dec 2026 23:08:00 +0900",
-      "raw_source": "The Diplomat"
-    },
-    {
-      "headline": "Yuan Borrowing Growth Insufficient for Global Currency Status",
-      "brief": "Foreign entities are increasingly borrowing in yuan, yet the currency has failed to gain corresponding traction among international investors, limiting its trajectory toward reserve currency status. This divergence between borrowing demand and investor adoption suggests structural barriers to yuan internationalization. The gap indicates China's currency remains constrained in achieving the liquidity and acceptance necessary for broader global financial dominance.",
-      "category": "economy",
-      "severity": "medium",
-      "sources_used": [
-        "The Diplomat"
-      ],
-      "original_link": "https://thediplomat.com/2026/12/the-yuans-borrowing-boom-alone-wont-make-it-a-global-currency/",
-      "published": "Sat, 05 Dec 2026 00:27:00 +0900",
-      "raw_source": "The Diplomat"
-    },
-    {
-      "headline": "China Cracks Down on Blood Smuggling Ring Conducting Overseas Fetal Tests",
-      "brief": "Chinese customs authorities dismantled a smuggling operation transporting blood samples abroad for fetal sex determination testing. The crackdown reportedly aims to prevent genetic screening practices that circumvent domestic restrictions, though the stated security rationale suggests broader state control concerns. This enforcement action reflects ongoing tensions between demographic policies and international medical practices.",
-      "category": "foreign_relations",
-      "severity": "medium",
-      "sources_used": [
-        "The Diplomat"
-      ],
-      "original_link": "https://thediplomat.com/2026/12/from-sex-selection-to-state-security-chinas-blood-smuggling-crackdown/",
-      "published": "Sat, 05 Dec 2026 00:09:00 +0900",
-      "raw_source": "The Diplomat"
-    },
-    {
-      "headline": "International Private Equity Retreats from China-Only Investment Funds",
-      "brief": "International investors, particularly US dollar-denominated fund managers, have significantly reduced their focus on China-exclusive private equity investments, prompting a strategic shift toward diversified Asia-Pacific portfolios under a \"China+1\" approach. This capital reallocation reflects diminished investor confidence in China-focused opportunities and signals a potential reduction in foreign direct investment flowing into Chinese markets. The trend has broader implications for China's access to international capital and regional investment patterns across Asia.",
-      "category": "economy",
-      "severity": "medium",
-      "sources_used": [
-        "Banking & Finance - South China Morning Post"
-      ],
-      "original_link": "https://www.scmp.com/business/banking-finance/article/3376519/near-total-retreat-international-private-equity-has-little-interest-china-only-funds",
-      "published": "Wed, 02 Dec 2026 07:00:12 +0000",
-      "raw_source": "Banking & Finance - South China Morning Post"
-    },
-    {
-      "headline": "US-China rhetoric diverges from business community experiences in China",
-      "brief": "Washington and Beijing are engaged in competing narratives regarding business risks in China, with the US government recently warning American companies of growing legal and regulatory dangers while Beijing contests these claims. However, experts note a significant disconnect between governmental rhetoric and the actual on-the-ground experiences reported by companies operating in China, creating uncertainty for business decision-makers caught between conflicting official positions.",
+      "headline": "US-China Business Rhetoric Diverges From Companies' Ground Reality",
+      "brief": "The US and China are engaged in competing narratives over business risks in China, with the US warning American companies of increased legal and regulatory dangers while Beijing contests these claims. A significant disconnect exists between government rhetoric and the actual experiences of businesses operating on the ground, suggesting corporate operations may be more stable than official government warnings indicate. This divergence complicates policy decisions and investment strategies for multinational corporations navigating US-China tensions.",
       "category": "economy",
       "severity": "medium",
       "sources_used": [
@@ -168,75 +121,99 @@
       "raw_source": "Banking & Finance - South China Morning Post"
     },
     {
-      "headline": "Citigroup expands Shanghai securities operations with 40 new hires",
-      "brief": "Citigroup is establishing a wholly owned securities unit in Shanghai and hiring approximately 40 employees following regulatory approval in October, becoming the seventh foreign bank to receive such authorization. This expansion reflects China's ongoing financial liberalization and Citigroup's strategic commitment to deepening operations in the world's second-largest stock market. The move signals both foreign investor confidence in Chinese financial sector reforms and intensifying competition among international banks for market share in China's securities industry.",
+      "headline": "Southeast Asia Faces Strategic Challenges Amid U.S.-China Competition",
+      "brief": "Southeast Asian nations are navigating increasingly complex geopolitical dynamics as U.S.-China relations shift, requiring revised regional strategies to manage great power competition. The region's economic and security interests depend on adapting to potential U.S.-China d\u00e9tente while maintaining strategic autonomy. Southeast Asian states must develop new approaches to protect their interests amid this evolving bilateral relationship.",
       "category": "economy",
       "severity": "medium",
       "sources_used": [
-        "Banking & Finance - South China Morning Post"
+        "FA RSS"
       ],
-      "original_link": "https://www.scmp.com/business/banking-finance/article/3376392/citi-hire-40-shanghai-after-winning-approval-wholly-owned-securities-unit",
-      "published": "Tue, 01 Dec 2026 07:00:15 +0000",
-      "raw_source": "Banking & Finance - South China Morning Post"
+      "original_link": "https://www.foreignaffairs.com/southeast-asia/southeast-asia-stuck-g-2",
+      "published": "Fri, 04 Dec 2026 04:00:00 -0500",
+      "raw_source": "FA RSS"
     },
     {
-      "headline": "China proposes regulatory framework for human-robot relationships",
-      "brief": "China is developing rules to regulate emotional relationships between humans and robots, aiming to prevent excessive attachment to artificial companions. The regulations reflect growing concerns about the societal implications of increasingly sophisticated robotics and AI technologies. This move signals China's intent to shape emerging technology governance as robotics and AI sectors expand economically.",
+      "headline": "China Advances Internet Sovereignty as Global Governance Model",
+      "brief": "China is promoting \"Internet sovereignty\" as a key governing concept for the global Internet, representing a shift toward national control over digital infrastructure and content. This initiative has significant implications for international cyberspace governance, data flows, and the balance between national security concerns and open internet principles. The concept prioritizes state authority over Internet operations, contrasting with traditional models emphasizing interconnectivity and reduced governmental barriers.",
+      "category": "foreign_relations",
+      "severity": "medium",
+      "sources_used": [
+        "CSIS"
+      ],
+      "original_link": "https://www.csis.org/events/china-reality-check-chinas-internet-sovereignty-initiative-origins-and-consequences",
+      "published": "Tue, 16 Feb 2016 16:49:43 +0000",
+      "raw_source": "CSIS"
+    },
+    {
+      "headline": "Australian Security Concerns About China Persist Despite US Reassessment",
+      "brief": "Recent survey data from UTS:ACRI indicates that Australian reassessment of U.S. policy has not diminished security concerns regarding China. This suggests Australia maintains elevated threat perception toward China independent of shifts in U.S. positioning. The finding reflects persistent regional security anxieties despite diplomatic developments.",
+      "category": "military",
+      "severity": "medium",
+      "sources_used": [
+        "The Diplomat"
+      ],
+      "original_link": "https://thediplomat.com/2026/12/what-australians-think-about-china-and-the-us/",
+      "published": "Sat, 05 Dec 2026 03:03:00 +0900",
+      "raw_source": "The Diplomat"
+    },
+    {
+      "headline": "China, Japan seek diplomatic reset following APEC summit meeting",
+      "brief": "China and Japan held a diplomatic encounter at the Shenzhen APEC summit that, despite its cool nature, may provide an opportunity to stabilize bilateral relations. The meeting suggests both nations are exploring pathways toward improved engagement despite ongoing tensions. This development could have significant implications for regional stability and economic cooperation in the Asia-Pacific.",
+      "category": "foreign_relations",
+      "severity": "medium",
+      "sources_used": [
+        "The Diplomat"
+      ],
+      "original_link": "https://thediplomat.com/2026/12/can-china-and-japan-reset-relations-after-the-shenzhen-apec-summit/",
+      "published": "Fri, 04 Dec 2026 23:08:00 +0900",
+      "raw_source": "The Diplomat"
+    },
+    {
+      "headline": "US and Philippines Sign Five-Year Strategic Infrastructure Agreement",
+      "brief": "The United States and Philippines have signed the Economic Prosperity and Resilience Strategic Objective Agreement to strengthen critical infrastructure and supply chains. The pact is part of broader US efforts to reduce dependence on China-centered supply chains, signaling strategic diversification in the Indo-Pacific region. This agreement reflects Washington's intent to build alternative economic partnerships to mitigate vulnerabilities in supply chain dependencies.",
       "category": "economy",
       "severity": "medium",
       "sources_used": [
-        "BBC News"
+        "The Diplomat"
       ],
-      "original_link": "https://www.bbc.co.uk/news/articles/ckpdwyxg0nn7o?at_medium=RSS&at_campaign=rss",
-      "published": "Thu, 03 Dec 2026 18:53:03 GMT",
-      "raw_source": "BBC News"
+      "original_link": "https://thediplomat.com/2026/12/us-philippines-sign-5-year-agreement-to-bolster-critical-infrastructure-supply-chains/",
+      "published": "Fri, 04 Dec 2026 08:59:00 +0900",
+      "raw_source": "The Diplomat"
     },
     {
-      "headline": "Hong Kong activist Joshua Wong appeals 10-year national security sentence",
-      "brief": "Hong Kong activist Joshua Wong has appealed his 10-year prison sentence for collusion with foreign forces related to his advocacy for sanctions following 2019 protests. The appeal challenges convictions under national security legislation, with Wong not expected for release until November 2036. The case reflects ongoing tensions between Hong Kong's national security enforcement and international concerns over civil liberties.",
-      "category": "foreign_relations",
-      "severity": "medium",
-      "sources_used": [
-        "Hong Kong - South China Morning Post"
-      ],
-      "original_link": "https://www.scmp.com/news/hong-kong/law-and-crime/article/3376845/hong-kong-activist-joshua-wong-appeals-against-10-year-collusion-sentence",
-      "published": "Fri, 04 Dec 2026 07:34:56 +0000",
-      "raw_source": "Hong Kong - South China Morning Post"
-    },
-    {
-      "headline": "Beijing liaison office emphasizes security vigilance for Hong Kong's five-year plan",
-      "brief": "Beijing's liaison office director Zhou Ji has called for heightened security vigilance against national security threats while urging Hong Kong's government to build unified societal support for the city's inaugural five-year development plan. The directive reflects Beijing's prioritization of political stability and economic coordination in Hong Kong as it implements its strategic vision for the territory.",
-      "category": "foreign_relations",
-      "severity": "medium",
-      "sources_used": [
-        "Hong Kong - South China Morning Post"
-      ],
-      "original_link": "https://www.scmp.com/news/hong-kong/politics/article/3376800/hong-kongs-5-year-plan-shows-autonomy-under-constitution-justice-chief-says",
-      "published": "Fri, 04 Dec 2026 03:44:13 +0000",
-      "raw_source": "Hong Kong - South China Morning Post"
-    },
-    {
-      "headline": "Hong Kong and Chinese migrants participate in Taiwan democratic elections",
-      "brief": "New immigrants from Hong Kong and mainland China are actively engaging in Taiwan's electoral process, including voting and campaign participation. This represents a stark contrast to political freedoms unavailable in their home territories. The phenomenon underscores Taiwan's appeal as a democratic alternative and may influence cross-strait perceptions of governance models.",
+      "headline": "Taiwan's local elections show fragmented political support",
+      "brief": "Taiwan's ruling Democratic Progressive Party gained ground in traditionally opposition-controlled areas, while the opposition Kuomintang maintained control of the densely populated north. The mixed electoral results suggest public opinion remains divided on cross-strait China policy, with potential implications for Taiwan's political trajectory and future engagement with Beijing.",
       "category": "foreign_relations",
       "severity": "medium",
       "sources_used": [
         "Radio Free Asia"
       ],
-      "original_link": "https://rfa.org/english/china/2026/11/28/taiwan-elections-hongkongers-vote/",
-      "published": "Sat, 28 Nov 2026 01:29:07 +0000",
+      "original_link": "https://rfa.org/english/china/2026/11/30/taiwan-local-election-mixed-signals-china/",
+      "published": "Mon, 30 Nov 2026 18:45:56 +0000",
       "raw_source": "Radio Free Asia"
     },
     {
-      "headline": "Chinese firms' global expansion seen boosting Hong Kong business opportunities",
-      "brief": "A CPA Australia survey of Hong Kong finance professionals indicates that mainland Chinese enterprises' continued international expansion is expected to create significant new business opportunities in Hong Kong. Nearly half of the 291 respondents surveyed between October-November reported optimism that this trend would generate \"large\" or \"very large\" opportunities, suggesting potential improvement in investor sentiment. This reflects growing confidence in Hong Kong's role as a financial hub supporting Chinese corporate globalization efforts.",
+      "headline": "China's State Intervention Limits Stock Losses Amid Weak Earnings",
+      "brief": "China's government support through state-backed buying can cushion stock market declines but cannot address underlying weakness in corporate earnings, according to Fidelity International analysts. The state intervention functions as downside protection rather than a driver of market gains, suggesting limited effectiveness without improvement in fundamental business performance. This indicates persistent structural challenges in China's equity markets despite policy support.",
       "category": "economy",
       "severity": "medium",
       "sources_used": [
         "Banking & Finance - South China Morning Post"
       ],
-      "original_link": "https://www.scmp.com/business/china-business/article/3376421/mainland-chinese-firms-boost-business-lift-sentiment-hong-kong-australian-survey-says",
-      "published": "Tue, 01 Dec 2026 11:00:11 +0000",
+      "original_link": "https://www.scmp.com/business/banking-finance/article/3376687/chinas-national-team-buying-limits-stock-losses-wont-reverse-weak-earnings-fidelity",
+      "published": "Thu, 03 Dec 2026 07:00:15 +0000",
+      "raw_source": "Banking & Finance - South China Morning Post"
+    },
+    {
+      "headline": "Hong Kong regulators address major insurance data breaches amid cyberattacks",
+      "brief": "Hong Kong's financial regulators have issued a joint warning following significant data breaches affecting at least seven major insurance firms in the city. Officials are urging the public and banks to adopt a 'zero-trust' security mindset to mitigate risks from potential fraud and scams resulting from the compromised personal data.",
+      "category": "economy",
+      "severity": "medium",
+      "sources_used": [
+        "Banking & Finance - South China Morning Post"
+      ],
+      "original_link": "https://www.scmp.com/business/banking-finance/article/3376605/hong-kong-urges-public-adopt-zero-trust-mindset-after-huge-personal-data-leak",
+      "published": "Wed, 02 Dec 2026 11:43:07 +0000",
       "raw_source": "Banking & Finance - South China Morning Post"
     }
   ],
@@ -256,52 +233,52 @@
     {
       "country": "United States",
       "status": "Tense",
-      "summary": "China-US relations remain strained over trade, technology competition, Taiwan, and strategic rivalry in the Indo-Pacific."
+      "summary": "China-US relations remain strained due to trade tensions, technology competition, geopolitical rivalry, and disagreements over Taiwan and human rights."
     },
     {
       "country": "Russia",
       "status": "Cooperative",
-      "summary": "China and Russia maintain a strategic partnership with deepening military, energy, and diplomatic cooperation, though with implicit limits."
+      "summary": "China and Russia maintain a strategic partnership with deepening military, energy, and diplomatic cooperation, though China preserves strategic autonomy."
     },
     {
       "country": "European Union",
       "status": "Neutral",
-      "summary": "EU-China relations involve significant trade and investment alongside growing concerns about competition, human rights, and strategic autonomy."
+      "summary": "EU-China relations are mixed, balancing economic interdependence with growing concerns over trade practices, security, and human rights issues."
     },
     {
       "country": "Taiwan",
       "status": "Hostile",
-      "summary": "China considers Taiwan a breakaway province and maintains military pressure while rejecting its democratic government's legitimacy."
+      "summary": "China views Taiwan as a breakaway province and has intensified military pressure, diplomatic isolation efforts, and coercive measures against the island."
     },
     {
       "country": "Japan",
       "status": "Tense",
-      "summary": "Japan-China relations are marked by historical grievances, territorial disputes over the Senkaku Islands, and strategic competition in East Asia."
+      "summary": "China-Japan relations are strained by historical grievances, territorial disputes over the Senkaku Islands, and strategic competition in the region."
     },
     {
       "country": "India",
       "status": "Tense",
-      "summary": "China-India relations are strained due to border disputes in Ladakh and broader strategic rivalry over regional influence in Asia."
+      "summary": "China-India relations are marked by border disputes, military tensions, and strategic competition despite efforts at dialogue and economic engagement."
     },
     {
       "country": "Saudi Arabia",
       "status": "Cooperative",
-      "summary": "China and Saudi Arabia maintain pragmatic economic and energy ties, with China being a major oil importer from the kingdom."
+      "summary": "China and Saudi Arabia maintain pragmatic economic and strategic ties, particularly in energy trade and regional security cooperation."
     },
     {
       "country": "Philippines",
-      "status": "Tense",
-      "summary": "China-Philippines relations fluctuate between cooperation and tension over South China Sea territorial claims and fishing rights disputes."
+      "status": "Neutral",
+      "summary": "China-Philippines relations fluctuate between cooperation and tension due to South China Sea disputes balanced against economic and security interests."
     },
     {
       "country": "Brazil",
-      "status": "Neutral",
-      "summary": "China-Brazil relations are primarily economic with significant trade in commodities, though with some diplomatic friction over governance issues."
+      "status": "Cooperative",
+      "summary": "China and Brazil maintain substantial trade and investment ties with generally pragmatic diplomatic relations despite occasional differences on global issues."
     },
     {
       "country": "Australia",
       "status": "Tense",
-      "summary": "Australia-China relations remain strained following Australian calls for COVID-19 investigations and security concerns, with China imposing trade restrictions."
+      "summary": "China-Australia relations have improved from previous lows but remain cautious, with ongoing concerns over security, trade, and regional strategic competition."
     }
   ]
 }
