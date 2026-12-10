@@ -1,80 +1,80 @@
 {
-  "date": "2026-12-08",
+  "date": "2026-12-10",
   "metrics": {
-    "sources_scanned": 6,
-    "articles_total": 20,
+    "sources_scanned": 7,
+    "articles_total": 16,
     "high_priority": 4,
     "by_category": {
       "economy": 6,
-      "foreign_relations": 13,
-      "military": 1
+      "military": 3,
+      "foreign_relations": 7
     },
-    "updated_at": "2026-12-08T21:39:07.539753Z"
+    "updated_at": "2026-12-10T00:27:20.032016Z"
   },
   "articles": [
     {
-      "headline": "Megaspeed executive charged with diverting billions in Nvidia chips to China",
-      "brief": "A Megaspeed executive has been charged in connection with allegations of diverting high-value Nvidia chips to China, undermining U.S. export controls on advanced semiconductor technology. The case highlights vulnerabilities in supply chain oversight for critical computing components and raises concerns about circumvention of restrictions on sensitive technology transfers to China.",
-      "category": "economy",
-      "severity": "high",
-      "sources_used": [
-        "BBC News"
-      ],
-      "original_link": "https://www.bbc.co.uk/news/articles/cm3wg2131z7yo?at_medium=RSS&at_campaign=rss",
-      "published": "Tue, 08 Dec 2026 18:58:15 GMT",
-      "raw_source": "BBC News"
-    },
-    {
-      "headline": "China sentences ethnic Kazakh author to 7.5 years without explanation",
-      "brief": "Chinese authorities have imprisoned award-winning Xinjiang writer Zhengis Reskhan for 7.5 years without publicly disclosing charges or reasons, while his son has fled to seek asylum in Norway. The case reflects ongoing concerns about intellectual freedom and arbitrary detention of ethnic minorities in China, potentially complicating diplomatic relations with Western nations and international human rights organizations.",
-      "category": "foreign_relations",
-      "severity": "high",
-      "sources_used": [
-        "Radio Free Asia"
-      ],
-      "original_link": "https://rfa.org/english/china/2026/12/08/china-xinjiang-zhengis-reskhan-sentence/",
-      "published": "Tue, 08 Dec 2026 16:56:04 +0000",
-      "raw_source": "Radio Free Asia"
-    },
-    {
-      "headline": "Australian man arrested for alleged Chinese intelligence collection",
-      "brief": "Australian authorities arrested a 40-year-old Sydney resident suspected of collecting intelligence on Hong Kong activists, religious leaders, and Australian officials for China's spy agency. The case demonstrates China's continued efforts to conduct espionage in Five Eyes allied nations and highlights vulnerabilities in counterintelligence operations against foreign intelligence services.",
-      "category": "foreign_relations",
-      "severity": "high",
-      "sources_used": [
-        "NYT > World News"
-      ],
-      "original_link": "https://www.nytimes.com/2026/12/07/world/asia/australia-china-spy-arrest.html",
-      "published": "Tue, 08 Dec 2026 08:37:19 +0000",
-      "raw_source": "NYT > World News"
-    },
-    {
-      "headline": "Chinese State Actors Embedded in Private Tech Giants' Corporate Structures",
-      "brief": "Private Chinese technology companies maintain extensive ownership ties to state actors at middle-tier corporate levels, creating indirect government influence over the sector. This structural arrangement exploits gaps in U.S. export controls designed to monitor state-owned enterprises, potentially enabling Beijing to access restricted technologies through nominally private entities. The arrangement has significant implications for U.S. technology security policy and AI development oversight.",
+      "headline": "China Demonstrates On-Orbit Anti-Satellite Weapon Capability",
+      "brief": "China has tested an on-orbit kinetic anti-satellite system, representing an escalation from its previous ground-based ASAT capabilities. This development indicates China's advancement in space warfare technology and ability to conduct satellite destruction missions directly from orbit. The shift to orbital systems reduces warning time and increases the operational flexibility of China's anti-satellite arsenal.",
       "category": "military",
       "severity": "high",
       "sources_used": [
         "The Diplomat"
       ],
-      "original_link": "https://thediplomat.com/2026/12/beijing-is-woven-into-chinas-ai-ecosystem-even-without-state-ownership/",
-      "published": "Tue, 08 Dec 2026 22:47:00 +0900",
+      "original_link": "https://thediplomat.com/2026/12/chinas-test-an-escalation-in-space-weaponization/",
+      "published": "Wed, 09 Dec 2026 22:56:00 +0900",
       "raw_source": "The Diplomat"
     },
     {
-      "headline": "Nvidia's Non-Public China Agreement Disclosed to Congress",
-      "brief": "Nvidia's general counsel testified before Congress regarding undisclosed terms the company agreed to when acquiring an Israeli firm, raising questions about compliance with U.S. export restrictions on China. The revelation of non-public agreements suggests potential regulatory scrutiny over how major technology firms navigate restrictions on selling advanced semiconductors to Chinese entities. This development highlights ongoing tension between U.S. national security interests and technology companies' commercial operations.",
+      "headline": "China investigates Shanghai party chief amid leadership uncertainty",
+      "brief": "Chen Jining, Shanghai's party chief, is under investigation, marking the fourth current Politburo member subject to scrutiny. The investigation raises questions about potential instability within China's top leadership and succession planning under Xi Jinping. This pattern of investigations suggests significant internal political tensions at the highest levels of the Communist Party.",
+      "category": "foreign_relations",
+      "severity": "high",
+      "sources_used": [
+        "Radio Free Asia"
+      ],
+      "original_link": "https://rfa.org/english/china/2026/11/25/chen-jining-china-investigation-/",
+      "published": "Wed, 25 Nov 2026 17:13:29 +0000",
+      "raw_source": "Radio Free Asia"
+    },
+    {
+      "headline": "US Technology Restrictions Constrain China's AI Development",
+      "brief": "China's artificial intelligence sector faces mounting pressure from US-imposed technological restrictions affecting multiple operational domains. The constraints on AI development could have significant implications for China's military modernization efforts and technological competitiveness.",
+      "category": "military",
+      "severity": "high",
+      "sources_used": [
+        "The Diplomat"
+      ],
+      "original_link": "https://thediplomat.com/2026/12/chinas-ai-development-hits-a-critical-crossroads/",
+      "published": "Wed, 09 Dec 2026 22:40:00 +0900",
+      "raw_source": "The Diplomat"
+    },
+    {
+      "headline": "Indonesian Papua experiences deadliest riots in over decade",
+      "brief": "At least 64 people have been killed and over 11,000 displaced following an attack on students in Indonesian Papua, marking the region's deadliest unrest in more than ten years. The scale of casualties and displacement reflects significant instability in the province and raises concerns about security force capacity and underlying tensions. This incident underscores persistent challenges to civil order in Indonesia's easternmost region.",
+      "category": "foreign_relations",
+      "severity": "high",
+      "sources_used": [
+        "BBC News"
+      ],
+      "original_link": "https://www.bbc.co.uk/news/articles/cmx2xl14p1kpo?at_medium=RSS&at_campaign=rss",
+      "published": "Wed, 09 Dec 2026 07:50:31 GMT",
+      "raw_source": "BBC News"
+    },
+    {
+      "headline": "Nvidia CEO salary cut to $1 amid China espionage investigation",
+      "brief": "Nvidia has reduced CEO Jensen Huang's compensation to $1 and faces potential regulatory fines following an alleged China-related spy scandal. The investigations into Nvidia's operations represent significant compliance and reputational risks for the company, with potential implications for U.S.-China technology relations and semiconductor industry oversight.",
       "category": "economy",
       "severity": "medium",
       "sources_used": [
         "BBC News"
       ],
-      "original_link": "https://www.bbc.co.uk/news/articles/cqpv9xw7dg8zo?at_medium=RSS&at_campaign=rss",
-      "published": "Tue, 08 Dec 2026 10:17:17 GMT",
+      "original_link": "https://www.bbc.co.uk/news/articles/cw62pd2vdv0go?at_medium=RSS&at_campaign=rss",
+      "published": "Wed, 09 Dec 2026 23:48:03 GMT",
       "raw_source": "BBC News"
     },
     {
-      "headline": "Kim Jong Un visits China as Trump engagement prospects emerge",
-      "brief": "North Korean leader Kim Jong Un made a rare state visit to China, with experts indicating the timing and format suggest urgency ahead of the G20 summit in Miami. The visit signals potential diplomatic engagement between North Korea and the Trump administration. The strategic disclosure of the trip and its proximity to international forums suggest coordinated diplomatic positioning by Beijing and Pyongyang.",
+      "headline": "Kim Jong Un visits China ahead of G20 summit in Miami",
+      "brief": "North Korean leader Kim Jong Un made a rare state visit to China with advance notice, signaling potential diplomatic momentum. Experts assess the timing and public disclosure suggest urgency regarding renewed negotiations with the Trump administration ahead of the G20 meeting in Miami.",
       "category": "foreign_relations",
       "severity": "medium",
       "sources_used": [
@@ -85,8 +85,8 @@
       "raw_source": "Radio Free Asia"
     },
     {
-      "headline": "Kim Jong Un Expected to Visit China Amid Nuclear Negotiations",
-      "brief": "North Korean leader Kim Jong Un is reportedly planning another trip to China to secure Beijing's support for Pyongyang's nuclear program and potentially strengthen its negotiating position with the United States. The visit underscores North Korea's strategic dependence on Chinese backing as it pursues its nuclear agenda and engages in potential diplomatic talks with Washington. This development highlights the continuing triangular dynamic between Beijing, Pyongyang, and Washington over Korean peninsula security issues.",
+      "headline": "North Korean Leader Kim Jong Un to Visit China",
+      "brief": "North Korea's Kim Jong Un is reportedly planning another visit to China, seeking Beijing's diplomatic and economic support for Pyongyang's nuclear program. The visit aims to strengthen China's backing of North Korea's nuclear agenda and potentially enhance Pyongyang's negotiating position in future discussions with the United States. This development underscores China's continued role as North Korea's primary strategic ally and economic lifeline.",
       "category": "foreign_relations",
       "severity": "medium",
       "sources_used": [
@@ -97,160 +97,112 @@
       "raw_source": "Radio Free Asia"
     },
     {
-      "headline": "China Uses Patriotic Tourism to Assert Paracel Islands Sovereignty",
-      "brief": "China is employing civilian cruise tourism to the disputed Paracel Islands as a soft power strategy to reinforce its territorial claims in the South China Sea. This initiative occurs amid Vietnam's diplomatic overtures toward improved relations with China, potentially reducing resistance to China's sovereignty assertions in the region. The approach represents a shift toward civilian-led sovereignty demonstrations rather than military posturing.",
-      "category": "foreign_relations",
+      "headline": "Chinese state-sponsored cyber activities pose obstacles to US-China AI cooperation",
+      "brief": "Beijing's engagement in cyber espionage and hiring of private hackers creates significant friction in potential artificial intelligence collaboration with the United States. This dynamic undermines trust necessary for meaningful technological partnership and complicates bilateral negotiations on AI governance and development. The persistence of these activities suggests structural barriers to cooperation that extend beyond official diplomatic channels.",
+      "category": "economy",
       "severity": "medium",
       "sources_used": [
-        "Radio Free Asia"
+        "FA RSS"
       ],
-      "original_link": "https://rfa.org/english/vietnam/2026/11/25/vietnam-china-paracels-south-china-sea/",
-      "published": "Wed, 25 Nov 2026 08:07:22 +0000",
-      "raw_source": "Radio Free Asia"
+      "original_link": "https://www.foreignaffairs.com/china/chinas-hidden-cyber-risk",
+      "published": "Wed, 09 Dec 2026 04:00:00 -0500",
+      "raw_source": "FA RSS"
     },
     {
-      "headline": "Taiwan's local elections show divided voter preferences across regions",
-      "brief": "Taiwan's ruling Democratic Progressive Party gained ground in traditionally opposition-controlled areas, while the opposition Kuomintang maintained control of the densely populated northern regions. The mixed electoral results suggest Taiwan's electorate remains fragmented on key political issues, with implications for cross-strait relations and Taiwan's future political direction.",
-      "category": "foreign_relations",
-      "severity": "medium",
-      "sources_used": [
-        "Radio Free Asia"
-      ],
-      "original_link": "https://rfa.org/english/china/2026/11/30/taiwan-local-election-mixed-signals-china/",
-      "published": "Mon, 30 Nov 2026 18:45:56 +0000",
-      "raw_source": "Radio Free Asia"
-    },
-    {
-      "headline": "Taiwan's KMT Reassesses Political Strategy Ahead of 2028 Elections",
-      "brief": "Taiwan's opposition KMT party is reconsidering its approach to achieving electoral victory in 2028, moving away from political accommodation with the Chinese Communist Party. The strategic shift suggests the KMT recognizes that traditional diplomatic formulas may be insufficient for capturing power, potentially indicating evolving cross-strait political dynamics ahead of Taiwan's next presidential election.",
-      "category": "foreign_relations",
-      "severity": "medium",
-      "sources_used": [
-        "The Diplomat"
-      ],
-      "original_link": "https://thediplomat.com/2026/12/rethinking-taiwans-opposition-strategy-for-2028/",
-      "published": "Tue, 08 Dec 2026 22:27:00 +0900",
-      "raw_source": "The Diplomat"
-    },
-    {
-      "headline": "Chinese Academic Proposes South China Sea Fisheries Deal with Philippines",
-      "brief": "A prominent Chinese professor has proposed a fisheries agreement with Manila regarding the South China Sea, triggering backlash from Chinese social media users who have labeled him a \"traitor.\" The proposal suggests willingness to negotiate disputed maritime resources, potentially indicating divisions within China on South China Sea policy. This domestic controversy underscores tensions between resource-sharing pragmatism and nationalist positions on territorial claims.",
-      "category": "foreign_relations",
-      "severity": "medium",
-      "sources_used": [
-        "The Diplomat"
-      ],
-      "original_link": "https://thediplomat.com/2026/12/chinese-professor-stirs-up-a-storm-with-south-china-sea-proposal/",
-      "published": "Tue, 08 Dec 2026 03:05:00 +0900",
-      "raw_source": "The Diplomat"
-    },
-    {
-      "headline": "Australian accountant arrested on suspected Chinese espionage charges",
-      "brief": "Australian police have arrested an accountant accused of conducting intelligence activities for China, specifically hiring a private investigator to gather information on a Hong Kong activist. The case highlights concerns about foreign intelligence operations targeting activists within Five Eyes allied nations and suggests potential coordination between state and private actors in espionage activities.",
-      "category": "foreign_relations",
-      "severity": "medium",
-      "sources_used": [
-        "BBC News"
-      ],
-      "original_link": "https://www.bbc.co.uk/news/articles/c6qx5ln2prvno?at_medium=RSS&at_campaign=rss",
-      "published": "Tue, 08 Dec 2026 05:53:01 GMT",
-      "raw_source": "BBC News"
-    },
-    {
-      "headline": "Polish PM Engages Beijing on Ukraine War and Trade Issues",
-      "brief": "Polish Prime Minister Donald Tusk met with Chinese officials as part of ongoing European diplomatic efforts to influence Beijing's stance on the Russia-Ukraine conflict and bilateral trade relations. The engagement reflects Europe's strategic interest in securing Chinese support for pressuring Russia and resolving trade concerns. This diplomatic activity indicates intensified European outreach to China regarding geopolitical security matters in Europe.",
+      "headline": "Polish PM Meets Chinese Officials on Ukraine, Russia Threat",
+      "brief": "Polish Prime Minister Donald Tusk joined European leaders in meetings with Chinese officials to influence Beijing's stance on the Ukraine war and bilateral trade. Tusk emphasized Russia as a threat to all of Europe, reflecting European efforts to shape Chinese policy regarding the conflict. The diplomatic engagement underscores European attempts to secure Chinese support or neutrality on Ukraine while addressing economic interests.",
       "category": "foreign_relations",
       "severity": "medium",
       "sources_used": [
         "NYT > World News"
       ],
       "original_link": "https://www.nytimes.com/2026/12/08/world/europe/tusk-poland-china-russia-ukraine.html",
-      "published": "Tue, 08 Dec 2026 17:23:03 +0000",
+      "published": "Wed, 09 Dec 2026 03:38:55 +0000",
       "raw_source": "NYT > World News"
     },
     {
-      "headline": "Southeast Asia Faces Strategic Challenges Amid US-China Competition",
-      "brief": "Southeast Asian nations are caught between competing interests as US-China relations shift, requiring these countries to develop new diplomatic and economic strategies. The region's vulnerability to great power competition necessitates recalibrating approaches to maintain autonomy and economic benefits from both powers. This realignment has significant implications for regional stability, trade flows, and the ASEAN bloc's collective positioning.",
-      "category": "economy",
-      "severity": "medium",
-      "sources_used": [
-        "FA RSS"
-      ],
-      "original_link": "https://www.foreignaffairs.com/southeast-asia/southeast-asia-stuck-g-2",
-      "published": "Fri, 04 Dec 2026 04:00:00 -0500",
-      "raw_source": "FA RSS"
-    },
-    {
-      "headline": "China's restrictions force retired Tibetans to choose between pilgrimage and pensions",
-      "brief": "Chinese government policies are creating a forced choice for retired Tibetan government employees between participating in religious pilgrimage and maintaining their pension benefits. This restriction reflects broader Chinese control over religious practice in Tibet and potentially affects social stability among the retired employee population. The policy underscores tensions between Beijing's governance priorities and minority religious freedoms.",
+      "headline": "Jensen Huang Senate Questioning Exposes China-US Relations Fragility",
+      "brief": "NVIDIA CEO Jensen Huang's Senate testimony revealed underlying vulnerabilities in China-U.S. relations, particularly regarding technology and trade issues. The incident highlights the fragile state of bilateral engagement amid ongoing tensions over semiconductor exports and technology competition. The significance underscores how quickly diplomatic and economic relationships can be destabilized through individual incidents.",
       "category": "foreign_relations",
       "severity": "medium",
       "sources_used": [
-        "Radio Free Asia"
+        "The Diplomat"
       ],
-      "original_link": "https://rfa.org/english/tibet/2026/12/02/tibet-pilgrimage-retired-pension-risk/",
-      "published": "Wed, 02 Dec 2026 22:47:23 +0000",
-      "raw_source": "Radio Free Asia"
+      "original_link": "https://thediplomat.com/2026/12/what-does-the-jensen-huang-affair-mean-for-china-us-relations/",
+      "published": "Wed, 09 Dec 2026 02:16:00 +0900",
+      "raw_source": "The Diplomat"
     },
     {
-      "headline": "Hong Kong and mainland Chinese migrants participate in Taiwan elections",
-      "brief": "New immigrants from Hong Kong and mainland China are actively engaging in Taiwan's democratic processes, including voting and campaign participation, exercising freedoms unavailable in their home territories. This demonstrates Taiwan's appeal as a destination for those seeking democratic participation and suggests growing political engagement among migrant populations. The trend underscores the contrast between Taiwan's democratic system and governance structures in mainland China and Hong Kong.",
-      "category": "foreign_relations",
-      "severity": "medium",
-      "sources_used": [
-        "Radio Free Asia"
-      ],
-      "original_link": "https://rfa.org/english/china/2026/11/28/taiwan-elections-hongkongers-vote/",
-      "published": "Sat, 28 Nov 2026 01:29:07 +0000",
-      "raw_source": "Radio Free Asia"
-    },
-    {
-      "headline": "China's tax enforcement push may pressure Hong Kong stock market",
-      "brief": "Morgan Stanley forecasts that China's fiscally constrained local governments will intensify tax collection efforts in 2027 to fund five-year plan initiatives, potentially creating headwinds for Hong Kong's equity market. The investment bank identifies corporate and high-net-worth individual levies as key revenue sources for Beijing's large-scale projects. This fiscal measure could have ripple effects on Hong Kong's financial markets through reduced capital flows and investor sentiment.",
+      "headline": "Hong Kong launches yuan liquidity facility to strengthen offshore hub",
+      "brief": "Hong Kong's monetary authority will introduce a 10 billion yuan (US$1.5 billion) seven-day liquidity tender facility beginning December 23 to meet growing offshore yuan funding demand. The measure aims to reinforce Hong Kong's position as the world's leading offshore yuan center and facilitate broader international adoption of China's currency.",
       "category": "economy",
       "severity": "medium",
       "sources_used": [
         "Banking & Finance - South China Morning Post"
       ],
-      "original_link": "https://www.scmp.com/business/markets/article/3377203/chinas-tax-crackdown-weigh-hong-kong-stock-market-2027-morgan-stanley",
-      "published": "Tue, 08 Dec 2026 00:00:21 +0000",
+      "original_link": "https://www.scmp.com/business/banking-finance/article/3377157/hong-kong-bolsters-offshore-yuan-arsenal-new-tender-scheme",
+      "published": "Mon, 07 Dec 2026 11:00:15 +0000",
       "raw_source": "Banking & Finance - South China Morning Post"
     },
     {
-      "headline": "Hong Kong ranks fourth global financial hub, closes gap with Singapore",
-      "brief": "Hong Kong has improved its competitive standing to fourth place globally, narrowing the gap with third-ranked Singapore through stronger equity trading, regulatory innovation, and rebounding IPO activity. This advancement reflects Hong Kong's recovery in financial market competitiveness, though New York, London, and Singapore maintain their top three positions. The finding suggests Hong Kong is regaining its position as a major international financial center.",
+      "headline": "Yuan bond market surpasses euro to rank second globally",
+      "brief": "China's yuan-denominated bond market has exceeded the eurozone market to become the world's second largest, with outstanding debt reaching US$30.9 trillion as of June 2024, according to the Bank for International Settlements. This development represents progress in Beijing's strategic objective to increase the yuan's international prominence and usage in global financial markets.",
       "category": "economy",
       "severity": "medium",
       "sources_used": [
         "Banking & Finance - South China Morning Post"
       ],
-      "original_link": "https://www.scmp.com/business/banking-finance/article/3377280/hong-kong-fourth-most-competitive-financial-hub-gap-singapore-narrows-nyu-study",
-      "published": "Tue, 08 Dec 2026 09:00:35 +0000",
+      "original_link": "https://www.scmp.com/business/banking-finance/article/3377115/yuan-bonds-edge-ahead-euro-market-become-second-largest-world",
+      "published": "Mon, 07 Dec 2026 12:00:10 +0000",
       "raw_source": "Banking & Finance - South China Morning Post"
     },
     {
-      "headline": "Xi Jinping's Political Purges Reflect Systemic Paranoia in Chinese Leadership",
-      "brief": "Xi Jinping's pattern of purging officials reveals deep-seated paranoia within China's political system, potentially destabilizing governance and economic policymaking. Such purges create uncertainty in bureaucratic decision-making and may impact economic performance through reduced institutional stability and merit-based advancement. The erosion of institutional norms could have significant implications for China's long-term economic governance and policy consistency.",
+      "headline": "Quad Alliance Repositions as U.S.-China Relations Shift",
+      "brief": "The Quad (Quadrilateral Security Dialogue) is reassessing its strategic role amid renewed U.S.-China engagement, potentially serving as leverage in broader diplomatic negotiations. The alliance's ability to coordinate among its members\u2014the United States, Japan, India, and Australia\u2014remains relevant for regional security dynamics in the Indo-Pacific, despite improved U.S.-China relations.",
+      "category": "military",
+      "severity": "medium",
+      "sources_used": [
+        "The Diplomat"
+      ],
+      "original_link": "https://thediplomat.com/2026/12/the-quad-is-back-now-it-has-to-learn-to-play-its-hand/",
+      "published": "Wed, 09 Dec 2026 23:13:00 +0900",
+      "raw_source": "The Diplomat"
+    },
+    {
+      "headline": "China's securities regulator tightens rules on quantitative trading data",
+      "brief": "China's Securities Regulatory Commission (CSRC) has released draft rules classifying quantitative trading parameters, algorithms, and risk controls as protected non-public information, subjecting quant funds to enhanced regulatory scrutiny. The measure reflects Beijing's broader effort to combat insider trading and stabilize markets amid volatility and weak investor confidence. This regulatory expansion could significantly impact the operational practices and competitive advantages of China's rapidly expanding quantitative fund industry.",
       "category": "economy",
       "severity": "medium",
       "sources_used": [
-        "FA RSS"
+        "Banking & Finance - South China Morning Post"
       ],
-      "original_link": "https://www.foreignaffairs.com/united-states/paranoid-style-chinese-politics",
-      "published": "Mon, 07 Dec 2026 04:00:00 -0500",
-      "raw_source": "FA RSS"
+      "original_link": "https://www.scmp.com/business/markets/article/3377089/chinas-quant-funds-face-tighter-scrutiny-under-new-csrc-non-public-data-rules",
+      "published": "Mon, 07 Dec 2026 07:00:06 +0000",
+      "raw_source": "Banking & Finance - South China Morning Post"
     },
     {
-      "headline": "Beijing responds differently to train attacks involving Chinese citizens abroad",
-      "brief": "Fatal train assaults on Chinese citizens in New York and Tokyo have prompted contrasting diplomatic responses from Beijing, highlighting inconsistency in how the Chinese government addresses similar incidents in different countries. The divergent reactions raise questions about Beijing's strategic priorities and bilateral relationship dynamics with the United States and Japan.",
+      "headline": "Hong Kong launches first five-year development plan with new coordination office",
+      "brief": "Hong Kong Chief Executive John Lee Ka-chiu has established a steering committee to oversee the city's inaugural five-year development plan, with a dedicated office created to coordinate implementation across government departments. The committee will meet quarterly to monitor progress on strategic initiatives outlined in the blueprint. This formalized planning structure reflects Hong Kong's alignment with mainland China's governance practices and signals sustained focus on long-term economic and administrative development.",
       "category": "foreign_relations",
       "severity": "medium",
       "sources_used": [
-        "NYT > World News"
+        "Hong Kong - South China Morning Post"
       ],
-      "original_link": "https://www.nytimes.com/2026/12/08/world/asia/china-subway-train-attacks.html",
-      "published": "Tue, 08 Dec 2026 19:36:06 +0000",
-      "raw_source": "NYT > World News"
+      "original_link": "https://www.scmp.com/news/hong-kong/politics/article/3377477/hong-kongs-leader-chairs-first-meeting-5-year-plan-new-office-takes-shape",
+      "published": "Wed, 09 Dec 2026 15:14:29 +0000",
+      "raw_source": "Hong Kong - South China Morning Post"
+    },
+    {
+      "headline": "India pursues semiconductor manufacturing ambitions amid competitive challenges",
+      "brief": "India is pursuing government-backed initiatives to establish itself as a semiconductor manufacturing hub, though experts assess that achieving parity with established leaders Taiwan and South Korea will require significant time and investment. The development has implications for global supply chain diversification and technology competition, particularly given semiconductor criticality to military and economic capabilities.",
+      "category": "economy",
+      "severity": "medium",
+      "sources_used": [
+        "BBC News"
+      ],
+      "original_link": "https://www.bbc.co.uk/news/articles/c54gn3mwgx8no?at_medium=RSS&at_campaign=rss",
+      "published": "Mon, 07 Dec 2026 00:28:13 GMT",
+      "raw_source": "BBC News"
     }
   ],
   "deep_dive": {
@@ -269,52 +221,52 @@
     {
       "country": "United States",
       "status": "Tense",
-      "summary": "China-US relations remain strained over trade, technology competition, Taiwan, and strategic rivalry in the Indo-Pacific."
+      "summary": "China-US relations remain strained due to trade tensions, technological competition, Taiwan concerns, and strategic rivalry in the Indo-Pacific."
     },
     {
       "country": "Russia",
       "status": "Cooperative",
-      "summary": "China and Russia maintain a strategic partnership with deepened ties in energy, defense, and opposition to Western influence since Russia's invasion of Ukraine."
+      "summary": "China and Russia maintain a strategic partnership with deepening energy ties and coordinated positions on international issues, though framed as non-alliance."
     },
     {
       "country": "European Union",
       "status": "Neutral",
-      "summary": "EU-China relations are mixed, balancing economic interdependence with growing concerns over human rights, market access, and security issues."
+      "summary": "China-EU relations are mixed, balancing economic interdependence with growing concerns over human rights, market access, and geopolitical competition."
     },
     {
       "country": "Taiwan",
       "status": "Hostile",
-      "summary": "China views Taiwan as a renegade province and maintains military pressure while rejecting Taiwan's democratic government and increased international engagement."
+      "summary": "China maintains a hostile stance toward Taiwan's independence, increasing military pressure and diplomatic isolation while asserting sovereignty claims."
     },
     {
       "country": "Japan",
       "status": "Tense",
-      "summary": "China-Japan relations are strained due to historical grievances, territorial disputes over the Senkaku Islands, and strategic competition in the region."
+      "summary": "China-Japan relations remain tense due to territorial disputes over the Senkaku Islands, historical grievances, and strategic competition in East Asia."
     },
     {
       "country": "India",
       "status": "Tense",
-      "summary": "China-India relations remain tense following the 2020 border clash and ongoing military presence disputes in the Himalayan border region."
+      "summary": "China-India relations are strained following border clashes in Ladakh, unresolved boundary disputes, and competing regional influence in South Asia."
     },
     {
       "country": "Saudi Arabia",
       "status": "Cooperative",
-      "summary": "China and Saudi Arabia maintain pragmatic economic and energy cooperation, with China as a major buyer of Saudi oil and investor in regional projects."
+      "summary": "China maintains cooperative relations with Saudi Arabia centered on energy trade, investment partnerships, and shared interests in Middle East stability."
     },
     {
       "country": "Philippines",
       "status": "Neutral",
-      "summary": "China-Philippines relations fluctuate between cooperation on economic issues and tensions over South China Sea territorial claims and fishing disputes."
+      "summary": "China-Philippines relations fluctuate between cooperation on infrastructure and trade, and tension over South China Sea territorial disputes and resource competition."
     },
     {
       "country": "Brazil",
       "status": "Cooperative",
-      "summary": "China and Brazil maintain strong economic ties with China as Brazil's largest trading partner, though some concerns exist over Chinese investment patterns and competition."
+      "summary": "China and Brazil maintain cooperative economic and trade relations, though Brazil occasionally expresses concerns about market imbalances and strategic autonomy."
     },
     {
       "country": "Australia",
       "status": "Tense",
-      "summary": "China-Australia relations remain strained following Australia's support for COVID-19 origin investigations and Chinese trade restrictions on Australian goods."
+      "summary": "China-Australia relations remain tense following Australian calls for COVID-19 investigations, security concerns over technology and investment, and trade restrictions."
     }
   ]
 }
