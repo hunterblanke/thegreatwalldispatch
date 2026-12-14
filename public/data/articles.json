@@ -1,20 +1,19 @@
 {
-  "date": "2026-12-13",
+  "date": "2026-12-14",
   "metrics": {
-    "sources_scanned": 7,
-    "articles_total": 21,
-    "high_priority": 1,
+    "sources_scanned": 6,
+    "articles_total": 18,
+    "high_priority": 2,
     "by_category": {
-      "economy": 11,
       "foreign_relations": 8,
-      "military": 2
+      "economy": 10
     },
-    "updated_at": "2026-12-13T01:40:41.261615Z"
+    "updated_at": "2026-12-14T01:28:08.049234Z"
   },
   "articles": [
     {
-      "headline": "Nvidia CEO Huang faces US lawmakers over China chip smuggling",
-      "brief": "Nvidia CEO Jensen Huang testified before US lawmakers regarding the company's export controls and acknowledged that AI chips were smuggled into China, raising national security concerns. Despite Huang's commitments to overhaul chip sales practices, lawmakers expressed anger over the breach. The incident highlights vulnerabilities in US semiconductor export controls and the tension between commercial interests and national security in advanced technology sectors.",
+      "headline": "Nvidia CEO's testimony fails to ease lawmakers' concerns over China chip smuggling",
+      "brief": "Nvidia CEO Jensen Huang testified before US lawmakers regarding the company's plans to overhaul chip sales controls, but his remarks generated anger despite pledges to address the issue. The testimony follows Huang's recent admission that Nvidia's AI chips were illegally smuggled into China, raising significant national security concerns. The incident highlights ongoing tensions between the US technology sector and government oversight of advanced chip exports.",
       "category": "economy",
       "severity": "high",
       "sources_used": [
@@ -25,8 +24,20 @@
       "raw_source": "BBC News"
     },
     {
-      "headline": "Kim Jong Un visits China amid signals of renewed Trump negotiations",
-      "brief": "North Korean leader Kim Jong Un made a rare state visit to China, with experts noting the timing, format, and advance disclosure suggest urgency regarding upcoming diplomatic developments. The visit precedes the G20 summit in Miami and potentially signals preparation for renewed negotiations with the Trump administration. The disclosed nature of the trip represents a departure from typical North Korean diplomatic protocol.",
+      "headline": "Trump-Xi G20 meeting amid trade tensions and regional disputes",
+      "brief": "President Trump and Chinese leader Xi Jinping met at the G20 summit in Miami as a previous trade agreement approaches expiration, with regional tensions and human rights concerns complicating negotiations. The meeting carries significant implications for Asia-Pacific stability and ongoing U.S.-China economic relations.",
+      "category": "foreign_relations",
+      "severity": "high",
+      "sources_used": [
+        "Radio Free Asia"
+      ],
+      "original_link": "https://rfa.org/english/china/2026/12/13/china-tibet-g20-trump-xi-talk/",
+      "published": "Sun, 13 Dec 2026 21:25:12 +0000",
+      "raw_source": "Radio Free Asia"
+    },
+    {
+      "headline": "Kim Jong Un visits China ahead of G20 summit in Miami",
+      "brief": "North Korean leader Kim Jong Un made a rare state visit to China, with experts suggesting the timing and public disclosure indicate urgency regarding potential negotiations with the Trump administration. The visit occurs prior to the G20 summit in Miami, potentially signaling Beijing's diplomatic positioning on Korean peninsula issues and U.S.-China relations.",
       "category": "foreign_relations",
       "severity": "medium",
       "sources_used": [
@@ -37,20 +48,8 @@
       "raw_source": "Radio Free Asia"
     },
     {
-      "headline": "Kim Jong Un travels to China seeking nuclear support",
-      "brief": "North Korean leader Kim Jong Un is reportedly heading to China to secure Beijing's backing for Pyongyang's nuclear program and strengthen its negotiating position ahead of potential talks with Washington. The visit underscores China's continued role as North Korea's primary diplomatic and economic patron. The trip signals North Korea's intent to maintain nuclear capabilities while potentially engaging in future negotiations with the United States.",
-      "category": "foreign_relations",
-      "severity": "medium",
-      "sources_used": [
-        "Radio Free Asia"
-      ],
-      "original_link": "https://rfa.org/english/korea/2026/11/30/north-korea-kim-jong-un-china-visit/",
-      "published": "Mon, 30 Nov 2026 17:22:17 +0000",
-      "raw_source": "Radio Free Asia"
-    },
-    {
-      "headline": "Taiwan's local elections show divided voter preferences on China policy",
-      "brief": "Taiwan's ruling Democratic Progressive Party gained ground in traditionally opposition-controlled areas, while the opposition Kuomintang retained dominance in the populous northern regions. The mixed electoral results reflect Taiwan's internal division on cross-strait relations, with implications for future mainland China policy direction and 2024 presidential politics.",
+      "headline": "Taiwan's local elections show mixed electoral results across parties",
+      "brief": "Taiwan's ruling Democratic Progressive Party (DPP) made gains in traditionally opposition-controlled areas, while the opposition Kuomintang (KMT) maintained control of the northern population centers. The fragmented electoral outcome reflects divided public sentiment and may complicate Taiwan's cross-strait policy direction amid ongoing tensions with China.",
       "category": "foreign_relations",
       "severity": "medium",
       "sources_used": [
@@ -61,32 +60,20 @@
       "raw_source": "Radio Free Asia"
     },
     {
-      "headline": "Chinese state-sponsored hackers undermine AI cooperation prospects",
-      "brief": "Beijing's cyber operations conducted by state-linked hackers complicate potential artificial intelligence cooperation agreements with the United States. The continuation of cyber espionage activities presents a significant obstacle to bilateral technological partnerships and trade negotiations in the AI sector. This dynamic creates asymmetric risks for American companies and research institutions engaged in AI development.",
-      "category": "economy",
-      "severity": "medium",
-      "sources_used": [
-        "FA RSS"
-      ],
-      "original_link": "https://www.foreignaffairs.com/china/chinas-hidden-cyber-risk",
-      "published": "Wed, 09 Dec 2026 04:00:00 -0500",
-      "raw_source": "FA RSS"
-    },
-    {
-      "headline": "Western Powers Pursue India-ASEAN Alliance to Reduce China Mineral Dependence",
-      "brief": "Western nations are recalibrating their economic security strategies by developing a critical minerals axis centered on India and ASEAN countries, aimed at reducing reliance on Chinese mineral supplies. This realignment reflects growing concerns about China's dominant position in the global critical minerals market and represents a strategic shift toward supply chain diversification among allied nations.",
-      "category": "economy",
+      "headline": "Russia Seeks Arctic Leverage Against Chinese Economic Dominance",
+      "brief": "Russia is attempting to utilize its Arctic resources and strategic position as a counterbalance to China's growing economic influence in their bilateral relationship. Moscow views Arctic assets as one of its few remaining bargaining chips in an increasingly asymmetrical partnership where China holds greater overall leverage. This dynamic reflects Russia's limited options for maintaining strategic parity with Beijing amid broader geopolitical constraints.",
+      "category": "foreign_relations",
       "severity": "medium",
       "sources_used": [
         "The Diplomat"
       ],
-      "original_link": "https://thediplomat.com/2026/12/india-asean-axis-critical-to-break-chinas-minerals-monopoly/",
-      "published": "Sat, 12 Dec 2026 01:25:00 +0900",
+      "original_link": "https://thediplomat.com/2026/12/russia-cant-escape-china-but-in-the-arctic-beijing-may-need-moscow/",
+      "published": "Sat, 12 Dec 2026 02:32:00 +0900",
       "raw_source": "The Diplomat"
     },
     {
-      "headline": "China-Turkey rail infrastructure reshapes Middle Corridor economics",
-      "brief": "China is leveraging rail cooperation with Turkey to develop commercial opportunities across Middle Corridor transit countries, not just European endpoints. This strategic positioning along transportation routes could enhance China's economic influence throughout the region. The initiative represents a shift from traditional end-destination focus to capturing value across the entire corridor network.",
+      "headline": "China-Turkey rail cooperation reshaping Middle Corridor economic dynamics",
+      "brief": "China is developing rail infrastructure through Turkey as part of the Middle Corridor trade route to Europe, with strategic commercial opportunities emerging in transit countries along the corridor. This rail cooperation is fundamentally altering regional economic patterns and China's approach to Eurasian connectivity beyond simple point-to-point freight movement.",
       "category": "economy",
       "severity": "medium",
       "sources_used": [
@@ -97,92 +84,20 @@
       "raw_source": "The Diplomat"
     },
     {
-      "headline": "Southeast Asia Faces Strategic Challenges Amid U.S.-China Competition",
-      "brief": "Southeast Asian nations are navigating increased pressures from U.S.-China geopolitical competition, requiring new diplomatic strategies to protect their interests. The region's economic and security positioning is complicated by the need to maintain relationships with both powers without becoming a proxy battleground. Developing independent strategic approaches is essential for Southeast Asian countries to maximize autonomy and economic opportunities.",
+      "headline": "China's state-linked hackers threaten US-China AI cooperation",
+      "brief": "Beijing's use of hackers-for-hire creates obstacles to artificial intelligence collaboration between the United States and China. The cyber activities complicate bilateral technology partnerships and raise concerns about intellectual property protection in AI development. This dynamic undermines efforts to establish trustworthy frameworks for technological cooperation between the two powers.",
       "category": "economy",
       "severity": "medium",
       "sources_used": [
         "FA RSS"
       ],
-      "original_link": "https://www.foreignaffairs.com/southeast-asia/southeast-asia-stuck-g-2",
-      "published": "Fri, 04 Dec 2026 04:00:00 -0500",
+      "original_link": "https://www.foreignaffairs.com/china/chinas-hidden-cyber-risk",
+      "published": "Wed, 09 Dec 2026 04:00:00 -0500",
       "raw_source": "FA RSS"
     },
     {
-      "headline": "Chinese Foreign Minister Wang Yi addresses US-China relations at CSIS",
-      "brief": "China's Foreign Minister Wang Yi participated in a CSIS Statesmen's Forum discussion on Chinese foreign policy and US-China relations in February 2016. The forum provided a platform for high-level dialogue on bilateral relations between the two powers during a period of significant strategic competition.",
-      "category": "foreign_relations",
-      "severity": "medium",
-      "sources_used": [
-        "CSIS"
-      ],
-      "original_link": "https://www.csis.org/events/statesmens-forum-wang-yi-minister-foreign-affairs-prc",
-      "published": "Fri, 19 Feb 2016 22:13:26 +0000",
-      "raw_source": "CSIS"
-    },
-    {
-      "headline": "CSIS hosts discussion on U.S. Pacific Command strategic priorities",
-      "brief": "Admiral Harry B. Harris, Commander of U.S. Pacific Command, participated in a CSIS discussion on strategic opportunities in the Indo-Asia-Pacific region in January 2016. The forum provided a platform for high-level military leadership to address U.S. strategic positioning and interests in one of the world's most economically and geopolitically significant regions.",
-      "category": "military",
-      "severity": "medium",
-      "sources_used": [
-        "CSIS"
-      ],
-      "original_link": "https://www.csis.org/events/strategic-opportunities-indo-asia-pacific-admiral-harry-b-harris",
-      "published": "Tue, 26 Jan 2016 16:20:53 +0000",
-      "raw_source": "CSIS"
-    },
-    {
-      "headline": "DeepSeek seeks $250 billion valuation in Shanghai IPO filing",
-      "brief": "Chinese AI startup DeepSeek is targeting a $250 billion valuation for a planned Shanghai IPO, with documentation expected by early February, representing a nearly threefold increase from its valuation several months prior. The move reflects confidence in China's AI sector despite broader concerns about tech valuations globally and recent declines in listed Chinese tech companies. This development signals continued capital market activity and investor interest in China's artificial intelligence capabilities.",
-      "category": "economy",
-      "severity": "medium",
-      "sources_used": [
-        "Banking & Finance - South China Morning Post"
-      ],
-      "original_link": "https://www.scmp.com/tech/article/3377612/chinese-ai-champion-deepseek-said-target-us250-billion-valuation-shanghai-ipo",
-      "published": "Thu, 10 Dec 2026 10:42:05 +0000",
-      "raw_source": "Banking & Finance - South China Morning Post"
-    },
-    {
-      "headline": "China's Trade Surplus Supports Yuan Appreciation Despite Slowing Exports",
-      "brief": "China's yuan has strengthened nearly 5 percent against the US dollar in 2024, supported by a US$1.16 trillion goods trade surplus in the first 11 months, despite export growth slowing for two consecutive months. Analysts expect the yuan to maintain appreciation potential in 2027 even as export growth moderates, though the central bank may attempt to temper the pace of appreciation. This indicates China's external economic strength remains resilient despite domestic demand pressures.",
-      "category": "economy",
-      "severity": "medium",
-      "sources_used": [
-        "Banking & Finance - South China Morning Post"
-      ],
-      "original_link": "https://www.scmp.com/economy/china-economy/article/3377546/trade-surplus-keeps-chinas-yuan-upward-path-despite-softer-export-growth-analysts",
-      "published": "Thu, 10 Dec 2026 13:00:07 +0000",
-      "raw_source": "Banking & Finance - South China Morning Post"
-    },
-    {
-      "headline": "Xi Jinping's Political Purges Reflect Systemic Governance Approach",
-      "brief": "The article examines Xi Jinping's pattern of purging officials and consolidating power within China's political system. This systematic removal of rivals and perceived threats has significant implications for policy continuity, elite stability, and decision-making processes within the Chinese government. The practice reflects broader concerns about governance predictability and institutional resilience.",
-      "category": "economy",
-      "severity": "medium",
-      "sources_used": [
-        "FA RSS"
-      ],
-      "original_link": "https://www.foreignaffairs.com/united-states/paranoid-style-chinese-politics",
-      "published": "Mon, 07 Dec 2026 04:00:00 -0500",
-      "raw_source": "FA RSS"
-    },
-    {
-      "headline": "China sentences Xinjiang writer to 7.5 years without explanation",
-      "brief": "Chinese authorities have imprisoned award-winning ethnic Kazakh author Zhengis Reskhan for 7.5 years without publicly disclosing charges or reasons, while his son has fled to Norway. The case reflects ongoing concerns about intellectual freedom and due process protections in China's treatment of ethnic minorities. The incident may further strain China's international relations, particularly with Western nations sympathetic to asylum seekers.",
-      "category": "foreign_relations",
-      "severity": "medium",
-      "sources_used": [
-        "Radio Free Asia"
-      ],
-      "original_link": "https://rfa.org/english/china/2026/12/08/china-xinjiang-zhengis-reskhan-sentence/",
-      "published": "Tue, 08 Dec 2026 16:56:04 +0000",
-      "raw_source": "Radio Free Asia"
-    },
-    {
-      "headline": "China's religious restrictions create dilemma for retired Tibetan officials",
-      "brief": "Chinese government policies are forcing retired Tibetan government employees to choose between participating in sacred religious pilgrimages and maintaining their pension income. This restriction represents a constraint on religious freedom that may increase social tensions in Tibet and demonstrate how Beijing's control mechanisms extend to retirement benefits. The policy underscores China's broader efforts to regulate religious practices among ethnic minorities.",
+      "headline": "China's restrictions force retired Tibetans to choose between pilgrimage and pensions",
+      "brief": "Chinese government policies are creating a dilemma for retired Tibetan government employees who risk losing pension benefits if they undertake religious pilgrimages. This practice reflects broader restrictions on religious freedom in Tibet and demonstrates how Beijing leverages economic pressure to enforce compliance with state religious policies. The situation highlights potential tensions between Beijing's control mechanisms and international norms regarding religious liberty.",
       "category": "foreign_relations",
       "severity": "medium",
       "sources_used": [
@@ -193,20 +108,44 @@
       "raw_source": "Radio Free Asia"
     },
     {
-      "headline": "North Korean children's camp accused of Russian indoctrination activities",
-      "brief": "Switzerland has raised concerns about a North Korean seaside retreat allegedly being used to indoctrinate children from Russian-occupied Ukrainian territories. The accusation suggests coordination between Russia and North Korea in efforts to influence youth populations in contested regions, highlighting expanding geopolitical tensions and potential violations of international norms regarding child welfare.",
+      "headline": "Nepal PM's China Visit Uncertain Amid BRI Implementation Delays",
+      "brief": "Kathmandu-Beijing relations face increased strain following Nepal's failure to implement Belt and Road Initiative projects and trust deficits that emerged after the 2025 Gen Z uprising. Nepal's inability to advance BRI commitments represents a significant setback for China's regional infrastructure expansion strategy and signals potential difficulties in Beijing's broader development agenda across South Asia.",
+      "category": "economy",
+      "severity": "medium",
+      "sources_used": [
+        "The Diplomat"
+      ],
+      "original_link": "https://thediplomat.com/2026/12/nepali-pm-balen-shahs-unease-with-bri-makes-his-china-visit-uncertain/",
+      "published": "Fri, 11 Dec 2026 20:49:00 +0900",
+      "raw_source": "The Diplomat"
+    },
+    {
+      "headline": "Hong Kong government initiates post-quantum cryptography transition",
+      "brief": "Hong Kong's government has ordered all bureaus and departments to inventory encrypted assets and is preparing to adopt post-quantum cryptography (PQC) in response to emerging AI-driven cyberthreats. The government plans to establish a task force on emerging technologies to study quantum-resistant security algorithms and may commission special research projects. This represents a significant cybersecurity infrastructure upgrade to protect sensitive government systems against future quantum computing capabilities.",
       "category": "foreign_relations",
       "severity": "medium",
       "sources_used": [
-        "Radio Free Asia"
+        "Hong Kong - South China Morning Post"
       ],
-      "original_link": "https://rfa.org/english/korea/2026/11/30/north-korea-songdowon-childrens-camp-sanctions/",
-      "published": "Mon, 30 Nov 2026 23:10:11 +0000",
-      "raw_source": "Radio Free Asia"
+      "original_link": "https://www.scmp.com/news/hong-kong/society/article/3377884/hong-kong-weighs-move-post-quantum-cryptography-amid-ai-cyberthreat",
+      "published": "Sun, 13 Dec 2026 08:08:49 +0000",
+      "raw_source": "Hong Kong - South China Morning Post"
     },
     {
-      "headline": "Hong Kong firms fear quantum hacking but lag on defenses",
-      "brief": "Hong Kong companies express the highest concern globally about quantum computing threats to encryption security, with 91% believing quantum-capable hacking could occur within five years. However, local adoption of quantum-safe encryption remains below international averages, creating a potential cybersecurity vulnerability for Hong Kong's financial sector and digital infrastructure.",
+      "headline": "Hong Kong adopts London standards to advance global gold hub status",
+      "brief": "Hong Kong's new precious metals clearing company has licensed the London Bullion Market Association's Good Delivery List to manage its gold refiner registry, institutionalizing international standards in its infrastructure. This move strengthens Hong Kong's positioning as a global bullion trading center by aligning with established London-based benchmarks. The development reflects Hong Kong's strategy to integrate with international financial standards while competing for greater share of global precious metals trading.",
+      "category": "economy",
+      "severity": "medium",
+      "sources_used": [
+        "Banking & Finance - South China Morning Post"
+      ],
+      "original_link": "https://www.scmp.com/business/commodities/article/3377768/hong-kong-taps-london-bullion-standards-gold-hub-ambitions-gather-pace",
+      "published": "Fri, 11 Dec 2026 11:21:13 +0000",
+      "raw_source": "Banking & Finance - South China Morning Post"
+    },
+    {
+      "headline": "Hong Kong firms face quantum encryption security gap despite high threat awareness",
+      "brief": "Hong Kong companies show the highest global concern about quantum computing threats to encryption security, with 91 percent expecting quantum-enabled hacking within five years, yet adoption of quantum-safe defenses lags behind international peers. This vulnerability gap presents significant cybersecurity and economic risk for Hong Kong's financial sector and digital infrastructure as the region's businesses recognize the threat but lack adequate protective measures.",
       "category": "economy",
       "severity": "medium",
       "sources_used": [
@@ -217,44 +156,68 @@
       "raw_source": "Banking & Finance - South China Morning Post"
     },
     {
-      "headline": "Hong Kong passes tax exemption bill for fund manager carried interest",
-      "brief": "Hong Kong's Legislative Council has approved tax breaks on carried interest for fund managers, exempting staff at hedge funds and family offices from salaries tax on performance-linked compensation. The measure aims to enhance Hong Kong's competitiveness in attracting global capital and institutional investors. The bill requires Chief Executive approval before implementation.",
+      "headline": "New Democratic Congress Expected to Maintain Hardline China Policy",
+      "brief": "The incoming Democratic-controlled Congress is anticipated to sustain the Washington Consensus approach to China despite challenges during Trump's second term. Congressional demand for a proactive China strategy suggests bipartisan continuity in U.S.-China policy direction, with potential implications for defense spending and strategic competition.",
+      "category": "foreign_relations",
+      "severity": "medium",
+      "sources_used": [
+        "The Diplomat"
+      ],
+      "original_link": "https://thediplomat.com/2026/12/the-new-us-congress-will-continue-the-washington-consensus-on-china/",
+      "published": "Sat, 12 Dec 2026 02:14:00 +0900",
+      "raw_source": "The Diplomat"
+    },
+    {
+      "headline": "China's gold demand expected to influence global prices through 2027",
+      "brief": "China's growing influence in global gold markets, driven by strong consumer demand and trading activity, is positioned to shape precious metal performance in 2027, according to the World Gold Council. Under base-case scenarios, gold prices are projected to remain stable within 5 percent of current levels, as market prices currently reflect expectations for economic growth, inflation, and monetary policy. China's consumption patterns could become a significant factor in stabilizing or destabilizing global commodity markets amid ongoing geopolitical uncertainties.",
       "category": "economy",
       "severity": "medium",
       "sources_used": [
         "Banking & Finance - South China Morning Post"
       ],
-      "original_link": "https://www.scmp.com/business/banking-finance/article/3377456/hong-kong-passes-bill-give-fund-managers-tax-breaks-carried-interest",
-      "published": "Wed, 09 Dec 2026 11:00:04 +0000",
+      "original_link": "https://www.scmp.com/business/commodities/article/3377671/chinas-gold-appetite-vital-buck-geopolitical-headwinds-support-2027-prices-report",
+      "published": "Fri, 11 Dec 2026 03:00:14 +0000",
       "raw_source": "Banking & Finance - South China Morning Post"
     },
     {
-      "headline": "U.S. China Tech Restrictions Create Regional Supply Chain Shifts",
-      "brief": "U.S. chip restrictions and tariffs targeting China are creating economic pressure on Southeast Asian nations, potentially redirecting semiconductor and manufacturing investments toward Mexico. This supply chain reorientation reflects broader U.S. efforts to contain Chinese technological advancement while reshaping global production networks among allied nations.",
+      "headline": "Five million Zurich Insurance Hong Kong customers' data breached, sold on dark web",
+      "brief": "Personal data of approximately five million Zurich Insurance customers in Hong Kong has been compromised and is being sold on the dark web for $300-600 per dataset, containing at least nine data types. The breach is part of a broader trend of AI-powered automated cyberattacks targeting Hong Kong institutions, following similar incidents involving Hong Kong Metropolitan University and the Hong Kong Institute of Certified Public Accountants. This incident highlights growing cybersecurity vulnerabilities affecting major financial and professional institutions in the territory.",
       "category": "economy",
       "severity": "medium",
       "sources_used": [
-        "NYT > World News"
+        "Hong Kong - South China Morning Post"
       ],
-      "original_link": "https://www.nytimes.com/2026/12/12/world/asia/nvidia-mexico-asia-trump-china.html",
-      "published": "Sat, 12 Dec 2026 10:01:38 +0000",
-      "raw_source": "NYT > World News"
+      "original_link": "https://www.scmp.com/news/hong-kong/society/article/3377926/data-5-million-zurich-insurance-customers-hong-kong-being-sold-dark-web",
+      "published": "Mon, 14 Dec 2026 01:05:38 +0000",
+      "raw_source": "Hong Kong - South China Morning Post"
     },
     {
-      "headline": "CSIS Launches Defense Strategy Initiative Examining U.S. Armed Forces",
-      "brief": "CSIS launched a Defense Outlook initiative in January 2016 to examine the interconnections between strategy, budget, forces, and acquisition affecting current and future U.S. military capabilities. The series analyzes how these four elements interact to shape overall defense posture and strategic readiness.",
-      "category": "military",
+      "headline": "Hong Kong allocates budget resources for first five-year economic plan",
+      "brief": "Hong Kong's Financial Secretary Paul Chan announced the government's final budget will fund initiatives under the city's inaugural five-year development plan, with emphasis on technological innovation and economic growth. The pledge signals continued alignment with mainland China's planning frameworks and commitment to economic diversification. This budgetary commitment reflects Hong Kong's integration into broader Chinese economic strategy while addressing local livelihood improvements.",
+      "category": "economy",
       "severity": "medium",
       "sources_used": [
-        "CSIS"
+        "Hong Kong - South China Morning Post"
       ],
-      "original_link": "https://www.csis.org/events/defense-outlook-csis-series-strategy-budget-forces-and-acquisition",
-      "published": "Fri, 15 Jan 2016 20:33:17 +0000",
-      "raw_source": "CSIS"
+      "original_link": "https://www.scmp.com/news/hong-kong/hong-kong-economy/article/3377879/paul-chan-vows-budget-funding-5-year-plan-consultation-opens",
+      "published": "Sun, 13 Dec 2026 07:04:37 +0000",
+      "raw_source": "Hong Kong - South China Morning Post"
     },
     {
-      "headline": "Taiwan Women Advance in Politics, Electoral Representation Increases",
-      "brief": "Taiwan's female politicians are achieving electoral success and breaking through political barriers at the grassroots level. However, analysts question whether these political gains can be sustained given their limited institutional foundation. This development reflects Taiwan's democratic engagement amid regional political competition.",
+      "headline": "Malaysia Airlines MH370 Search Resumes with Questions About Findings",
+      "brief": "Renewed search efforts for Malaysia Airlines Flight MH370, which disappeared in 2014, raise questions about what physical evidence could reveal about the incident. Even if wreckage is located, investigators acknowledge significant uncertainties may remain regarding the causes and circumstances of the disappearance. The continued search reflects ongoing international interest in resolving one of aviation's most significant mysteries.",
+      "category": "economy",
+      "severity": "medium",
+      "sources_used": [
+        "BBC News"
+      ],
+      "original_link": "https://www.bbc.co.uk/news/articles/c6x29kex5ly4o?at_medium=RSS&at_campaign=rss",
+      "published": "Sun, 13 Dec 2026 00:27:57 GMT",
+      "raw_source": "BBC News"
+    },
+    {
+      "headline": "Taiwan Women Advance in Elections, Sustaining Momentum Uncertain",
+      "brief": "Taiwan's female politicians are breaking through traditional barriers and winning electoral positions at increasing rates, moving beyond initial token placements. The article examines whether these political gains can be sustained given their current reliance on grassroots support networks rather than institutional backing.",
       "category": "foreign_relations",
       "severity": "low",
       "sources_used": [
@@ -266,67 +229,67 @@
     }
   ],
   "deep_dive": {
-    "headline": "Shanghai Party Chief Investigation Signals Xi's Succession Power Consolidation",
+    "headline": "Kim's Beijing Visit Signals Coordinated Korea-China Strategy Shift",
     "category": "foreign_relations",
-    "overview": "The investigation of Shanghai Party Chief Chen Jining marks the fourth Politburo member under scrutiny, suggesting intensified internal party purges potentially connected to Xi Jinping's succession planning and power consolidation. This pattern indicates ongoing instability within China's highest political echelons and raises questions about factional struggles over future leadership and policy direction.",
-    "background": "China's anti-corruption campaigns have historically served as tools for political consolidation. The Politburo represents China's most senior leadership tier, making investigations at this level extraordinarily significant and rare. Shanghai holds particular political weight as a traditional power base for competing factions within the CCP.",
-    "key_players": "Chen Jining represents contested interests within Shanghai's power structure and potentially broader factional alignments. Xi Jinping's inner circle appears to be systematically removing potential rivals or those with autonomous power bases, particularly in economically significant regions like Shanghai.",
-    "implications": "Short-term: Continued uncertainty in Shanghai's governance and potential policy disruptions affecting China's financial center. Long-term: Accelerating consolidation of power within Xi's faction, potentially weakening institutional checks and complicating succession planning by eliminating alternative power centers.",
-    "risk_assessment": "HIGH - The targeting of multiple Politburo members signals destabilizing internal power struggles. Monitor for cascading investigations, policy reversals in Shanghai governance, and emerging factional realignments within the CCP's upper ranks.",
+    "overview": "North Korean leader Kim Jong Un's rare, publicly disclosed state visit to China suggests coordinated diplomatic maneuvering ahead of the G20 summit in Miami. The strategic timing and format indicate Beijing and Pyongyang are aligning positions, potentially to influence upcoming U.S. engagement and reshape regional negotiating dynamics.",
+    "background": "Kim's state visits to China are infrequent and typically kept confidential until completion. The prior disclosure of this trip breaks protocol, suggesting deliberate signaling. Historical context shows Beijing uses such diplomatic theater to coordinate with Pyongyang on major geopolitical shifts, particularly regarding U.S. relations.",
+    "key_players": "Kim Jong Un seeks to position North Korea favorably ahead of potential Trump administration negotiations. Xi Jinping aims to maintain Beijing's leverage as mediator in U.S.-Korea relations while asserting regional influence. The Trump administration represents the third stakeholder, with renewed diplomatic engagement seemingly on the horizon.",
+    "implications": "Short-term: Beijing and Pyongyang are preparing coordinated messaging for potential trilateral negotiations. Long-term: This suggests a strategic realignment where China reasserts its role as indispensable intermediary in Korean peninsula affairs, potentially complicating direct U.S.-North Korea diplomacy and strengthening Beijing's negotiating position.",
+    "risk_assessment": "Moderate-to-high risk of miscalculation if coordinated messaging masks underlying disagreements between Beijing and Pyongyang. Monitor for: parallel diplomatic statements, shifts in North Korean military posturing, and U.S. response timing relative to the G20 summit.",
     "source": "Radio Free Asia",
-    "week_of": "2026-12-07",
-    "original_link": "https://rfa.org/english/china/2026/11/25/chen-jining-china-investigation-/"
+    "week_of": "2026-12-14",
+    "original_link": "https://rfa.org/english/korea/2026/12/02/north-korea-china-xi-kim-jong-un-state-visit/"
   },
   "relations": [
     {
       "country": "United States",
       "status": "Tense",
-      "summary": "China-U.S. relations remain strained over trade, technology competition, Taiwan, and strategic rivalry in the Indo-Pacific."
+      "summary": "China-US relations remain strained due to trade tensions, technology competition, Taiwan concerns, and strategic rivalry in the Indo-Pacific."
     },
     {
       "country": "Russia",
       "status": "Cooperative",
-      "summary": "China and Russia maintain a strategic partnership with deepened ties since Russia's Ukraine invasion, though Beijing maintains strategic ambiguity."
+      "summary": "China and Russia maintain a strategic partnership with deepened ties since Russia's Ukraine invasion, including increased energy trade and military cooperation."
     },
     {
       "country": "European Union",
       "status": "Neutral",
-      "summary": "EU-China relations are mixed, balancing economic interdependence with growing concerns over forced labor, intellectual property, and geopolitical alignment."
+      "summary": "EU-China relations are mixed, balancing economic interdependence with growing strategic concerns over human rights, market access, and geopolitical alignment."
     },
     {
       "country": "Taiwan",
       "status": "Hostile",
-      "summary": "China views Taiwan as a renegade province and has escalated military pressure and political isolation efforts against the island."
+      "summary": "China views Taiwan as a breakaway province and continues military pressure and political isolation, refusing to renounce use of force for reunification."
     },
     {
       "country": "Japan",
       "status": "Tense",
-      "summary": "China-Japan relations are strained over historical grievances, the Senkaku/Diaoyu Islands dispute, and strategic competition in East Asia."
+      "summary": "China-Japan relations are strained by historical grievances, territorial disputes over the Senkaku Islands, and strategic competition in East Asia."
     },
     {
       "country": "India",
       "status": "Tense",
-      "summary": "Border disputes and military clashes, particularly along the LAC, combined with strategic competition in Asia keep relations adversarial."
+      "summary": "China-India relations remain tense following unresolved border disputes, military clashes in Ladakh, and growing strategic rivalry in South Asia."
     },
     {
       "country": "Saudi Arabia",
       "status": "Cooperative",
-      "summary": "China and Saudi Arabia maintain pragmatic economic and energy ties, with growing alignment on regional issues despite different geopolitical interests."
+      "summary": "China and Saudi Arabia maintain strong economic and energy ties, with China being a major buyer of Saudi oil and investor in its development projects."
     },
     {
       "country": "Philippines",
       "status": "Neutral",
-      "summary": "Relations oscillate between cooperation on economic issues and tension over South China Sea territorial disputes and Chinese coast guard activities."
+      "summary": "Philippines-China relations fluctuate between cooperation on economic matters and tensions over South China Sea territorial disputes and fishing rights."
     },
     {
       "country": "Brazil",
       "status": "Cooperative",
-      "summary": "China-Brazil relations are mutually beneficial economically, with China as Brazil's largest trading partner despite occasional diplomatic tensions."
+      "summary": "China-Brazil relations are cooperative, with significant trade in commodities and investment, though Brazil occasionally expresses concerns about trade imbalances."
     },
     {
       "country": "Australia",
       "status": "Tense",
-      "summary": "Relations have improved slightly from their low point but remain strained over national security concerns, human rights issues, and strategic alignment with the United States."
+      "summary": "China-Australia relations remain strained following Australia's security concerns, trade sanctions, and alignment with the US-led Quad security framework."
     }
   ]
 }
