@@ -1,80 +1,56 @@
 {
-  "date": "2026-12-15",
+  "date": "2026-12-16",
   "metrics": {
-    "sources_scanned": 7,
-    "articles_total": 22,
-    "high_priority": 2,
+    "sources_scanned": 5,
+    "articles_total": 18,
+    "high_priority": 1,
     "by_category": {
-      "foreign_relations": 11,
-      "economy": 10,
-      "military": 1
+      "military": 1,
+      "foreign_relations": 8,
+      "economy": 9
     },
-    "updated_at": "2026-12-15T07:11:29.533656Z"
+    "updated_at": "2026-12-16T04:36:39.458052Z"
   },
   "articles": [
     {
-      "headline": "China Positions Itself as Alternative Global Power Center",
-      "brief": "China is actively leveraging perceived U.S. weakness and diplomatic divisions among traditional American allies to expand influence in developing nations and multilateral institutions. Beijing views the current geopolitical environment as an opportunity to establish itself as a reliable alternative power center, potentially reshaping the postwar international order. This strategic positioning carries significant implications for global economic relationships and institutional governance structures.",
-      "category": "economy",
-      "severity": "high",
-      "sources_used": [
-        "FA RSS"
-      ],
-      "original_link": "https://www.foreignaffairs.com/china/chinas-new-world-order-kevin-rudd",
-      "published": "Tue, 15 Dec 2026 00:00:00 -0500",
-      "raw_source": "FA RSS"
-    },
-    {
-      "headline": "Four decades of trade concessions create national security vulnerabilities",
-      "brief": "Western industrial democracies have granted China extensive trade concessions over four decades, enabling Chinese government influence over foreign multinational corporations operating within its borders. This strategic positioning raises significant national security concerns, particularly regarding advanced technology sectors like semiconductors, as companies prioritize market access over security considerations. The pattern demonstrates how economic integration can create dependencies that compromise technological security interests.",
+      "headline": "China Considers Space as Potential Taiwan Conflict Domain",
+      "brief": "China is reportedly developing counterspace capabilities that may serve as a strategic deterrent in a potential Taiwan conflict, with indications it could adopt a no-first-use policy similar to its nuclear doctrine. The integration of space warfare into China's military strategy represents a significant escalation in potential conflict scenarios and suggests Beijing views space assets as critical to regional deterrence. This development has implications for U.S. and allied space-based military systems in the Indo-Pacific region.",
       "category": "military",
       "severity": "high",
       "sources_used": [
         "The Diplomat"
       ],
-      "original_link": "https://thediplomat.com/2026/12/from-beijing-jeep-to-nvidia-how-the-ccp-tamed-foreign-multinationals/",
-      "published": "Mon, 14 Dec 2026 22:13:00 +0900",
+      "original_link": "https://thediplomat.com/2026/12/in-a-taiwan-war-would-china-strike-first-in-space/",
+      "published": "Tue, 15 Dec 2026 23:57:00 +0900",
       "raw_source": "The Diplomat"
     },
     {
-      "headline": "Kim Jong Un visits China amid signals of renewed diplomatic engagement",
-      "brief": "North Korean leader Kim Jong Un made a rare state visit to China with advance public disclosure, suggesting coordinated diplomatic messaging ahead of the G20 summit in Miami. The timing and format of the visit indicate potential preparations for renewed negotiations with the Trump administration. The disclosure of the trip represents an unusual departure from typical North Korean operational security, underscoring the significance both Beijing and Pyongyang place on signaling diplomatic availability.",
-      "category": "foreign_relations",
-      "severity": "medium",
-      "sources_used": [
-        "Radio Free Asia"
-      ],
-      "original_link": "https://rfa.org/english/korea/2026/12/02/north-korea-china-xi-kim-jong-un-state-visit/",
-      "published": "Wed, 02 Dec 2026 05:02:07 +0000",
-      "raw_source": "Radio Free Asia"
-    },
-    {
-      "headline": "Xi Warns Europe Against Economic Decoupling From China",
-      "brief": "Chinese leader Xi Jinping dismissed European trade concerns as temporary difficulties despite the EU's daily trade deficit exceeding $1 billion with China. Xi's warning signals Beijing's intent to maintain economic integration with Europe and resist efforts at strategic decoupling. The statement reflects China's broader resistance to economic fragmentation and suggests potential friction over trade imbalances and market access.",
+      "headline": "Trump meets Xi at G20, criticizes Zelensky on Ukraine conflict",
+      "brief": "During G20 summit proceedings, President Trump attributed responsibility for the Ukraine-Russia war to Ukrainian President Zelensky and indicated plans to discuss artificial intelligence guidelines with Chinese leader Xi Jinping. The bilateral engagement and Trump's public positioning on the Ukraine conflict signal potential shifts in U.S. diplomatic priorities regarding major power relations.",
       "category": "foreign_relations",
       "severity": "medium",
       "sources_used": [
         "NYT > World News"
       ],
-      "original_link": "https://www.nytimes.com/2026/12/14/world/asia/china-europe-g20-trade-tensions-tariffs.html",
-      "published": "Mon, 14 Dec 2026 12:40:46 +0000",
+      "original_link": "https://www.nytimes.com/live/2026/12/15/us/trump-g20-summit",
+      "published": "Wed, 16 Dec 2026 04:03:02 +0000",
       "raw_source": "NYT > World News"
     },
     {
-      "headline": "Trump and Xi present opposing trade visions at G20 summit",
-      "brief": "At the G20 summit in Miami, President Trump promoted US oil exports to China while Xi Jinping cautioned against protectionist trade policies, reflecting divergent approaches to global commerce. The contrasting positions signal ongoing tensions in US-China trade relations and suggest limited alignment on economic cooperation going forward.",
+      "headline": "Trump-Xi G20 meeting addresses expiring trade agreement, regional tensions",
+      "brief": "President Trump and Xi Jinping are meeting at the G20 summit in Miami as a previous trade truce agreement approaches expiration. The meeting occurs amid ongoing regional tensions in Asia and advocacy from Tibetan rights groups, with significant implications for US-China trade relations and broader regional stability.",
       "category": "foreign_relations",
       "severity": "medium",
       "sources_used": [
         "Radio Free Asia"
       ],
-      "original_link": "https://rfa.org/english/china/2026/12/15/g20-trump-china-us-oil-exports/",
-      "published": "Tue, 15 Dec 2026 01:45:25 +0000",
+      "original_link": "https://rfa.org/english/china/2026/12/13/china-tibet-g20-trump-xi-talk/",
+      "published": "Sun, 13 Dec 2026 21:25:12 +0000",
       "raw_source": "Radio Free Asia"
     },
     {
-      "headline": "Lithuania's Taiwan Relations Become Domestic Political Issue",
-      "brief": "Lithuania's engagement with Taiwan has emerged as a point of contention in domestic political debate as the country forms a new government. The issue reflects broader geopolitical tensions between Taiwan and China, with potential implications for Lithuania's foreign policy direction and regional alignment. Taiwan relations may influence Lithuania's diplomatic stance and international partnerships moving forward.",
+      "headline": "Lithuania's Political Transition May Reshape Taiwan-China Relations",
+      "brief": "Lithuania's new government formation has elevated Taiwan and China relations to domestic political significance. The shift in Lithuanian leadership could influence the country's diplomatic stance toward Taiwan, with potential implications for China's regional foreign policy objectives. This reflects broader European reassessment of Taiwan engagement amid great power competition.",
       "category": "foreign_relations",
       "severity": "medium",
       "sources_used": [
@@ -85,20 +61,44 @@
       "raw_source": "The Diplomat"
     },
     {
-      "headline": "China sentences Kazakh writer to 7.5 years without explanation",
-      "brief": "Chinese authorities have imprisoned award-winning ethnic Kazakh author Zhengis Reskhan for 7.5 years without disclosing charges or reasons to his family. His son has simultaneously sought asylum in Norway, suggesting potential political persecution. The case highlights concerns about due process and ethnic minority treatment in China's legal system.",
+      "headline": "China's Foreign Minister to Discuss US-China Relations at CSIS",
+      "brief": "China's Minister of Foreign Affairs Wang Yi participated in a CSIS Statesmen's Forum webcast in February 2016 to discuss Chinese foreign policy and bilateral US-China relations. The forum provided a platform for high-level dialogue on strategic issues between the two powers during a period of significant regional tensions.",
+      "category": "foreign_relations",
+      "severity": "medium",
+      "sources_used": [
+        "CSIS"
+      ],
+      "original_link": "https://www.csis.org/events/statesmens-forum-wang-yi-minister-foreign-affairs-prc",
+      "published": "Fri, 19 Feb 2016 22:13:26 +0000",
+      "raw_source": "CSIS"
+    },
+    {
+      "headline": "China Implements Strict Controls on AI-Generated Short-Form Video",
+      "brief": "China has adopted a significantly more restrictive regulatory approach to AI-generated short-form video content compared to Western governments, revealing divergent digital governance philosophies. This crackdown demonstrates China's broader strategy to maintain state control over digital information spaces and content creation tools. The stricter stance reflects Beijing's prioritization of ideological oversight and narrative control in emerging media formats.",
+      "category": "foreign_relations",
+      "severity": "medium",
+      "sources_used": [
+        "The Diplomat"
+      ],
+      "original_link": "https://thediplomat.com/2026/12/what-chinas-microdrama-crackdown-reveals-about-its-digital-statecraft/",
+      "published": "Tue, 15 Dec 2026 13:35:00 +0900",
+      "raw_source": "The Diplomat"
+    },
+    {
+      "headline": "Tibetan Buddhist monk dies in Chinese police custody without explanation",
+      "brief": "A Tibetan Buddhist monk, Kelsang Tsultrim, died while in Chinese police custody, with authorities returning his ashes to relatives without providing details regarding the cause of death. The incident raises concerns about detainee treatment and transparency in Tibet, potentially intensifying international scrutiny of China's human rights practices in the region. Such cases typically generate diplomatic friction with Western nations and advocacy groups focused on religious freedom and ethnic minority rights.",
       "category": "foreign_relations",
       "severity": "medium",
       "sources_used": [
         "Radio Free Asia"
       ],
-      "original_link": "https://rfa.org/english/china/2026/12/08/china-xinjiang-zhengis-reskhan-sentence/",
-      "published": "Tue, 08 Dec 2026 16:56:04 +0000",
+      "original_link": "https://rfa.org/english/tibet/2026/12/15/tibet-monk-dies-police-custody/",
+      "published": "Tue, 15 Dec 2026 21:29:11 +0000",
       "raw_source": "Radio Free Asia"
     },
     {
-      "headline": "China's religious restrictions threaten retired officials' pensions",
-      "brief": "Chinese authorities are enforcing restrictions that require retired government employees to choose between participating in sacred Tibetan religious pilgrimages and retaining their pension benefits. This policy creates financial coercion against religious practice among a vulnerable population and reflects broader constraints on religious freedom in Tibet. The measure signals intensified efforts to control religious observance through economic penalties rather than direct prohibition.",
+      "headline": "Chinese restrictions force retired Tibetans to choose between pilgrimage and pensions",
+      "brief": "Chinese government policies are restricting retired government employees in Tibet from participating in sacred religious pilgrimages, effectively forcing them to choose between religious practice and their pension benefits. This restriction reflects broader Chinese control mechanisms over religious expression among state employees and demonstrates how Beijing enforces compliance through financial coercion. The policy carries implications for religious freedom and the treatment of ethnic minorities within China's administrative system.",
       "category": "foreign_relations",
       "severity": "medium",
       "sources_used": [
@@ -109,128 +109,80 @@
       "raw_source": "Radio Free Asia"
     },
     {
-      "headline": "North Korean children's camp accused of Russian indoctrination scheme",
-      "brief": "Switzerland has raised concerns about a North Korean seaside facility allegedly being used to indoctrinate children from Russian-occupied Ukrainian territories. The accusation suggests coordination between Russia and North Korea in efforts to influence minors from conflict-affected regions, potentially indicating deeper military or political cooperation between the two nations.",
+      "headline": "China's gold demand expected to influence global prices through 2027",
+      "brief": "China's expanding role in global gold markets, driven by strong domestic consumer demand and increased trading activity, is positioned to significantly influence precious metal prices in 2027. The World Gold Council projects gold prices will likely remain within 5 percent of current levels by 2027, as markets have already factored in expectations for economic growth, inflation, and monetary policy. China's consumption patterns could serve as a stabilizing or destabilizing force depending on broader geopolitical and economic conditions.",
+      "category": "economy",
+      "severity": "medium",
+      "sources_used": [
+        "Banking & Finance - South China Morning Post"
+      ],
+      "original_link": "https://www.scmp.com/business/commodities/article/3377671/chinas-gold-appetite-vital-buck-geopolitical-headwinds-support-2027-prices-report",
+      "published": "Fri, 11 Dec 2026 03:00:14 +0000",
+      "raw_source": "Banking & Finance - South China Morning Post"
+    },
+    {
+      "headline": "Goldman Sachs bullish on Chinese gold miners amid rising metal prices",
+      "brief": "Goldman Sachs projects gold prices to reach $4,650-$5,600 per ounce by 2028, driven by sustained central bank purchases, recommending investors buy shares in major Chinese gold miners listed in Hong Kong. The bank anticipates overseas acquisitions will help offset domestic operational challenges for Chinese mining companies. This forecast suggests potential capital appreciation opportunities in Chinese mining sector equities tied to long-term precious metals market fundamentals.",
+      "category": "economy",
+      "severity": "medium",
+      "sources_used": [
+        "Banking & Finance - South China Morning Post"
+      ],
+      "original_link": "https://www.scmp.com/business/markets/article/3377958/buy-chinese-gold-miners-shares-metal-will-return-record-levels-goldman-sachs-says",
+      "published": "Mon, 14 Dec 2026 06:00:17 +0000",
+      "raw_source": "Banking & Finance - South China Morning Post"
+    },
+    {
+      "headline": "Chinese automakers boost incentives to meet sales targets amid market slowdown",
+      "brief": "Major Chinese carmakers, including Tesla and Leapmotor, are offering substantial promotional packages\u2014including interest-free loans, insurance subsidies, and free add-ons worth over 20% of vehicle prices\u2014to meet annual sales goals in a sluggish market. This shift from direct price competition to indirect discounting mechanisms suggests intensifying pressure on automotive profitability and may indicate broader economic headwinds affecting consumer demand in China's automotive sector.",
+      "category": "economy",
+      "severity": "medium",
+      "sources_used": [
+        "Banking & Finance - South China Morning Post"
+      ],
+      "original_link": "https://www.scmp.com/business/china-business/article/3377258/amid-slow-sales-chinese-carmakers-steer-around-price-war-scrutiny-aggressive-perks",
+      "published": "Sun, 13 Dec 2026 03:00:09 +0000",
+      "raw_source": "Banking & Finance - South China Morning Post"
+    },
+    {
+      "headline": "Laos arrests 2,000+ suspected scammers amid bribery allegations",
+      "brief": "Laotian authorities have arrested over 2,000 suspected scammers, with reports indicating attempts to bribe police to secure detainees' release. Some detainees fear extradition to China and potential execution, highlighting tensions in China-Laos law enforcement cooperation and raising concerns about judicial integrity in the region.",
       "category": "foreign_relations",
       "severity": "medium",
       "sources_used": [
         "Radio Free Asia"
       ],
-      "original_link": "https://rfa.org/english/korea/2026/11/30/north-korea-songdowon-childrens-camp-sanctions/",
-      "published": "Mon, 30 Nov 2026 23:10:11 +0000",
+      "original_link": "https://rfa.org/english/laos/2026/12/15/laos-largest-ever-mass-scammer-arrest/",
+      "published": "Tue, 15 Dec 2026 15:22:21 +0000",
       "raw_source": "Radio Free Asia"
     },
     {
-      "headline": "UK signals potential shift toward more predictable China relations",
-      "brief": "A recent meeting between British leadership and Xi Jinping suggests the UK may be moving toward a more stable diplomatic relationship with Beijing. The engagement indicates Britain's willingness to establish more predictable interactions with China, potentially marking a departure from recent tensions. This development could have significant implications for UK-China relations and broader Western engagement strategies with Beijing.",
-      "category": "foreign_relations",
-      "severity": "medium",
-      "sources_used": [
-        "BBC News"
-      ],
-      "original_link": "https://www.bbc.co.uk/news/articles/cje396zeqydeo?at_medium=RSS&at_campaign=rss",
-      "published": "Tue, 15 Dec 2026 06:10:48 GMT",
-      "raw_source": "BBC News"
-    },
-    {
-      "headline": "Historical Perspective on U.S.-China Diplomatic Normalization Debate",
-      "brief": "The article reflects on the pivotal decision fifty years ago when the U.S. considered normalizing relations with China, with China scholar Richard Solomon documenting the strategic calculations under the Nixon administration. The piece examines both risks and benefits of the initial opening, providing historical context for understanding current U.S.-China relations.",
-      "category": "foreign_relations",
-      "severity": "medium",
-      "sources_used": [
-        "FA RSS"
-      ],
-      "original_link": "https://www.foreignaffairs.com/the-back-page/thinking-through-china-problem",
-      "published": "Tue, 15 Dec 2026 00:00:00 -0500",
-      "raw_source": "FA RSS"
-    },
-    {
-      "headline": "Chinese Competition Intensifies Across European Industrial Sectors",
-      "brief": "China is rapidly expanding its market share in key European industries including automotive, food production, and manufacturing, prompting EU officials to develop defensive strategies. This competitive expansion represents a significant economic challenge to European industrial competitiveness and economic resilience. Brussels is responding with policy measures aimed at protecting European business interests and maintaining continental economic viability.",
-      "category": "economy",
-      "severity": "medium",
-      "sources_used": [
-        "NYT > World News"
-      ],
-      "original_link": "https://www.nytimes.com/2026/12/14/world/europe/europe-china-shock-fries-coffins-cars.html",
-      "published": "Tue, 15 Dec 2026 00:22:51 +0000",
-      "raw_source": "NYT > World News"
-    },
-    {
-      "headline": "China's Trade Surplus Supports Yuan Appreciation Despite Slowing Exports",
-      "brief": "China's yuan has appreciated nearly 5% against the US dollar in 2024, supported by a substantial US$1.16 trillion goods trade surplus despite recent export growth slowdowns. Analysts project continued yuan strength in 2027 even as export expansion moderates, though the central bank may attempt to manage the pace of appreciation. This dynamic reflects China's persistent trade imbalance and indicates potential currency valuation pressures regardless of near-term export trajectory.",
+      "headline": "HKMA and ICC establish first global trade finance hub in Hong Kong",
+      "brief": "The Hong Kong Monetary Authority has partnered with the International Chamber of Commerce to create the ICC's first Global Trade Finance Hub outside its Paris headquarters. This initiative aims to facilitate international trade and strengthen Hong Kong's position as a global financial center. The hub represents a strategic effort to maintain Hong Kong's competitiveness in international financial services amid regional economic competition.",
       "category": "economy",
       "severity": "medium",
       "sources_used": [
         "Banking & Finance - South China Morning Post"
       ],
-      "original_link": "https://www.scmp.com/economy/china-economy/article/3377546/trade-surplus-keeps-chinas-yuan-upward-path-despite-softer-export-growth-analysts",
-      "published": "Thu, 10 Dec 2026 13:00:07 +0000",
+      "original_link": "https://www.scmp.com/business/banking-finance/article/3378180/icc-partners-hkma-set-trade-finance-hub-hong-kong",
+      "published": "Tue, 15 Dec 2026 10:30:11 +0000",
       "raw_source": "Banking & Finance - South China Morning Post"
     },
     {
-      "headline": "China expands state-backed intervention in stock market stabilization",
-      "brief": "Chinese authorities are increasing the role of state-backed buyers, known as the \"national team,\" to support stock market stability as part of a broader capital markets strategy. The policy signals Beijing's commitment to preventing market volatility through direct state intervention and monetary policy tools. This expansion of state market participation reflects growing concern about financial stability and capital market performance.",
+      "headline": "Hong Kong adopts London standards for gold hub development",
+      "brief": "Hong Kong's new precious metals clearing company has licensed the London Bullion Market Association's accreditation standards to manage its gold refiner registry, integrating international benchmarks into its infrastructure. This move supports Hong Kong's strategic positioning as a global bullion trading hub by establishing credibility through internationally recognized quality standards. The adoption signals Hong Kong's intent to align with established global finance practices while competing for precious metals market share.",
       "category": "economy",
       "severity": "medium",
       "sources_used": [
         "Banking & Finance - South China Morning Post"
       ],
-      "original_link": "https://www.scmp.com/business/china-business/article/3378041/china-signals-stronger-support-stock-market-through-national-team-buyers",
-      "published": "Mon, 14 Dec 2026 13:20:24 +0000",
+      "original_link": "https://www.scmp.com/business/commodities/article/3377768/hong-kong-taps-london-bullion-standards-gold-hub-ambitions-gather-pace",
+      "published": "Fri, 11 Dec 2026 11:21:13 +0000",
       "raw_source": "Banking & Finance - South China Morning Post"
     },
     {
-      "headline": "DeepSeek seeks $250 billion valuation for Shanghai IPO filing",
-      "brief": "Chinese AI startup DeepSeek is targeting a $250 billion valuation for a planned Shanghai IPO, with filing expected by early February, representing a nearly threefold increase from previous valuations. This aggressive valuation reflects significant investor confidence in China's AI sector despite global market headwinds and recent declines in Chinese tech company valuations. The IPO would signal continued capital market confidence in domestic AI champions amid broader concerns about China's tech sector.",
-      "category": "economy",
-      "severity": "medium",
-      "sources_used": [
-        "Banking & Finance - South China Morning Post"
-      ],
-      "original_link": "https://www.scmp.com/tech/article/3377612/chinese-ai-champion-deepseek-said-target-us250-billion-valuation-shanghai-ipo",
-      "published": "Thu, 10 Dec 2026 10:42:05 +0000",
-      "raw_source": "Banking & Finance - South China Morning Post"
-    },
-    {
-      "headline": "China's sovereign wealth fund reports 23% profit increase in 2025",
-      "brief": "China Investment Corporation, the country's largest sovereign wealth fund, posted net profits of US$173.6 billion in 2025, representing a 23.4% increase from the previous year. The fund's annualized returns on overseas investments over the past decade exceeded its performance targets, indicating strong capital deployment capabilities. This performance demonstrates China's continued financial strength and effective management of its strategic investment reserves during a period of economic transition.",
-      "category": "economy",
-      "severity": "medium",
-      "sources_used": [
-        "Banking & Finance - South China Morning Post"
-      ],
-      "original_link": "https://www.scmp.com/business/banking-finance/article/3378052/chinas-cic-posts-23-profit-rise-amid-strong-returns-overseas-investment",
-      "published": "Tue, 15 Dec 2026 01:00:10 +0000",
-      "raw_source": "Banking & Finance - South China Morning Post"
-    },
-    {
-      "headline": "Hong Kong records 11,810 mainland and foreign firms, exceeds growth targets",
-      "brief": "Hong Kong's Chief Executive reported a record high of 11,810 companies with mainland Chinese or overseas parent companies, representing 7% year-on-year growth and surpassing the government's 4-5% annual target. This expansion signals continued confidence in Hong Kong as a regional business hub despite geopolitical uncertainties and suggests effective implementation of economic development strategies under the five-year plan.",
-      "category": "economy",
-      "severity": "medium",
-      "sources_used": [
-        "Hong Kong - South China Morning Post"
-      ],
-      "original_link": "https://www.scmp.com/news/hong-kong/hong-kong-economy/article/3378100/mainland-foreign-firms-hong-kong-hit-record-11810-topping-5-year-plan-goal",
-      "published": "Tue, 15 Dec 2026 04:30:20 +0000",
-      "raw_source": "Hong Kong - South China Morning Post"
-    },
-    {
-      "headline": "Hong Kong expands high-speed rail network with 21 new mainland China stops",
-      "brief": "Hong Kong's high-speed rail service will add 21 direct stops to mainland China beginning December 28, bringing total accessible stations from West Kowloon to 135. The expansion includes major cities such as Qingdao, Jinan, and Hefei, reflecting deepening transportation integration between Hong Kong and mainland China and facilitating increased cross-border connectivity and economic interchange.",
-      "category": "foreign_relations",
-      "severity": "medium",
-      "sources_used": [
-        "Hong Kong - South China Morning Post"
-      ],
-      "original_link": "https://www.scmp.com/news/hong-kong/hong-kong-economy/article/3378047/hong-kong-add-21-direct-high-speed-rail-mainland-stops-including-qingdao-jinan",
-      "published": "Mon, 14 Dec 2026 14:35:48 +0000",
-      "raw_source": "Hong Kong - South China Morning Post"
-    },
-    {
-      "headline": "Hong Kong Monetary Authority explores extending interbank settlement hours",
-      "brief": "The Hong Kong Monetary Authority is in discussions with the banking sector to extend the Real Time Gross Settlement (RTGS) system by 30 minutes starting July 2025, which could enable longer trading hours for the Hong Kong stock market. This infrastructure upgrade reflects efforts to enhance Hong Kong's financial competitiveness and accommodate broader regional trading activity. The extension represents a moderate operational development with potential implications for market accessibility and regional financial hub positioning.",
+      "headline": "HKMA explores extending interbank settlement system operating hours",
+      "brief": "The Hong Kong Monetary Authority is exploring a 30-minute extension to the Real Time Gross Settlement (RTGS) system, potentially beginning July 2025, following discussions with the banking sector. This infrastructure expansion could enable longer trading hours for the Hong Kong stock market, enhancing market accessibility and competitiveness in regional financial centers.",
       "category": "economy",
       "severity": "medium",
       "sources_used": [
@@ -241,39 +193,39 @@
       "raw_source": "Banking & Finance - South China Morning Post"
     },
     {
-      "headline": "Hong Kong firms fear quantum computing threats but lag on defenses",
-      "brief": "Hong Kong companies express the highest global concern about quantum computing threats to encryption security, with 91% believing quantum-capable computers could break current encryption within five years. However, local adoption of quantum-safe encryption remains below global averages, creating a significant cybersecurity vulnerability gap for Hong Kong's financial and business sectors.",
+      "headline": "HKEX Launches Consultation on Merging GEM with Main Board",
+      "brief": "Hong Kong Exchanges and Clearing (HKEX) has issued a formal consultation paper proposing to merge its Growth Enterprise Market (GEM) second board with the main board through a new listing chapter. The consultation period runs until February 12, 2024. This structural consolidation could streamline Hong Kong's capital markets and potentially enhance liquidity and accessibility for mid-sized companies seeking listings.",
       "category": "economy",
       "severity": "medium",
       "sources_used": [
         "Banking & Finance - South China Morning Post"
       ],
-      "original_link": "https://www.scmp.com/tech/big-tech/article/3377618/hong-kong-firms-fear-quantum-hacking-most-lag-global-peers-defences-report",
-      "published": "Fri, 11 Dec 2026 01:30:10 +0000",
+      "original_link": "https://www.scmp.com/business/banking-finance/article/3377746/hkex-launches-consultation-merging-gem-main-board",
+      "published": "Fri, 11 Dec 2026 09:12:21 +0000",
       "raw_source": "Banking & Finance - South China Morning Post"
     },
     {
-      "headline": "Trump hosts Xi at Miami summit, pursues trade deals",
-      "brief": "President Trump is hosting a two-day G20 summit at his Miami golf resort where he plans to meet with Chinese leader Xi Jinping and sign a trade agreement with Vietnam. The summit provides a high-level diplomatic venue for bilateral discussions between the U.S. and China at a time of ongoing geopolitical tensions. These meetings signal potential movement on trade negotiations between Washington and Beijing.",
-      "category": "foreign_relations",
-      "severity": "medium",
-      "sources_used": [
-        "NYT > World News"
-      ],
-      "original_link": "https://www.nytimes.com/live/2026/12/14/us/trump-g20-summit",
-      "published": "Tue, 15 Dec 2026 05:29:03 +0000",
-      "raw_source": "NYT > World News"
-    },
-    {
-      "headline": "Chinese Automakers Shift to Hidden Discounts as Sales Decline",
-      "brief": "Chinese automotive manufacturers including Tesla and Leapmotor are circumventing price-war scrutiny by offering substantial promotional packages\u2014including interest-free loans, insurance subsidies, and free add-ons worth over 20% of vehicle prices\u2014to meet sales targets amid market slowdown. This strategy represents a de facto continuation of competitive pricing pressure while avoiding the reputational damage of explicit price cuts. The trend signals ongoing demand weakness in China's automotive sector and suggests manufacturers are prioritizing volume targets over profitability.",
+      "headline": "Hong Kong bulk homebuyers shift toward new launches for rental income",
+      "brief": "Institutional homebuyers in Hong Kong are concentrating purchases on select new residential developments offering competitive pricing and reliable rental yields, with bulk transactions reaching 123 in November despite a 23.1% decline in total deal value. This shift indicates investors are prioritizing income-generating assets amid uncertain market conditions, potentially affecting capital allocation across Hong Kong's broader real estate sector.",
       "category": "economy",
       "severity": "medium",
       "sources_used": [
         "Banking & Finance - South China Morning Post"
       ],
-      "original_link": "https://www.scmp.com/business/china-business/article/3377258/amid-slow-sales-chinese-carmakers-steer-around-price-war-scrutiny-aggressive-perks",
-      "published": "Sun, 13 Dec 2026 03:00:09 +0000",
+      "original_link": "https://www.scmp.com/business/banking-finance/article/3378184/bulk-homebuyers-flock-select-hong-kong-new-launches-steady-rental-returns",
+      "published": "Wed, 16 Dec 2026 00:00:28 +0000",
+      "raw_source": "Banking & Finance - South China Morning Post"
+    },
+    {
+      "headline": "Hong Kong Gold Exchange Appoints Ant Bank Executive to Board",
+      "brief": "The Hong Kong Gold Exchange has appointed Sun Ho, chairman of Alibaba-backed Ant Bank Macau, to its board as part of efforts to launch a new digital trading platform. The move reflects Hong Kong's strategic push to establish itself as a regional gold trading hub by integrating fintech capabilities with traditional bullion trading infrastructure.",
+      "category": "economy",
+      "severity": "medium",
+      "sources_used": [
+        "Banking & Finance - South China Morning Post"
+      ],
+      "original_link": "https://www.scmp.com/business/commodities/article/3378155/hong-kong-gold-exchange-enlists-ant-bank-macau-chairman-ahead-digital-platform-roll-out",
+      "published": "Tue, 15 Dec 2026 09:00:32 +0000",
       "raw_source": "Banking & Finance - South China Morning Post"
     }
   ],
@@ -293,52 +245,52 @@
     {
       "country": "United States",
       "status": "Tense",
-      "summary": "China-U.S. relations remain strained over trade, technology competition, Taiwan, and strategic rivalry in the Indo-Pacific."
+      "summary": "China-US relations remain strained due to trade tensions, technology competition, and geopolitical disagreements over Taiwan and the South China Sea."
     },
     {
       "country": "Russia",
       "status": "Cooperative",
-      "summary": "China and Russia maintain a partnership of convenience with deepening energy and military cooperation, though each maintains independent strategic interests."
+      "summary": "China and Russia maintain strategic partnership with deepening economic and military ties, though China maintains careful distance from Russia's Ukraine conflict."
     },
     {
       "country": "European Union",
       "status": "Neutral",
-      "summary": "EU-China relations are mixed, balancing economic interdependence with growing concerns over human rights, market access, and geopolitical competition."
+      "summary": "EU-China relations are mixed, balancing economic interdependence with growing concerns over forced labor, intellectual property, and strategic autonomy."
     },
     {
       "country": "Taiwan",
       "status": "Hostile",
-      "summary": "China maintains its claim of sovereignty over Taiwan and continues military pressure while opposing independence movements and foreign support for the island."
+      "summary": "China views Taiwan as a renegade province and continues military pressure, gray-zone operations, and diplomatic isolation efforts toward the island."
     },
     {
       "country": "Japan",
       "status": "Tense",
-      "summary": "China-Japan ties remain strained due to historical grievances, territorial disputes over the Senkaku Islands, and strategic competition in East Asia."
+      "summary": "China-Japan ties remain strained over historical disputes, the Senkaku Islands, Japan's security alignment with the US, and competing regional influence."
     },
     {
       "country": "India",
       "status": "Tense",
-      "summary": "Relations are marked by ongoing border disputes, military tensions, and strategic rivalry as both nations compete for regional influence in Asia."
+      "summary": "Relations are marked by border disputes in Ladakh, strategic competition in Asia, and mutual suspicion despite occasional diplomatic engagement."
     },
     {
       "country": "Saudi Arabia",
       "status": "Cooperative",
-      "summary": "China maintains strong energy partnerships and economic ties with Saudi Arabia while avoiding direct involvement in Middle Eastern political disputes."
+      "summary": "China maintains strong economic and energy partnerships with Saudi Arabia while avoiding political pressure on human rights and regional issues."
     },
     {
       "country": "Philippines",
       "status": "Neutral",
-      "summary": "China-Philippines relations fluctuate between economic cooperation and tensions over South China Sea territorial claims and resource competition."
+      "summary": "China-Philippines relations fluctuate between cooperation on economic projects and tension over South China Sea territorial disputes and shifting strategic alignment."
     },
     {
       "country": "Brazil",
       "status": "Cooperative",
-      "summary": "China and Brazil maintain pragmatic economic and trade relations, though Brazil balances this with concerns about commodity dependency and U.S. alignment."
+      "summary": "China and Brazil maintain robust economic ties as major trading partners with growing investment, though Brazil balances this with US alliance considerations."
     },
     {
       "country": "Australia",
       "status": "Tense",
-      "summary": "Relations have deteriorated significantly due to Australian support for COVID-origin investigations, national security concerns, and alignment with U.S.-led Indo-Pacific strategies."
+      "summary": "Relations remain strained following Australia's security concerns, trade restrictions by China, and Canberra's closer alignment with the US-led Indo-Pacific strategy."
     }
   ]
 }
