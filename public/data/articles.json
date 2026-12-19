@@ -1,200 +1,140 @@
 {
-  "date": "2026-12-18",
+  "date": "2026-12-19",
   "metrics": {
-    "sources_scanned": 8,
-    "articles_total": 21,
-    "high_priority": 7,
+    "sources_scanned": 7,
+    "articles_total": 14,
+    "high_priority": 3,
     "by_category": {
+      "military": 4,
       "foreign_relations": 8,
-      "economy": 9,
-      "military": 4
+      "economy": 2
     },
-    "updated_at": "2026-12-18T16:00:15.032658Z"
+    "updated_at": "2026-12-19T15:16:33.295305Z"
   },
   "articles": [
     {
-      "headline": "Trump and Xi meet as US-China trade truce expires",
-      "brief": "Trump and Xi are meeting amid the expiration of their trade agreement, regional tensions, and advocacy concerns regarding Tibet. The bilateral engagement comes at a critical juncture for US-China relations with significant implications for Asian trade and stability. The outcome of these talks could reshape economic relationships and geopolitical dynamics across the region.",
-      "category": "foreign_relations",
-      "severity": "high",
-      "sources_used": [
-        "Radio Free Asia"
-      ],
-      "original_link": "https://rfa.org/english/china/2026/12/13/china-tibet-g20-trump-xi-talk/",
-      "published": "Sun, 13 Dec 2026 21:25:12 +0000",
-      "raw_source": "Radio Free Asia"
-    },
-    {
-      "headline": "Japan Raises Defense Budget 54% to Counter Chinese Military Expansion",
-      "brief": "Japan announced a record military spending increase of 54 percent under Prime Minister Sanae Takaichi, bringing the defense budget to $410 billion. The expansion is explicitly designed to counter Beijing's growing military capabilities in the region. This represents a significant escalation in regional military competition and signals Japan's strategic pivot toward enhanced deterrence against Chinese military modernization.",
+      "headline": "Japan Raises Military Budget 54 Percent Amid China Concerns",
+      "brief": "Japan's Prime Minister Sanae Takaichi announced a record military spending increase of 54 percent, bringing the defense budget to $410 billion. The expansion is explicitly designed to counter Beijing's escalating military capabilities in the region. This represents a significant shift in Japan's defense posture and reflects growing strategic competition in Indo-Pacific security dynamics.",
       "category": "military",
       "severity": "high",
       "sources_used": [
         "NYT > World News"
       ],
       "original_link": "https://www.nytimes.com/2026/12/18/world/asia/japan-china-takaichi-military-defense.html",
-      "published": "Fri, 18 Dec 2026 10:57:16 +0000",
+      "published": "Fri, 18 Dec 2026 18:51:46 +0000",
       "raw_source": "NYT > World News"
     },
     {
-      "headline": "Trump and Xi Hold Extended Private Dinner at G20 Summit",
-      "brief": "During a private dinner lasting over 2.5 hours at the G20 summit, US President Trump signaled openness to providing China with additional semiconductor chips while reaffirming Washington's stance on Taiwan. The extended bilateral engagement suggests potential de-escalation in US-China trade and technology tensions, though specific outcomes and commitments remain unclear from available reporting.",
-      "category": "foreign_relations",
+      "headline": "Japan approves major defence spending increase citing China threat",
+      "brief": "Japan has approved a significant boost to defence spending, designating China as its \"greatest strategic challenge\" in response to regional security concerns. China has criticized the move as threatening to regional peace. The decision reflects escalating military tensions in East Asia and Japan's strategic pivot toward enhanced defense capabilities.",
+      "category": "military",
       "severity": "high",
       "sources_used": [
-        "Hong Kong - South China Morning Post"
+        "BBC News"
       ],
-      "original_link": "https://www.scmp.com/news/china/diplomacy/article/3378541/xi-trump-private-dinner-g20-chinese-students-ai-solve-claim-scmps-7-highlights",
-      "published": "Fri, 18 Dec 2026 04:15:08 +0000",
-      "raw_source": "Hong Kong - South China Morning Post"
+      "original_link": "https://www.bbc.co.uk/news/articles/c804w4evprzko?at_medium=RSS&at_campaign=rss",
+      "published": "Sat, 19 Dec 2026 03:10:23 GMT",
+      "raw_source": "BBC News"
     },
     {
-      "headline": "China's potential dominance of memory chip industry threatens regional economies",
-      "brief": "China could consolidate control over the memory chip industry, which is critical to Asia-Pacific economies and global supply chains. Such dominance would significantly reshape regional economic dependencies and potentially provide strategic leverage over technology-reliant nations. This development carries substantial implications for economic stability and technological autonomy across the Indo-Pacific region.",
-      "category": "economy",
-      "severity": "high",
-      "sources_used": [
-        "The Diplomat"
-      ],
-      "original_link": "https://thediplomat.com/2026/12/how-china-could-take-control-of-the-memory-industry/",
-      "published": "Fri, 18 Dec 2026 06:33:00 +0900",
-      "raw_source": "The Diplomat"
-    },
-    {
-      "headline": "China Positions Itself as Alternative Global Power Center",
-      "brief": "China is actively positioning itself to lead a potential post-American world order, leveraging perceived U.S. weakening and diplomatic divisions among traditional allies. Beijing has built support among developing nations and multilateral institutions as an alternative to U.S.-led frameworks. This strategic repositioning represents a significant shift in global economic and geopolitical alignment that could reshape international institutions and trade arrangements.",
-      "category": "economy",
-      "severity": "high",
-      "sources_used": [
-        "FA RSS"
-      ],
-      "original_link": "https://www.foreignaffairs.com/china/chinas-new-world-order-kevin-rudd",
-      "published": "Tue, 15 Dec 2026 00:00:00 -0500",
-      "raw_source": "FA RSS"
-    },
-    {
-      "headline": "Hong Kong firms show critical cybersecurity gaps in outsourced services",
-      "brief": "A Hong Kong Productivity Council survey of 574 companies found that while 65% utilize multiple outsourced IT and cloud services, only 20% meet basic third-party and cloud security governance standards. This widespread vulnerability in Hong Kong's business sector creates significant exposure to cyber threats and potentially compromises sensitive data across critical industries. The gap suggests potential risks to economic stability and competitive advantage if not addressed.",
-      "category": "economy",
-      "severity": "high",
-      "sources_used": [
-        "Hong Kong - South China Morning Post"
-      ],
-      "original_link": "https://www.scmp.com/news/hong-kong/society/article/3378656/only-1-5-hong-kong-firms-meet-basic-cybersecurity-standards-outsourced-services",
-      "published": "Fri, 18 Dec 2026 13:05:25 +0000",
-      "raw_source": "Hong Kong - South China Morning Post"
-    },
-    {
-      "headline": "China's Demographic Decline May Worsen Under Authoritarian Policies",
-      "brief": "According to analyst Carl Minzner, China's demographic decline could be exacerbated by increasingly hardline authoritarian policies pursued by the Communist Party. The combination of falling birth rates and restrictive governance presents significant long-term challenges for China's economic and military capacity. This trend has substantial implications for Beijing's ability to sustain its great power status and regional military capabilities.",
+      "headline": "China-US Competition Enters Strategic Stalemate Phase",
+      "brief": "China and the United States are transitioning into a new phase of competition where neither side can unilaterally control the trajectory of their rivalry. This strategic stalemate has significant implications for global stability and the international order. The shift suggests a prolonged period of managed competition rather than decisive advantage for either power.",
       "category": "military",
       "severity": "high",
       "sources_used": [
         "The Diplomat"
       ],
-      "original_link": "https://thediplomat.com/2026/12/carl-minzner-on-chinas-demographic-decline-and-how-authoritarian-politics-could-make-things-worse/",
-      "published": "Fri, 18 Dec 2026 00:11:00 +0900",
+      "original_link": "https://thediplomat.com/2026/12/what-a-china-us-strategic-stalemate-means-for-the-world/",
+      "published": "Sat, 19 Dec 2026 00:22:00 +0900",
       "raw_source": "The Diplomat"
     },
     {
-      "headline": "Trump minimizes Taiwan discussion with Xi; US arms sale pending",
-      "brief": "During recent talks with Chinese President Xi Jinping, former President Trump stated that Taiwan was barely discussed, contradicting Beijing's characterization of the conversation. Taiwan continues to pursue approval of a delayed $14 billion U.S. arms package, signaling potential continued tension in cross-strait relations and U.S.-China strategic competition.",
+      "headline": "Hong Kong security laws expand into civilian life domains",
+      "brief": "A US congressional report documents how national security measures in Hong Kong increasingly regulate everyday activities, extending beyond traditional security concerns to encompass cultural and informational spheres. The widening scope of these controls reflects China's intensified governance approach in Hong Kong and may signal further restrictions on civil liberties and freedom of expression.",
       "category": "foreign_relations",
       "severity": "medium",
       "sources_used": [
         "Radio Free Asia"
       ],
-      "original_link": "https://rfa.org/english/china/2026/12/18/china-trump-xi-taiwan-arms-sales/",
-      "published": "Fri, 18 Dec 2026 03:34:11 +0000",
+      "original_link": "https://rfa.org/english/china/2026/12/17/china-us-congressional-report-hong-kong/",
+      "published": "Thu, 17 Dec 2026 15:00:24 +0000",
       "raw_source": "Radio Free Asia"
     },
     {
-      "headline": "China claims Trump opposition to Taiwan leader at G20 summit",
-      "brief": "China stated that Trump opposes actions by Taiwan's leader during G20 talks, though Washington has not confirmed this account. The summit concluded without announced agreements on AI safety or trade issues, suggesting limited diplomatic progress between major powers. The unconfirmed claim regarding Taiwan underscores ongoing tensions in U.S.-China-Taiwan relations.",
+      "headline": "China, Iran, Pakistan, Russia coordinate on Afghanistan policy",
+      "brief": "China, Iran, Pakistan, and Russia held discussions regarding Afghanistan without Taliban participation, indicating a parallel diplomatic channel among regional powers. The exclusion of the Taliban from these talks suggests the formation of an independent coordination mechanism on Afghanistan policy among major stakeholders, with potential implications for regional influence and Taliban legitimacy in international forums.",
+      "category": "foreign_relations",
+      "severity": "medium",
+      "sources_used": [
+        "The Diplomat"
+      ],
+      "original_link": "https://thediplomat.com/2026/12/china-iran-pakistan-and-russia-talk-afghanistan-without-afghanistan/",
+      "published": "Fri, 18 Dec 2026 23:14:00 +0900",
+      "raw_source": "The Diplomat"
+    },
+    {
+      "headline": "China Restricts Historical Narrative Regarding 1644 Period",
+      "brief": "China has banned the '1644 view of history,' a historical interpretation with significant implications for the country's ethnic and national narratives. The restriction reflects Beijing's effort to control competing historical frameworks that could challenge official state narratives regarding ethnic identity and historical grievances. This censorship of historical discourse indicates heightened sensitivity around narratives that could complicate China's domestic unity messaging or ethnic relations.",
+      "category": "foreign_relations",
+      "severity": "medium",
+      "sources_used": [
+        "The Diplomat"
+      ],
+      "original_link": "https://thediplomat.com/2026/12/why-china-banned-the-1644-view-of-history/",
+      "published": "Fri, 18 Dec 2026 23:18:00 +0900",
+      "raw_source": "The Diplomat"
+    },
+    {
+      "headline": "China-Vietnam Counterterrorism Exercises Pursue Strategic Political Goals",
+      "brief": "China and Vietnam conducted joint counterterrorism exercises that serve broader political objectives beyond addressing immediate security threats. The exercises represent a strategic engagement between the two nations, potentially signaling efforts to manage bilateral relations and demonstrate security cooperation. The exercises underscore how military activities can function as tools for diplomatic signaling and geopolitical positioning in Southeast Asia.",
+      "category": "military",
+      "severity": "medium",
+      "sources_used": [
+        "The Diplomat"
+      ],
+      "original_link": "https://thediplomat.com/2026/12/the-significance-of-china-vietnam-counterterrorism-exercises/",
+      "published": "Sat, 19 Dec 2026 01:05:00 +0900",
+      "raw_source": "The Diplomat"
+    },
+    {
+      "headline": "Tibetan Buddhist monk dies in Chinese police custody",
+      "brief": "A Tibetan Buddhist monk, Kelsang Tsultrim, died while in Chinese police custody, with authorities returning his ashes to relatives without providing an explanation of the cause of death. The incident raises concerns regarding detention practices and transparency in Tibet, potentially exacerbating international scrutiny of China's handling of religious minorities and human rights issues.",
       "category": "foreign_relations",
       "severity": "medium",
       "sources_used": [
         "Radio Free Asia"
       ],
-      "original_link": "https://rfa.org/english/china/2026/12/16/china-trump-taiwan-leader-action/",
-      "published": "Wed, 16 Dec 2026 14:45:29 +0000",
+      "original_link": "https://rfa.org/english/tibet/2026/12/15/tibet-monk-dies-police-custody/",
+      "published": "Tue, 15 Dec 2026 21:29:11 +0000",
       "raw_source": "Radio Free Asia"
     },
     {
-      "headline": "US lawmakers vote to ban Chinese vehicle sales until 2042",
-      "brief": "US lawmakers have passed a measure to formally ban Chinese vehicle sales until 2042, though the action is largely symbolic as Chinese automobiles are already effectively prohibited through existing high tariffs. The vote reflects ongoing US-China technological and economic competition, particularly regarding advanced automotive manufacturing and electric vehicle development. The legislative action signals continued congressional commitment to restricting Chinese market access in the automotive sector.",
-      "category": "economy",
+      "headline": "Vietnam expands AI surveillance cameras nationwide following Chinese model",
+      "brief": "Vietnam is implementing a nationwide rollout of AI-powered cameras for citizen behavior tracking after successful pilot testing earlier this year. The initiative mirrors China's advanced surveillance infrastructure, indicating Vietnam's adoption of similar population monitoring technologies. This development reflects increasing regional alignment on surveillance capabilities and raises implications for civil liberties and democratic governance in Southeast Asia.",
+      "category": "foreign_relations",
+      "severity": "medium",
+      "sources_used": [
+        "Radio Free Asia"
+      ],
+      "original_link": "https://rfa.org/english/vietnam/2026/12/18/vietnam-ai-cameras-china/",
+      "published": "Fri, 18 Dec 2026 19:58:35 +0000",
+      "raw_source": "Radio Free Asia"
+    },
+    {
+      "headline": "Hong Kong activist Joshua Wong sentenced to 10 years imprisonment",
+      "brief": "Hong Kong pro-democracy activist Joshua Wong has been jailed for 10 years, with communications to friends indicating concerns about isolation and being forgotten during his incarceration. The sentencing reflects ongoing suppression of dissent in Hong Kong following the 2020 National Security Law. This case underscores Beijing's continued enforcement of political control in the territory through extended criminal penalties against prominent opposition figures.",
+      "category": "foreign_relations",
       "severity": "medium",
       "sources_used": [
         "BBC News"
       ],
-      "original_link": "https://www.bbc.co.uk/news/articles/c6g7llryv48ko?at_medium=RSS&at_campaign=rss",
-      "published": "Thu, 17 Dec 2026 16:30:26 GMT",
+      "original_link": "https://www.bbc.co.uk/news/articles/crkgvv488pj9o?at_medium=RSS&at_campaign=rss",
+      "published": "Fri, 18 Dec 2026 23:01:59 GMT",
       "raw_source": "BBC News"
     },
     {
-      "headline": "Trump and Xi present opposing trade visions at G20 summit",
-      "brief": "At the G20 summit in Miami, President Trump promoted US oil exports to China while President Xi cautioned against protectionist policies, reflecting divergent approaches to global trade. The contrasting positions signal continued US-China economic tensions and differing views on trade liberalization. These competing narratives set the stage for bilateral discussions and may influence broader G20 consensus on trade policy.",
-      "category": "foreign_relations",
-      "severity": "medium",
-      "sources_used": [
-        "Radio Free Asia"
-      ],
-      "original_link": "https://rfa.org/english/china/2026/12/15/g20-trump-china-us-oil-exports/",
-      "published": "Tue, 15 Dec 2026 01:45:25 +0000",
-      "raw_source": "Radio Free Asia"
-    },
-    {
-      "headline": "China sentences Kazakh author to 7.5 years without explanation",
-      "brief": "Chinese authorities have imprisoned award-winning ethnic Kazakh writer Zhengis Reskhan for 7.5 years without disclosing charges or justification to his family. His son has subsequently fled to Norway seeking asylum. The case highlights ongoing concerns about judicial transparency and treatment of ethnic minorities in China's legal system.",
-      "category": "foreign_relations",
-      "severity": "medium",
-      "sources_used": [
-        "Radio Free Asia"
-      ],
-      "original_link": "https://rfa.org/english/china/2026/12/08/china-xinjiang-zhengis-reskhan-sentence/",
-      "published": "Tue, 08 Dec 2026 16:56:04 +0000",
-      "raw_source": "Radio Free Asia"
-    },
-    {
-      "headline": "Hong Kong government disputes US congressional report on political prosecution",
-      "brief": "Hong Kong authorities issued a 4,444-word rebuttal to the US Congressional-Executive Commission on China's annual report, which accused city officials of prosecuting political opposition. The response characterizes the accusations as \"untrue slander and smears.\" This exchange reflects escalating US-China tensions over governance and human rights assessments in Hong Kong.",
-      "category": "foreign_relations",
-      "severity": "medium",
-      "sources_used": [
-        "Hong Kong - South China Morning Post"
-      ],
-      "original_link": "https://www.scmp.com/news/hong-kong/politics/article/3378563/hong-kong-government-slams-us-reports-smears-about-prosecutions-opponents",
-      "published": "Fri, 18 Dec 2026 04:48:03 +0000",
-      "raw_source": "Hong Kong - South China Morning Post"
-    },
-    {
-      "headline": "China's 10-year bond yield hits record low amid economic weakness",
-      "brief": "China's 10-year government bond yield fell to a record low of 1.5 percent as investors shift toward safer assets amid economic concerns and sustained weakness in mainland equities since July. The decline reflects growing risk aversion in Chinese financial markets, particularly in the technology sector, signaling investor concerns about economic growth prospects. The widening gap between Chinese and US Treasury yields may have implications for capital flows and currency valuations.",
-      "category": "economy",
-      "severity": "medium",
-      "sources_used": [
-        "Banking & Finance - South China Morning Post"
-      ],
-      "original_link": "https://www.scmp.com/business/banking-finance/article/3378286/why-chinas-10-year-bond-yield-has-fallen-record-low",
-      "published": "Wed, 16 Dec 2026 07:02:50 +0000",
-      "raw_source": "Banking & Finance - South China Morning Post"
-    },
-    {
-      "headline": "Geopolitical risks top business concerns in Hong Kong, Singapore for 2027",
-      "brief": "A survey of businesses in Hong Kong and Singapore reveals that 46 percent identify geopolitical issues\u2014including US tariffs, US-China tensions, and Middle East conflicts\u2014as their primary concern for 2027. This represents a shift in business priorities as companies navigate both rising operational costs in the current year and escalating international tensions. The finding suggests that regional businesses increasingly view geopolitical uncertainty as a greater threat to operations than traditional economic factors.",
-      "category": "economy",
-      "severity": "medium",
-      "sources_used": [
-        "Banking & Finance - South China Morning Post"
-      ],
-      "original_link": "https://www.scmp.com/business/companies/article/3378267/geopolitics-eclipses-costs-top-2027-worry-hong-kong-singapore-businesses-survey",
-      "published": "Wed, 16 Dec 2026 10:00:11 +0000",
-      "raw_source": "Banking & Finance - South China Morning Post"
-    },
-    {
-      "headline": "Hong Kong banking infrastructure experiences cybersecurity incidents",
-      "brief": "Hong Kong's interbank clearing agency and banking industry body temporarily suspended their public websites on Friday to address cybersecurity concerns and implement enhanced security measures. The suspensions highlight vulnerabilities in critical financial infrastructure and could disrupt banking operations if not quickly resolved. This incident underscores ongoing cybersecurity risks facing Hong Kong's financial sector.",
+      "headline": "Hong Kong banking infrastructure temporarily offline for cybersecurity upgrades",
+      "brief": "Hong Kong's interbank clearing agency and banking industry body suspended their public websites Friday after detecting unusual activity, implementing enhanced security measures. The incident highlights vulnerability in critical financial infrastructure and may temporarily disrupt banking operations, though both organizations aim to restore normal services promptly.",
       "category": "economy",
       "severity": "medium",
       "sources_used": [
@@ -205,63 +145,39 @@
       "raw_source": "Banking & Finance - South China Morning Post"
     },
     {
-      "headline": "AIIB plans record $15 billion borrowing increase for 2027",
-      "brief": "The Asian Infrastructure Investment Bank plans to raise approximately $15 billion in 2027, a 36 percent increase from its 2024 record of $11 billion, driven by growing demand for infrastructure financing from borrowers in emerging markets. The expansion reflects AIIB's enhanced crisis-response capabilities and multicurrency issuance strategies amid tightening external financing conditions and geopolitical uncertainties affecting developing economies.",
-      "category": "economy",
-      "severity": "medium",
-      "sources_used": [
-        "Banking & Finance - South China Morning Post"
-      ],
-      "original_link": "https://www.scmp.com/business/banking-finance/article/3378620/aiib-plans-record-us15-billion-borrowing-2027-demand-loans-grows",
-      "published": "Fri, 18 Dec 2026 11:00:06 +0000",
-      "raw_source": "Banking & Finance - South China Morning Post"
-    },
-    {
-      "headline": "Chinese Foreign Minister to Discuss Policy at CSIS Forum",
-      "brief": "Wang Yi, China's Minister of Foreign Affairs, participated in a CSIS Statesmen's Forum webcast in February 2016 to discuss Chinese foreign policy and U.S.-China relations. The forum provided a platform for high-level dialogue on bilateral strategic issues between the two powers during a period of significant regional tensions.",
+      "headline": "China Promotes Internet Sovereignty as Global Governance Model",
+      "brief": "China is advancing an \"Internet sovereignty\" initiative to reshape global Internet governance principles, positioning state control over digital infrastructure as a key governing concept. This effort represents a significant challenge to the existing open Internet model and reflects China's strategic approach to cyberspace as a domain requiring national sovereignty and control. The initiative has implications for international cybersecurity frameworks, data governance, and technology policy globally.",
       "category": "foreign_relations",
       "severity": "medium",
       "sources_used": [
         "CSIS"
       ],
-      "original_link": "https://www.csis.org/events/statesmens-forum-wang-yi-minister-foreign-affairs-prc",
-      "published": "Fri, 19 Feb 2016 22:13:26 +0000",
+      "original_link": "https://www.csis.org/events/china-reality-check-chinas-internet-sovereignty-initiative-origins-and-consequences",
+      "published": "Tue, 16 Feb 2016 16:49:43 +0000",
       "raw_source": "CSIS"
     },
     {
-      "headline": "China-North Korea Differences Create Strategic Opportunities and Risks",
-      "brief": "The article examines how divergences between China and North Korea's interests and policies can be leveraged or exploited by Kim Jong Un depending on circumstances. These differences suggest potential fractures in the China-North Korea alliance that could affect regional stability and Beijing's influence over Pyongyang's military and nuclear activities.",
-      "category": "military",
+      "headline": "China Integrates AI Into Humanities Education Rather Than Replacing It",
+      "brief": "China is adapting humanities instruction to incorporate artificial intelligence rather than eliminating traditional disciplines. This educational approach suggests China is developing integrated human-AI capabilities across multiple sectors, including strategic domains. The integration of AI with humanities training could enhance China's development of personnel skilled in both technical and analytical capabilities.",
+      "category": "economy",
       "severity": "medium",
       "sources_used": [
         "The Diplomat"
       ],
-      "original_link": "https://thediplomat.com/2026/12/why-the-differences-between-china-and-north-korea-matter/",
-      "published": "Thu, 17 Dec 2026 01:22:00 +0900",
+      "original_link": "https://thediplomat.com/2026/12/china-isnt-killing-the-humanities/",
+      "published": "Fri, 18 Dec 2026 22:42:00 +0900",
       "raw_source": "The Diplomat"
     },
     {
-      "headline": "Ukraine strikes Russian bridge connecting to Crimea",
-      "brief": "Ukraine conducted a strike on a Russian bridge serving as a key transport link to Crimea, prompting Russia to temporarily suspend train services across the structure. While the full extent of damage remains unclear, the attack demonstrates continued Ukrainian capability to target critical Russian infrastructure in occupied territories. This incident reflects ongoing military operations affecting strategic supply routes between Russia and Crimea.",
-      "category": "military",
-      "severity": "medium",
-      "sources_used": [
-        "BBC News"
-      ],
-      "original_link": "https://www.bbc.co.uk/news/articles/cvglrr7804rro?at_medium=RSS&at_campaign=rss",
-      "published": "Fri, 18 Dec 2026 15:16:26 GMT",
-      "raw_source": "BBC News"
-    },
-    {
-      "headline": "Hong Kong insurer Blue Cross experiences cyberattack, suspends online services",
-      "brief": "Blue Cross, a major Hong Kong insurer, suspended all online and mobile app services after detecting a cyberattack on its computer systems. The company stated no unauthorized access to customer data has been confirmed as of the incident's discovery. This incident highlights cybersecurity vulnerabilities in Hong Kong's financial services sector and raises questions about operational resilience in critical infrastructure.",
-      "category": "economy",
-      "severity": "medium",
+      "headline": "Hong Kong bans smart glasses from university entrance exams",
+      "brief": "Hong Kong's education authorities have implemented new anti-cheating measures prohibiting smart glasses with AI or augmented reality features during the Diploma of Secondary Education (DSE) examination, effective next year for candidates in Hong Kong and mainland China. The ban follows documented cases of AI-assisted cheating using such devices in the city and internationally, representing an escalating challenge to examination integrity in the region.",
+      "category": "foreign_relations",
+      "severity": "low",
       "sources_used": [
         "Hong Kong - South China Morning Post"
       ],
-      "original_link": "https://www.scmp.com/news/hong-kong/law-and-crime/article/3378539/hong-kong-insurer-blue-cross-halts-online-app-services-after-detecting-cyberattack",
-      "published": "Fri, 18 Dec 2026 01:13:59 +0000",
+      "original_link": "https://www.scmp.com/news/hong-kong/society/article/3378661/eye-exam-smart-glasses-banned-dse-violators-disqualified",
+      "published": "Fri, 18 Dec 2026 13:29:25 +0000",
       "raw_source": "Hong Kong - South China Morning Post"
     }
   ],
@@ -281,52 +197,52 @@
     {
       "country": "United States",
       "status": "Tense",
-      "summary": "China-US relations remain strained due to trade tensions, technology competition, geopolitical rivalry, and disputes over Taiwan and the South China Sea."
+      "summary": "China-US relations remain strained over trade, technology competition, Taiwan, and strategic rivalry despite periodic diplomatic engagements."
     },
     {
       "country": "Russia",
       "status": "Cooperative",
-      "summary": "China and Russia maintain a strategic partnership with deepening energy ties and diplomatic coordination, though China remains officially neutral on the Ukraine conflict."
+      "summary": "China and Russia maintain a strategic partnership with deepening economic and military ties, though China remains officially non-aligned on Ukraine."
     },
     {
       "country": "European Union",
       "status": "Neutral",
-      "summary": "EU-China relations are mixed, balancing trade interdependence with growing concerns over human rights, industrial competition, and geopolitical alignment with the US."
+      "summary": "China-EU relations are mixed, balancing trade interdependence with growing concerns over human rights, security, and economic coercion."
     },
     {
       "country": "Taiwan",
       "status": "Hostile",
-      "summary": "China views Taiwan as a renegade province and has increased military pressure and diplomatic isolation, while rejecting Taiwan's democratic governance as illegitimate."
+      "summary": "China maintains a hostile stance toward Taiwan's democratic government, refusing to renounce force and viewing reunification as a core national interest."
     },
     {
       "country": "Japan",
       "status": "Tense",
-      "summary": "Japan-China relations remain strained over historical grievances, territorial disputes in the East China Sea, and strategic competition in regional security."
+      "summary": "China-Japan relations remain tense due to historical grievances, territorial disputes over the Senkaku Islands, and strategic competition in Asia."
     },
     {
       "country": "India",
       "status": "Tense",
-      "summary": "China-India relations are marked by border disputes, military tensions in the Himalayas, and strategic rivalry for regional influence in South Asia."
+      "summary": "China-India relations are strained following border clashes in Ladakh and broader strategic competition for influence in South Asia."
     },
     {
       "country": "Saudi Arabia",
       "status": "Cooperative",
-      "summary": "China and Saudi Arabia maintain pragmatic economic and energy ties, with China as a major buyer of Saudi oil and investor in regional projects."
+      "summary": "China and Saudi Arabia maintain pragmatic economic and energy ties, with China avoiding regional political disputes while deepening bilateral cooperation."
     },
     {
       "country": "Philippines",
       "status": "Neutral",
-      "summary": "Philippine-China relations fluctuate between economic cooperation and maritime tensions over disputed territories in the South China Sea."
+      "summary": "China-Philippines relations fluctuate between cooperation on economic issues and tensions over South China Sea disputes and resource competition."
     },
     {
       "country": "Brazil",
       "status": "Cooperative",
-      "summary": "China and Brazil maintain strong trade relations centered on natural resources and agricultural exports, with general diplomatic cooperation despite occasional tensions."
+      "summary": "China and Brazil maintain cooperative economic relations centered on trade and investment, despite occasional diplomatic differences."
     },
     {
       "country": "Australia",
       "status": "Tense",
-      "summary": "Australia-China relations remain strained following Australian calls for COVID-19 investigations and China's subsequent trade restrictions and diplomatic pressure."
+      "summary": "China-Australia relations remain strained following Australia's national security concerns and Chinese retaliatory trade measures on multiple sectors."
     }
   ]
 }
