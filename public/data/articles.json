@@ -1,68 +1,116 @@
 {
-  "date": "2026-12-21",
+  "date": "2026-12-22",
   "metrics": {
-    "sources_scanned": 5,
-    "articles_total": 15,
+    "sources_scanned": 7,
+    "articles_total": 19,
     "high_priority": 3,
     "by_category": {
-      "economy": 4,
-      "military": 2,
-      "foreign_relations": 9
+      "economy": 10,
+      "foreign_relations": 8,
+      "military": 1
     },
-    "updated_at": "2026-12-21T19:37:48.712203Z"
+    "updated_at": "2026-12-22T17:36:06.258374Z"
   },
   "articles": [
     {
-      "headline": "Japan approves major defence spending increase citing China threat",
-      "brief": "Japan has approved a significant boost to defence spending, designating China as its \"greatest strategic challenge\" in response to regional security concerns. China has criticized the move as threatening to regional peace. The decision reflects Japan's escalating military posture in response to perceived Chinese strategic expansion in the region.",
-      "category": "military",
-      "severity": "high",
-      "sources_used": [
-        "BBC News"
-      ],
-      "original_link": "https://www.bbc.co.uk/news/articles/c804w4evprzko?at_medium=RSS&at_campaign=rss",
-      "published": "Sat, 19 Dec 2026 03:10:23 GMT",
-      "raw_source": "BBC News"
-    },
-    {
-      "headline": "China-US Competition Enters Strategic Stalemate Phase",
-      "brief": "China and the United States are transitioning into a competitive phase where neither nation can unilaterally control the trajectory of their rivalry. This strategic equilibrium has significant implications for global stability and the international order, as outcomes will depend increasingly on mutual actions rather than unilateral capabilities. The shift suggests a prolonged period of managed competition with potential consequences for allied nations and global security arrangements.",
-      "category": "military",
-      "severity": "high",
-      "sources_used": [
-        "The Diplomat"
-      ],
-      "original_link": "https://thediplomat.com/2026/12/what-a-china-us-strategic-stalemate-means-for-the-world/",
-      "published": "Sat, 19 Dec 2026 00:22:00 +0900",
-      "raw_source": "The Diplomat"
-    },
-    {
-      "headline": "Hong Kong activist Joshua Wong sentenced to 10 years imprisonment",
-      "brief": "Hong Kong pro-democracy activist Joshua Wong has been jailed for 10 years, with communications from prison indicating concerns about being forgotten by supporters. The sentencing reflects ongoing Beijing-backed efforts to suppress dissent in Hong Kong and demonstrates the enforcement of national security legislation against political activists. This development underscores the deteriorating civil liberties situation in Hong Kong and may influence international perceptions of the territory's autonomy.",
+      "headline": "Trump minimizes Taiwan discussion with Xi; US arms sale pending",
+      "brief": "During talks with Chinese President Xi Jinping, Trump stated that Taiwan was barely discussed, contradicting Beijing's characterization of the conversation. Taiwan remains focused on obtaining approval for a delayed $14 billion US military arms package, highlighting ongoing strategic competition between Washington and Beijing over the island's security.",
       "category": "foreign_relations",
       "severity": "high",
       "sources_used": [
-        "BBC News"
+        "Radio Free Asia"
       ],
-      "original_link": "https://www.bbc.co.uk/news/articles/crkgvv488pj9o?at_medium=RSS&at_campaign=rss",
-      "published": "Fri, 18 Dec 2026 23:01:59 GMT",
-      "raw_source": "BBC News"
+      "original_link": "https://rfa.org/english/china/2026/12/18/china-trump-xi-taiwan-arms-sales/",
+      "published": "Fri, 18 Dec 2026 03:34:11 +0000",
+      "raw_source": "Radio Free Asia"
     },
     {
-      "headline": "China threatens countermeasures against US AI chip export restrictions",
-      "brief": "China has announced it will take measures in response to US laws restricting artificial intelligence chip exports, following Congressional scrutiny of Nvidia over potential smuggling of advanced chips into China. The escalating trade dispute over semiconductor technology reflects broader US-China competition in AI capabilities and strategic technology control. This development signals potential retaliatory actions that could further strain bilateral trade relations and disrupt global semiconductor supply chains.",
+      "headline": "Hong Kong national security law expands into civilian daily life",
+      "brief": "A US congressional report documents how China's national security measures in Hong Kong increasingly extend beyond traditional political domains into everyday activities including literature and civic participation. The widening scope of security controls affects residents' access to information and engagement in democratic processes, reflecting Beijing's comprehensive approach to governance in the territory. This expansion has significant implications for Hong Kong's autonomy and international perceptions of civil liberties in the region.",
+      "category": "foreign_relations",
+      "severity": "high",
+      "sources_used": [
+        "Radio Free Asia"
+      ],
+      "original_link": "https://rfa.org/english/china/2026/12/17/china-us-congressional-report-hong-kong/",
+      "published": "Thu, 17 Dec 2026 15:00:24 +0000",
+      "raw_source": "Radio Free Asia"
+    },
+    {
+      "headline": "China Positions Itself as Alternative Global Power Center",
+      "brief": "China is actively positioning itself to lead an alternative world order as it perceives U.S. influence fragmenting under internal divisions and strained alliances. Beijing has built substantial support among developing nations and multilateral institutions by offering economic alternatives to traditional U.S.-led frameworks. This shift has significant implications for the restructuring of global economic partnerships and trade relationships.",
+      "category": "economy",
+      "severity": "high",
+      "sources_used": [
+        "FA RSS"
+      ],
+      "original_link": "https://www.foreignaffairs.com/china/chinas-new-world-order-kevin-rudd",
+      "published": "Tue, 15 Dec 2026 00:00:00 -0500",
+      "raw_source": "FA RSS"
+    },
+    {
+      "headline": "China, EU condemn US restrictions on AI chip exports",
+      "brief": "The United States has implemented new laws restricting exports of advanced artificial intelligence chips, prompting both China and the European Union to issue formal criticisms. Beijing's Commerce Ministry has signaled it will pursue countermeasures if the restrictions continue. The move represents a significant escalation in technology-focused economic competition and threatens to deepen US-China trade tensions.",
       "category": "economy",
       "severity": "medium",
       "sources_used": [
         "BBC News"
       ],
-      "original_link": "https://www.bbc.co.uk/news/articles/cqp88nw0nxyyo?at_medium=RSS&at_campaign=rss",
-      "published": "Mon, 21 Dec 2026 15:54:41 GMT",
+      "original_link": "https://www.bbc.co.uk/news/articles/ckq66r34m9z0o?at_medium=RSS&at_campaign=rss",
+      "published": "Tue, 22 Dec 2026 14:38:28 GMT",
       "raw_source": "BBC News"
     },
     {
-      "headline": "Hong Kong, Indonesia establish direct yuan-rupiah settlement framework",
-      "brief": "Hong Kong and Indonesia have launched a direct currency settlement mechanism allowing designated banks to convert and settle the offshore yuan and rupiah without intermediaries, reducing reliance on US dollar transactions. The framework, announced following a central bank meeting in Jakarta, represents efforts by Beijing and regional partners to expand local-currency use in cross-border trade and investment. This development reflects ongoing de-dollarization initiatives among Asian economies seeking to reduce exposure to US financial systems.",
+      "headline": "US lawmakers vote to formalize ban on Chinese vehicle sales until 2042",
+      "brief": "US lawmakers have passed a measure to formally prohibit Chinese vehicle sales in the American market through 2042, though Chinese automobiles are already effectively blocked by existing high tariffs. The legislative action is largely symbolic, codifying restrictions already in place through trade policy rather than introducing new barriers. The move reflects ongoing US efforts to restrict Chinese economic influence in strategic sectors and signals sustained political commitment to limiting Beijing's market access.",
+      "category": "economy",
+      "severity": "medium",
+      "sources_used": [
+        "BBC News"
+      ],
+      "original_link": "https://www.bbc.co.uk/news/articles/c6g7llryv48ko?at_medium=RSS&at_campaign=rss",
+      "published": "Thu, 17 Dec 2026 16:30:26 GMT",
+      "raw_source": "BBC News"
+    },
+    {
+      "headline": "China claims Trump opposition to Taiwan leader at G20 summit",
+      "brief": "China stated that the United States opposes actions by Taiwan's leader during G20 summit discussions, though Washington has not confirmed this account. The summit concluded without announced agreements on AI safety or trade issues, suggesting limited progress on major bilateral concerns. The unconfirmed nature of China's claim and lack of substantive outcomes indicate potential diplomatic friction and ongoing U.S.-China-Taiwan triangulation.",
+      "category": "foreign_relations",
+      "severity": "medium",
+      "sources_used": [
+        "Radio Free Asia"
+      ],
+      "original_link": "https://rfa.org/english/china/2026/12/16/china-trump-taiwan-leader-action/",
+      "published": "Wed, 16 Dec 2026 14:45:29 +0000",
+      "raw_source": "Radio Free Asia"
+    },
+    {
+      "headline": "Trump and Xi present opposing trade visions at G20 summit",
+      "brief": "At the G20 summit in Miami, President Trump promoted U.S. oil exports to China while Xi Jinping warned against protectionist trade policies, reflecting fundamentally divergent approaches to global commerce. The contrasting positions signal potential friction in U.S.-China trade relations and foreshadow substantive disagreements in bilateral discussions. This exchange underscores ongoing tensions between the two powers over market access and trade barriers.",
+      "category": "foreign_relations",
+      "severity": "medium",
+      "sources_used": [
+        "Radio Free Asia"
+      ],
+      "original_link": "https://rfa.org/english/china/2026/12/15/g20-trump-china-us-oil-exports/",
+      "published": "Tue, 15 Dec 2026 01:45:25 +0000",
+      "raw_source": "Radio Free Asia"
+    },
+    {
+      "headline": "China and Vietnam conduct joint counterterrorism exercises",
+      "brief": "China and Vietnam have conducted counterterrorism exercises that serve primarily political rather than immediate security objectives. The exercises demonstrate bilateral military cooperation and coordination between the two neighboring countries. This activity reflects strategic signaling regarding regional security alignment and diplomatic engagement beyond addressing specific terrorist threats.",
+      "category": "military",
+      "severity": "medium",
+      "sources_used": [
+        "The Diplomat"
+      ],
+      "original_link": "https://thediplomat.com/2026/12/the-significance-of-china-vietnam-counterterrorism-exercises/",
+      "published": "Sat, 19 Dec 2026 01:05:00 +0900",
+      "raw_source": "The Diplomat"
+    },
+    {
+      "headline": "Hong Kong and Indonesia enable direct yuan-rupiah trade settlement",
+      "brief": "Hong Kong and Indonesia have established a framework allowing designated banks to settle cross-border transactions directly in yuan and rupiah, bypassing the US dollar. The initiative, announced following a central bank meeting in Jakarta, reflects efforts by both jurisdictions to increase local-currency usage in trade and investment. This development represents a gradual shift in settlement currency preferences within regional financial systems.",
       "category": "economy",
       "severity": "medium",
       "sources_used": [
@@ -73,116 +121,116 @@
       "raw_source": "Banking & Finance - South China Morning Post"
     },
     {
-      "headline": "China Restricts Historical Narratives on 1644 Period",
-      "brief": "China has banned the '1644 view of history,' a historical interpretation that challenges Beijing's official ethnic and national narratives. This censorship of academic debate reflects efforts to control historical discourse around sensitive periods regarding ethnic minorities and national identity. The move signals concerns about alternative historical interpretations that could undermine state-sanctioned national humiliation narratives used to justify military modernization and assertive foreign policy.",
-      "category": "foreign_relations",
-      "severity": "medium",
-      "sources_used": [
-        "The Diplomat"
-      ],
-      "original_link": "https://thediplomat.com/2026/12/why-china-banned-the-1644-view-of-history/",
-      "published": "Fri, 18 Dec 2026 23:18:00 +0900",
-      "raw_source": "The Diplomat"
-    },
-    {
-      "headline": "Tibetan Buddhist monk dies in Chinese police custody without explanation",
-      "brief": "Tibetan Buddhist monk Kelsang Tsultrim died while in Chinese police custody, with authorities returning his ashes to relatives without providing details about the circumstances of his death. The incident raises concerns about detainee treatment and transparency in Tibet, potentially intensifying international scrutiny of Chinese authorities' handling of religious minorities. This event may further strain China's foreign relations with countries and organizations focused on human rights advocacy.",
+      "headline": "China's alleged suppression of Tibetan activists at G20 raises concerns",
+      "brief": "Rights groups have documented assaults on Tibetan activists during G20 proceedings, allegedly perpetrated or facilitated by Chinese authorities. The incidents highlight concerns that participating nations may be prioritizing economic interests over human rights advocacy, potentially limiting coordinated international responses to Beijing's actions. The events underscore tensions between economic engagement with China and pressure to address alleged rights violations.",
       "category": "foreign_relations",
       "severity": "medium",
       "sources_used": [
         "Radio Free Asia"
       ],
-      "original_link": "https://rfa.org/english/tibet/2026/12/15/tibet-monk-dies-police-custody/",
-      "published": "Tue, 15 Dec 2026 21:29:11 +0000",
+      "original_link": "https://rfa.org/english/tibet/2026/12/21/tibet-g20-transnational-repression-concerns/",
+      "published": "Mon, 21 Dec 2026 20:49:08 +0000",
       "raw_source": "Radio Free Asia"
     },
     {
-      "headline": "Vietnam expands AI surveillance cameras modeled on Chinese system",
-      "brief": "Vietnam is conducting a nationwide rollout of AI-powered surveillance cameras to monitor citizen behavior, following pilot testing earlier this year. The system is based on technology adopted from China's mass surveillance infrastructure. This expansion signals Vietnam's increasing alignment with Chinese surveillance methods and raises implications for regional digital governance practices.",
+      "headline": "China Investigates Three MERS Cases in Northwestern Region",
+      "brief": "Chinese officials are investigating the emergence of three Middle East Respiratory Syndrome cases in the country's northwest, with one fatality and two additional cases confirmed. The outbreak source remains unknown and under investigation. While the immediate case count is limited, any novel infectious disease outbreak warrants monitoring given China's role as a major global hub for population movement and trade.",
       "category": "foreign_relations",
       "severity": "medium",
       "sources_used": [
-        "Radio Free Asia"
+        "NYT > World News"
       ],
-      "original_link": "https://rfa.org/english/vietnam/2026/12/18/vietnam-ai-cameras-china/",
-      "published": "Fri, 18 Dec 2026 19:58:35 +0000",
-      "raw_source": "Radio Free Asia"
+      "original_link": "https://www.nytimes.com/2026/12/22/world/asia/mers-cases-china-symptoms-virus.html",
+      "published": "Tue, 22 Dec 2026 14:28:54 +0000",
+      "raw_source": "NYT > World News"
     },
     {
-      "headline": "Hong Kong security measures expand into civilian and cultural spheres",
-      "brief": "A U.S. congressional report indicates that national security controls in Hong Kong are increasingly extending beyond traditional governance into everyday civilian activities, including access to books and cultural expression. The widening scope of security measures reflects the expanding application of security frameworks to multiple aspects of daily life. This development has implications for Hong Kong's autonomy and the broader U.S.-China relationship regarding governance standards.",
-      "category": "foreign_relations",
+      "headline": "Hong Kong faces heightened cybersecurity risks during holiday period",
+      "brief": "Hong Kong cybersecurity experts warn of increased cyberattack risks during holidays when IT specialists are offline, with smaller businesses and NGOs identified as particularly vulnerable targets. Experts recommend organizations minimize data collection and strengthen security protocols to reduce exposure risks during the peak threat period.",
+      "category": "economy",
       "severity": "medium",
       "sources_used": [
-        "Radio Free Asia"
+        "Hong Kong - South China Morning Post"
       ],
-      "original_link": "https://rfa.org/english/china/2026/12/17/china-us-congressional-report-hong-kong/",
-      "published": "Thu, 17 Dec 2026 15:00:24 +0000",
-      "raw_source": "Radio Free Asia"
+      "original_link": "https://www.scmp.com/news/hong-kong/society/article/3379026/hong-kong-braces-cyberattack-surge-over-holidays-it-experts-go-offline",
+      "published": "Tue, 22 Dec 2026 11:57:59 +0000",
+      "raw_source": "Hong Kong - South China Morning Post"
     },
     {
-      "headline": "Hong Kong brokers targeted by cyberattacks causing unauthorised trades",
-      "brief": "Hong Kong's Securities and Futures Commission disclosed that multiple brokerages experienced unauthorised transactions in client accounts during December, prompting regulators to mandate enhanced cybersecurity measures. The incident reveals vulnerability in Hong Kong's financial infrastructure to cyber threats, with potential implications for investor confidence and regulatory oversight of the financial sector.",
+      "headline": "Hong Kong regulator mandates AI-enhanced cybersecurity for banking sector",
+      "brief": "The Hong Kong Monetary Authority has launched measures requiring banks to upgrade cybersecurity defenses using artificial intelligence to counter an escalating wave of AI-enabled cyberattacks targeting the city's financial institutions. The HKMA's directive reflects growing concerns that hackers are increasingly leveraging AI tools to attack Hong Kong companies, necessitating corresponding technological countermeasures in the banking system. This regulatory push underscores heightened financial sector vulnerability to advanced cyber threats and potential risks to Hong Kong's financial stability.",
       "category": "economy",
       "severity": "medium",
       "sources_used": [
         "Banking & Finance - South China Morning Post"
       ],
-      "original_link": "https://www.scmp.com/business/banking-finance/article/3378889/string-hong-kong-brokers-suffer-unauthorised-trades-amid-cyberattacks-sfc",
-      "published": "Mon, 21 Dec 2026 13:41:01 +0000",
+      "original_link": "https://www.scmp.com/business/banking-finance/article/3378875/hkma-launches-push-bolster-banks-ai-defences-against-cyberattacks",
+      "published": "Mon, 21 Dec 2026 11:24:45 +0000",
       "raw_source": "Banking & Finance - South China Morning Post"
     },
     {
-      "headline": "Hong Kong banking infrastructure temporarily offline for cybersecurity upgrades",
-      "brief": "Hong Kong's interbank clearing agency and banking industry association suspended their public websites Friday following detection of unusual activity, implementing enhanced security measures. The temporary outages highlight cybersecurity vulnerabilities in Hong Kong's financial infrastructure, though normal operations are expected to resume shortly with upgraded protections.",
+      "headline": "Hong Kong financial sector increases cybersecurity posture ahead of Christmas",
+      "brief": "Hong Kong financial services employees are canceling Christmas holidays to monitor systems and defend against anticipated cyberattacks during the holiday period. Industry sources indicate that hackers typically target financial institutions when staff are absent, creating elevated operational risk. This precautionary measure reflects sector-wide concern about recent hacking incidents and potential threats to Hong Kong's financial stability.",
       "category": "economy",
       "severity": "medium",
       "sources_used": [
         "Banking & Finance - South China Morning Post"
       ],
-      "original_link": "https://www.scmp.com/business/banking-finance/article/3378593/hong-kong-banking-body-clearing-agency-briefly-suspend-websites-amid-cybersecurity-worries",
-      "published": "Fri, 18 Dec 2026 07:00:44 +0000",
+      "original_link": "https://www.scmp.com/business/banking-finance/article/3378945/hong-kong-finance-staff-scrap-christmas-holidays-amid-cyberattack-fears-sources-say",
+      "published": "Tue, 22 Dec 2026 06:00:16 +0000",
       "raw_source": "Banking & Finance - South China Morning Post"
     },
     {
-      "headline": "Hong Kong proposes 48-hour data breach reporting requirement amid cyberattacks",
-      "brief": "Hong Kong authorities are advocating for a mandatory 48-hour deadline for companies to report data breaches, citing the need for rapid public notification amid AI-powered cyberattacks. Over 7.5 million records have been compromised in the region over the past two months, prompting lawmakers to scrutinize the government's proposed privacy law overhaul. The measure reflects growing concerns about cybersecurity vulnerabilities and information protection standards in Hong Kong.",
+      "headline": "Hong Kong Infrastructure Bond Issuance Surges 18% Amid Development Push",
+      "brief": "Hong Kong's infrastructure bond issuance increased 18% year-on-year to HK$124.1 billion in the fiscal year ended March, driven by government financing of major construction projects including the Northern Metropolis initiative. Cumulative issuance since program launch in 2024-25 reached HK$229.3 billion, with all proceeds allocated to infrastructure development. This expansion reflects Hong Kong's commitment to large-scale construction financing and regional development integration.",
+      "category": "economy",
+      "severity": "medium",
+      "sources_used": [
+        "Banking & Finance - South China Morning Post"
+      ],
+      "original_link": "https://www.scmp.com/business/china-business/article/3379017/hong-kongs-infrastructure-bond-issuance-rises-18-amid-northern-metropolis-boom",
+      "published": "Tue, 22 Dec 2026 10:49:55 +0000",
+      "raw_source": "Banking & Finance - South China Morning Post"
+    },
+    {
+      "headline": "AIIB Plans Record $15 Billion Borrowing in 2027",
+      "brief": "The Asian Infrastructure Investment Bank plans to raise approximately $15 billion in 2027, a 36 percent increase from its record $11 billion in 2024, driven by growing loan demand from emerging market borrowers. The expansion reflects AIIB's enhanced crisis-response lending and multicurrency issuance strategy amid tightening external financing conditions and geopolitical uncertainties. This trajectory indicates increasing reliance on China-led multilateral financing infrastructure as traditional capital sources face constraints.",
+      "category": "economy",
+      "severity": "medium",
+      "sources_used": [
+        "Banking & Finance - South China Morning Post"
+      ],
+      "original_link": "https://www.scmp.com/business/banking-finance/article/3378620/aiib-plans-record-us15-billion-borrowing-2027-demand-loans-grows",
+      "published": "Fri, 18 Dec 2026 11:00:06 +0000",
+      "raw_source": "Banking & Finance - South China Morning Post"
+    },
+    {
+      "headline": "Hong Kong IPO Market Slows Significantly in December Despite Global Ranking",
+      "brief": "Hong Kong's IPO market is experiencing a notable slowdown in December 2026, with only six companies planning debuts compared to 25 in December 2025, though the market still maintains its position as the world's second-largest IPO hub for the year. The decline reflects reduced activity during what is traditionally peak listing season, as companies typically accelerate debuts before year-end to complete filings before financial statements expire. This trend suggests potential challenges in Hong Kong's financial markets competitiveness and investor confidence despite maintaining its globally significant ranking.",
+      "category": "economy",
+      "severity": "medium",
+      "sources_used": [
+        "Banking & Finance - South China Morning Post"
+      ],
+      "original_link": "https://www.scmp.com/business/banking-finance/article/3378828/hong-kong-ipo-market-set-quiet-year-end-finish-still-ranks-no-2-globally-2026",
+      "published": "Mon, 21 Dec 2026 06:34:57 +0000",
+      "raw_source": "Banking & Finance - South China Morning Post"
+    },
+    {
+      "headline": "Historical Analysis of U.S.-China Diplomatic Normalization Decision",
+      "brief": "The article reflects on the pivotal moment fifty years ago when Washington debated normalizing relations with Beijing, drawing on perspectives from China scholar Richard Solomon who facilitated the initial diplomatic opening under the Nixon administration. The historical retrospective examines the strategic risks and benefits that informed the U.S. decision to establish formal ties with China, a foundational development in modern great power relations.",
       "category": "foreign_relations",
       "severity": "medium",
       "sources_used": [
-        "Hong Kong - South China Morning Post"
+        "FA RSS"
       ],
-      "original_link": "https://www.scmp.com/news/hong-kong/law-and-crime/article/3378894/48-hour-data-breach-reporting-rule-needed-counter-ai-attacks-official-says",
-      "published": "Mon, 21 Dec 2026 14:35:27 +0000",
-      "raw_source": "Hong Kong - South China Morning Post"
+      "original_link": "https://www.foreignaffairs.com/the-back-page/thinking-through-china-problem",
+      "published": "Tue, 15 Dec 2026 00:00:00 -0500",
+      "raw_source": "FA RSS"
     },
     {
-      "headline": "Xi Endorses Hong Kong Chief Executive Lee's Governance Record",
-      "brief": "Chinese President Xi Jinping publicly affirmed Hong Kong Chief Executive John Lee Ka-chiu's administration during Lee's final Beijing visit before his term ends, praising efforts to enhance the city's international competitiveness and economic growth. Xi also commended Lee's implementation of the \"one country, two systems\" framework. This endorsement signals Beijing's continued support for Lee's governance approach and priorities for Hong Kong's economic development.",
-      "category": "foreign_relations",
-      "severity": "medium",
-      "sources_used": [
-        "Hong Kong - South China Morning Post"
-      ],
-      "original_link": "https://www.scmp.com/news/hong-kong/politics/article/3378861/xi-jinping-fully-affirms-hong-kong-leader-john-lees-work-final-duty-visit-term",
-      "published": "Mon, 21 Dec 2026 09:40:57 +0000",
-      "raw_source": "Hong Kong - South China Morning Post"
-    },
-    {
-      "headline": "Prabowo Seeks Balanced Position Between US and China at G20",
-      "brief": "Indonesian President Prabowo's G20 attendance demonstrates Jakarta's strategy to maintain diplomatic accommodation with both the United States and China rather than align exclusively with either power. This balancing approach reflects Indonesia's efforts to preserve strategic flexibility amid great power competition in Southeast Asia. The posture suggests potential constraints on regional military cooperation agreements and shifting alliance dynamics.",
-      "category": "foreign_relations",
-      "severity": "medium",
-      "sources_used": [
-        "The Diplomat"
-      ],
-      "original_link": "https://thediplomat.com/2026/12/what-does-prabowos-g20-attendance-reveal-about-his-position-between-the-great-powers/",
-      "published": "Sat, 19 Dec 2026 00:15:00 +0900",
-      "raw_source": "The Diplomat"
-    },
-    {
-      "headline": "Exiled Chinese activists stage protest at G20 summit",
-      "brief": "Exiled Chinese democracy activists conducted a brief protest at a G20 summit, highlighting ongoing efforts to maintain their movement despite Beijing's expanding diplomatic influence. The incident reflects the persistent challenge faced by opposition groups operating outside China while contending with the government's growing international reach. This underscores tensions between democratic advocacy networks and China's foreign policy objectives in multilateral forums.",
+      "headline": "Chinese dissidents stage protest at G20 summit amid Beijing influence",
+      "brief": "Exiled Chinese activists conducted a brief protest at a G20 event, highlighting ongoing efforts to maintain their democracy movement despite Beijing's expanding international influence. The incident underscores tensions between China's diplomatic engagement and opposition groups' attempts to maintain visibility on the global stage. This reflects broader challenges faced by diaspora activists in sustaining momentum for their cause as China's global reach increases.",
       "category": "foreign_relations",
       "severity": "low",
       "sources_used": [
@@ -209,52 +257,52 @@
     {
       "country": "United States",
       "status": "Tense",
-      "summary": "China-US relations remain strained due to trade disputes, technology restrictions, Taiwan concerns, and strategic competition in the Indo-Pacific."
+      "summary": "China-US relations remain strained due to competition over technology, trade, geopolitics, and Taiwan, with both countries maintaining strategic rivalry despite some diplomatic engagement."
     },
     {
       "country": "Russia",
       "status": "Cooperative",
-      "summary": "China and Russia maintain a partnership of convenience marked by energy cooperation, military coordination, and shared opposition to Western influence, though without formal alliance commitments."
+      "summary": "China and Russia maintain a strategic partnership strengthened by shared interests in opposing Western influence, though China maintains pragmatic distance on Russia's Ukraine conflict."
     },
     {
       "country": "European Union",
-      "status": "Tense",
-      "summary": "EU-China relations are characterized by economic interdependence alongside growing tensions over human rights, industrial policy, and geopolitical competition."
+      "status": "Neutral",
+      "summary": "China-EU relations are mixed, balancing trade interdependence with growing EU concerns over human rights, economic practices, and geopolitical alignment with the US."
     },
     {
       "country": "Taiwan",
       "status": "Hostile",
-      "summary": "China views Taiwan as a renegade province and has increased military pressure while rejecting Taipei's democratic independence, creating a critical flashpoint in regional security."
+      "summary": "China views Taiwan as a breakaway province and maintains military pressure, refusing to renounce force while Taiwan remains independent, creating the most acute flashpoint in Chinese foreign policy."
     },
     {
       "country": "Japan",
       "status": "Tense",
-      "summary": "Japan-China relations oscillate between economic necessity and tension over historical disputes, the Senkaku Islands, and strategic alignment with the United States."
+      "summary": "China-Japan relations are strained by territorial disputes over the Senkaku Islands, historical grievances, competing regional influence, and Japan's alignment with the US security framework."
     },
     {
       "country": "India",
       "status": "Tense",
-      "summary": "India-China relations remain strained following their 2020 border clash, unresolved territorial disputes, and India's strategic pivot toward US-led security partnerships."
+      "summary": "China-India relations are marked by border disputes, military standoffs in Ladakh, strategic rivalry in Asia, and competing influence in South Asia and the Indian Ocean."
     },
     {
       "country": "Saudi Arabia",
       "status": "Cooperative",
-      "summary": "China and Saudi Arabia maintain pragmatic economic and energy ties, with China serving as a major oil customer while avoiding direct involvement in Middle Eastern political disputes."
+      "summary": "China maintains strong energy and economic ties with Saudi Arabia while avoiding direct involvement in Middle Eastern sectarian politics, though the relationship is primarily transactional."
     },
     {
       "country": "Philippines",
-      "status": "Tense",
-      "summary": "Philippine-China relations fluctuate between economic engagement and tensions over South China Sea territorial claims and resource competition."
+      "status": "Neutral",
+      "summary": "China-Philippines relations fluctuate between cooperation on economic issues and tension over South China Sea territorial claims and fishing rights disputes."
     },
     {
       "country": "Brazil",
       "status": "Cooperative",
-      "summary": "China-Brazil relations are primarily transactional, centered on trade and investment with China as Brazil's largest trading partner, though without deep strategic alignment."
+      "summary": "China-Brazil relations are pragmatically cooperative, centered on trade and resource extraction, though Brazil maintains independent foreign policy positions."
     },
     {
       "country": "Australia",
       "status": "Tense",
-      "summary": "Australia-China relations remain strained following trade sanctions and diplomatic disputes rooted in Australian security concerns, calls for COVID-19 investigations, and technology restrictions."
+      "summary": "China-Australia relations have deteriorated over security concerns, human rights issues, technology policy, and Australia's strengthened US alliance, marked by Chinese trade restrictions and tensions."
     }
   ]
 }
