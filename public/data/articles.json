@@ -1,116 +1,56 @@
 {
-  "date": "2026-12-25",
+  "date": "2026-12-26",
   "metrics": {
-    "sources_scanned": 5,
-    "articles_total": 17,
-    "high_priority": 7,
+    "sources_scanned": 6,
+    "articles_total": 16,
+    "high_priority": 1,
     "by_category": {
       "economy": 5,
-      "military": 2,
-      "foreign_relations": 10
+      "foreign_relations": 9,
+      "military": 2
     },
-    "updated_at": "2026-12-25T16:57:12.886700Z"
+    "updated_at": "2026-12-26T15:58:27.435332Z"
   },
   "articles": [
     {
-      "headline": "Japan approves major defence spending increase amid China concerns",
-      "brief": "Japan has approved a significant boost to its defence budget, citing China as its \"greatest strategic challenge\" and expressing a strong sense of crisis regarding regional security. The move has prompted Beijing to accuse Tokyo of threatening regional peace. This escalation reflects growing military tensions in East Asia and signals Japan's strategic repositioning in response to perceived threats from China.",
-      "category": "military",
-      "severity": "high",
-      "sources_used": [
-        "BBC News"
-      ],
-      "original_link": "https://www.bbc.co.uk/news/articles/c804w4evprzko?at_medium=RSS&at_campaign=rss",
-      "published": "Sat, 19 Dec 2026 03:10:23 GMT",
-      "raw_source": "BBC News"
-    },
-    {
-      "headline": "China Employs Intelligence Operations to Acquire Taiwan Semiconductor Technology",
-      "brief": "China is conducting a coordinated campaign using espionage, front companies, and smuggling networks to recruit Taiwan's semiconductor engineers and obtain advanced chip technology. This effort reflects Beijing's strategic focus on closing the technological gap with Taiwan and reducing dependence on foreign chip suppliers. The operation highlights escalating technological competition and potential vulnerabilities in Taiwan's critical semiconductor industry.",
-      "category": "military",
-      "severity": "high",
-      "sources_used": [
-        "NYT > World News"
-      ],
-      "original_link": "https://www.nytimes.com/2026/12/25/world/asia/taiwan-chips-spies-smuggling-china-nvidia.html",
-      "published": "Fri, 25 Dec 2026 05:01:20 +0000",
-      "raw_source": "NYT > World News"
-    },
-    {
-      "headline": "China warns US chip law risks triggering global economic disruption",
-      "brief": "China has cautioned that US semiconductor legislation could precipitate widespread economic instability, with President Trump acknowledging the law may trigger large-scale trade conflict. The warning reflects Beijing's concerns that US restrictions on chip technology exports will escalate bilateral trade tensions and potentially destabilize global supply chains. This represents a significant escalation in US-China technology competition with potential spillover effects on the broader international economic system.",
-      "category": "foreign_relations",
-      "severity": "high",
-      "sources_used": [
-        "BBC News"
-      ],
-      "original_link": "https://www.bbc.co.uk/news/articles/c9x22ny8pjpno?at_medium=RSS&at_campaign=rss",
-      "published": "Fri, 25 Dec 2026 14:01:20 GMT",
-      "raw_source": "BBC News"
-    },
-    {
-      "headline": "China Implements Mandatory Atheist Education for Uyghur Minorities",
-      "brief": "China has introduced new education and language policies that restrict religious and cultural transmission among Uyghur and other ethnic minorities through mandatory atheist education requirements. These measures represent an escalation in state control over minority communities' religious practices and cultural identity. The policy has significant implications for religious freedom, ethnic assimilation pressures, and potential international criticism of Beijing's minority governance practices.",
+      "headline": "Trump minimizes Taiwan discussion with Xi; US arms sale pending",
+      "brief": "During recent talks with Chinese President Xi Jinping, Trump stated that Taiwan was barely discussed, contradicting Beijing's characterization of the conversation. Taiwan is awaiting approval of a delayed $14 billion U.S. arms package, suggesting potential diplomatic maneuvering between Washington and Beijing over military support to the island. The divergent interpretations of the Trump-Xi talks indicate continued tension over Taiwan's strategic position amid U.S.-China relations.",
       "category": "foreign_relations",
       "severity": "high",
       "sources_used": [
         "Radio Free Asia"
       ],
-      "original_link": "https://rfa.org/english/china/2026/12/22/china-xinjiang-uyghur-education-regulation/",
-      "published": "Tue, 22 Dec 2026 21:55:38 +0000",
+      "original_link": "https://rfa.org/english/china/2026/12/18/china-trump-xi-taiwan-arms-sales/",
+      "published": "Fri, 18 Dec 2026 03:34:11 +0000",
       "raw_source": "Radio Free Asia"
     },
     {
-      "headline": "Tibetan Buddhist monk dies in Chinese police custody",
-      "brief": "A Tibetan Buddhist monk, Kelsang Tsultrim, has died while in Chinese police custody, with authorities returning his ashes to relatives without disclosing circumstances surrounding his death. The incident raises concerns about detainee treatment and transparency in Tibet. This case may further strain China's relations with international human rights organizations and countries concerned with religious freedom in Tibet.",
-      "category": "foreign_relations",
-      "severity": "high",
-      "sources_used": [
-        "Radio Free Asia"
-      ],
-      "original_link": "https://rfa.org/english/tibet/2026/12/15/tibet-monk-dies-police-custody/",
-      "published": "Tue, 15 Dec 2026 21:29:11 +0000",
-      "raw_source": "Radio Free Asia"
-    },
-    {
-      "headline": "China Positions Itself as Alternative to Declining U.S. Global Order",
-      "brief": "China perceives U.S. global influence weakening and is leveraging perceived American division to expand its own strategic position, particularly among developing nations and multilateral institutions. Beijing is building alternative economic and diplomatic constituencies while U.S. relationships with traditional Asian and European allies face strain. This shift reflects a potential fundamental realignment of global economic and geopolitical structures.",
-      "category": "economy",
-      "severity": "high",
-      "sources_used": [
-        "FA RSS"
-      ],
-      "original_link": "https://www.foreignaffairs.com/china/chinas-new-world-order-kevin-rudd",
-      "published": "Tue, 15 Dec 2026 00:00:00 -0500",
-      "raw_source": "FA RSS"
-    },
-    {
-      "headline": "Hong Kong activist Joshua Wong sentenced to 10 years imprisonment",
-      "brief": "Hong Kong pro-democracy activist Joshua Wong has been jailed for 10 years, with communications from prison indicating concerns about being forgotten by his support network. The sentencing reflects Beijing's continued enforcement of national security legislation in Hong Kong and represents significant pressure on democratic activists in the territory.",
-      "category": "foreign_relations",
-      "severity": "high",
-      "sources_used": [
-        "BBC News"
-      ],
-      "original_link": "https://www.bbc.co.uk/news/articles/crkgvv488pj9o?at_medium=RSS&at_campaign=rss",
-      "published": "Fri, 18 Dec 2026 23:01:59 GMT",
-      "raw_source": "BBC News"
-    },
-    {
-      "headline": "US chip export controls to China face significant enforcement challenges",
-      "brief": "US efforts to restrict semiconductor sales to China will likely be undermined by existing regulatory loopholes and customs enforcement limitations, according to experts. The enforcement gaps could substantially diminish the effectiveness of Washington's strategy to limit China's access to advanced chip technology, a cornerstone of recent US export control policy aimed at maintaining technological superiority.",
+      "headline": "US and China extend trade truce agreement for six months",
+      "brief": "The United States and China have agreed to extend their trade truce by six months, providing temporary relief from escalating trade tensions. The agreement occurs amid ongoing discussions about potential US restrictions on semiconductor exports to China, which Beijing has criticized as protectionist measures. The extension suggests both nations are seeking to manage trade disputes through negotiation while maintaining leverage on key technology sectors.",
       "category": "economy",
       "severity": "medium",
       "sources_used": [
         "BBC News"
       ],
-      "original_link": "https://www.bbc.co.uk/news/articles/cm200p74pq3eo?at_medium=RSS&at_campaign=rss",
-      "published": "Wed, 23 Dec 2026 09:57:01 GMT",
+      "original_link": "https://www.bbc.co.uk/news/articles/cwr55m6j35r9o?at_medium=RSS&at_campaign=rss",
+      "published": "Thu, 24 Dec 2026 14:25:11 GMT",
       "raw_source": "BBC News"
     },
     {
-      "headline": "China's alleged assaults on Tibetan activists at G20 prompt rights concerns",
-      "brief": "Rights advocates reported assaults on Tibetan activists during G20 proceedings, raising questions about China's conduct on the global stage. The incidents highlight tensions between participating nations' economic interests and human rights commitments, potentially weakening coordinated international responses to Beijing's policies. The events underscore broader concerns about China's expanding influence over multilateral forums and member states' willingness to prioritize economic engagement over rights advocacy.",
+      "headline": "China claims Trump opposition to Taiwan leader at G20 summit",
+      "brief": "China asserted that Trump opposes actions by Taiwan's leader during G20 talks, though Washington has not confirmed this account. The summit concluded without announced agreements on AI safety or trade issues, suggesting limited diplomatic progress between major powers. The unconfirmed Chinese claim regarding Trump's Taiwan position carries significant implications for U.S.-China relations and regional stability.",
+      "category": "foreign_relations",
+      "severity": "medium",
+      "sources_used": [
+        "Radio Free Asia"
+      ],
+      "original_link": "https://rfa.org/english/china/2026/12/16/china-trump-taiwan-leader-action/",
+      "published": "Wed, 16 Dec 2026 14:45:29 +0000",
+      "raw_source": "Radio Free Asia"
+    },
+    {
+      "headline": "Tibetan activists report assaults during G20 summit",
+      "brief": "Rights advocates documented assaults on Tibetan activists at a G20 meeting, attributing incidents to Chinese security personnel or proxies. The situation reflects broader concerns that G20 member states' economic interests with China may limit coordinated international responses to alleged human rights abuses, potentially signaling Beijing's expanding influence over multilateral forums.",
       "category": "foreign_relations",
       "severity": "medium",
       "sources_used": [
@@ -121,8 +61,8 @@
       "raw_source": "Radio Free Asia"
     },
     {
-      "headline": "Exiled Chinese activists protest at G20 amid Beijing's expanding influence",
-      "brief": "Chinese dissidents used a G20 event to stage a brief protest, highlighting ongoing efforts to sustain their democracy movement despite Beijing's growing international reach. The incident underscores tensions between Chinese government pressure abroad and diaspora activism, reflecting broader challenges to free expression outside China's borders.",
+      "headline": "Chinese dissidents challenge Beijing influence at G20 summit",
+      "brief": "Exiled Chinese activists conducted a brief protest at the G20 summit, seeking to maintain visibility for their democracy movement amid Beijing's expanding international influence. The incident highlights ongoing tensions between the Chinese government and overseas opposition groups attempting to sustain advocacy efforts despite increasing pressure and diplomatic reach by Beijing. This reflects broader challenges to freedom of expression in international forums as China expands its global engagement.",
       "category": "foreign_relations",
       "severity": "medium",
       "sources_used": [
@@ -133,56 +73,8 @@
       "raw_source": "Radio Free Asia"
     },
     {
-      "headline": "Analysis challenges assumptions about Chinese technological dominance globally",
-      "brief": "A Financial Times article examines whether a technologically advanced China would necessarily use its innovations to dominate other nations, challenging the premise of Chinese tech imperialism. The analysis suggests that economic incentives may encourage technology sharing rather than monopolistic control. This challenges prevailing Western assumptions about China's strategic intentions in the global technology sector.",
-      "category": "economy",
-      "severity": "medium",
-      "sources_used": [
-        "FA RSS"
-      ],
-      "original_link": "https://www.foreignaffairs.com/china/myth-chinese-tech-imperialism",
-      "published": "Wed, 23 Dec 2026 04:00:00 -0500",
-      "raw_source": "FA RSS"
-    },
-    {
-      "headline": "China expands critical raw materials influence in Kazakhstan",
-      "brief": "China has established significant structural control over Kazakhstan's critical raw materials (CRM) sector through infrastructure development, despite the EU being the largest buyer of Kazakhstan's CRM exports excluding copper. The disparity between EU market demand and Chinese operational control creates strategic vulnerability, as Chinese companies dominate the production and processing infrastructure while EU companies face entry barriers into an already-consolidated market.",
-      "category": "economy",
-      "severity": "medium",
-      "sources_used": [
-        "The Diplomat"
-      ],
-      "original_link": "https://thediplomat.com/2026/12/kazakhstans-critical-raw-materials-kazakh-owned-chinese-built-but-where-is-the-eu/",
-      "published": "Fri, 25 Dec 2026 22:04:00 +0900",
-      "raw_source": "The Diplomat"
-    },
-    {
-      "headline": "US Data Center Project in Nepal Raises Strategic Concerns Near China",
-      "brief": "A $2.5 billion data center project proposed for Nepal's mountainous regions by an American company has drawn scrutiny due to its proximity to Chinese territory. The development raises questions about technological infrastructure positioning and strategic implications in the sensitive Nepal-China border region. This initiative reflects broader great power competition over critical digital infrastructure placement in South Asia.",
-      "category": "foreign_relations",
-      "severity": "medium",
-      "sources_used": [
-        "The Diplomat"
-      ],
-      "original_link": "https://thediplomat.com/2026/12/2-5-billion-data-center-proposal-in-nepals-mountains-invites-scrutiny/",
-      "published": "Thu, 24 Dec 2026 15:16:00 +0900",
-      "raw_source": "The Diplomat"
-    },
-    {
-      "headline": "China's Trade Strategy Shifts Costs to Asian Manufacturers",
-      "brief": "China has pledged increased global purchases while maintaining domestic spending restraint and resisting yuan appreciation, creating economic imbalances that burden neighboring manufacturers. This strategy effectively exports economic pressure to Asia's production sector as China manages its trade flows. The approach suggests Beijing is prioritizing internal economic stability over regional equilibrium.",
-      "category": "economy",
-      "severity": "medium",
-      "sources_used": [
-        "The Diplomat"
-      ],
-      "original_link": "https://thediplomat.com/2026/12/chinas-upward-balance-leaves-asias-manufacturers-footing-the-bill/",
-      "published": "Thu, 24 Dec 2026 01:18:00 +0900",
-      "raw_source": "The Diplomat"
-    },
-    {
-      "headline": "Hundreds protest Chinese-backed mining project in Laos",
-      "brief": "Villagers in Laos staged a rare public protest against a Chinese-backed mining operation, citing concerns over environmental degradation and loss of access to clean water. The demonstration reflects growing tensions between China's economic interests in Southeast Asia and local communities' environmental and health concerns. The incident may signal increasing friction in China-Laos relations and broader regional skepticism toward Chinese resource extraction projects.",
+      "headline": "Laos villagers protest Chinese mining project over water concerns",
+      "brief": "Hundreds of villagers in Laos staged a rare public protest against a Chinese-backed mining project, citing fears of contaminated water supplies and environmental degradation. The demonstration reflects growing local resistance to Chinese economic ventures in Southeast Asia and potential friction between Beijing's development interests and host country populations.",
       "category": "foreign_relations",
       "severity": "medium",
       "sources_used": [
@@ -193,27 +85,123 @@
       "raw_source": "Radio Free Asia"
     },
     {
-      "headline": "Chinese rights lawyer released after detention over church assistance",
-      "brief": "Chinese rights lawyer Zhou Shifeng was released following detention that may have been connected to his legal assistance to a church, occurring amid broader restrictions on Christmas religious activities in China. The incident reflects ongoing tensions between Beijing and religious organizations, particularly regarding state control over religious practice and civil society advocacy.",
+      "headline": "Hong Kong security controls expand into civilian life domains",
+      "brief": "A US congressional report documents the widening application of national security measures in Hong Kong, extending beyond traditional security concerns into everyday civilian activities including access to books and publications. The expansion of security controls into routine aspects of daily life indicates Beijing's deepening integration of security governance into Hong Kong's institutional and social frameworks. This development has implications for Hong Kong's autonomous governance structures and civil liberties protections.",
       "category": "foreign_relations",
       "severity": "medium",
       "sources_used": [
         "Radio Free Asia"
       ],
-      "original_link": "https://rfa.org/english/china/2026/12/24/china-arrests-lawyer-church-christmas/",
-      "published": "Thu, 24 Dec 2026 20:36:10 +0000",
+      "original_link": "https://rfa.org/english/china/2026/12/17/china-us-congressional-report-hong-kong/",
+      "published": "Thu, 17 Dec 2026 15:00:24 +0000",
       "raw_source": "Radio Free Asia"
     },
     {
-      "headline": "Vietnam expands AI surveillance cameras nationwide following Chinese model",
-      "brief": "Vietnam is conducting a nationwide rollout of artificial intelligence-powered cameras for citizen behavior tracking, building on pilot programs tested earlier in 2024. The initiative mirrors surveillance technologies developed by China, indicating regional adoption of advanced monitoring capabilities. This expansion signals Vietnam's integration of Chinese surveillance methods and raises implications for privacy standards and security practices across Southeast Asia.",
+      "headline": "China restricts Christian religious gatherings amid nationalist campaign",
+      "brief": "Chinese Christians face increasing restrictions on Christmas celebrations as nationalist campaigns discourage Western holiday observance. The restrictions include limitations on religious gatherings and coordinated campaigns against foreign cultural practices. This reflects broader Chinese government efforts to control religious activities and promote nationalist ideology over Western cultural influence.",
       "category": "foreign_relations",
       "severity": "medium",
       "sources_used": [
         "Radio Free Asia"
       ],
-      "original_link": "https://rfa.org/english/vietnam/2026/12/18/vietnam-ai-cameras-china/",
-      "published": "Fri, 18 Dec 2026 19:58:35 +0000",
+      "original_link": "https://rfa.org/english/china/2026/12/25/china-christans-face-growing-pressure/",
+      "published": "Fri, 25 Dec 2026 07:25:41 +0000",
+      "raw_source": "Radio Free Asia"
+    },
+    {
+      "headline": "China's Central Bank and Securities Regulator Coordinate Market Stabilization",
+      "brief": "China's People's Bank of China governor and Securities Regulatory Commission chairman held formal talks to strengthen joint market-stabilization measures amid declining trading activity. The coordination effort represents Beijing's ongoing attempt to support equity markets and address flagging investor participation. This regulatory alignment signals potential policy actions to prop up stock valuations and restore market confidence.",
+      "category": "economy",
+      "severity": "medium",
+      "sources_used": [
+        "Banking & Finance - South China Morning Post"
+      ],
+      "original_link": "https://www.scmp.com/business/banking-finance/article/3379283/chinas-central-bank-securities-watchdog-vow-coordination-stabilise-stock-market",
+      "published": "Thu, 24 Dec 2026 11:49:37 +0000",
+      "raw_source": "Banking & Finance - South China Morning Post"
+    },
+    {
+      "headline": "China Becomes World's Leading Vehicle Exporter, Expands Global Market Share",
+      "brief": "China has surpassed all other nations in automobile exports over the past six years, with domestic companies like BYD expanding vehicle shipments tenfold across Latin America and Southeast Asia while becoming the world's second-largest source of automotive components. Chinese vehicles remain largely absent from U.S. markets due to tariff and regulatory barriers, though China's growing dominance in global automotive markets could have significant implications for international trade dynamics and Western automakers' competitive positioning.",
+      "category": "economy",
+      "severity": "medium",
+      "sources_used": [
+        "FA RSS"
+      ],
+      "original_link": "https://www.foreignaffairs.com/china/real-threat-chinese-car-dominance",
+      "published": "Thu, 24 Dec 2026 04:00:00 -0500",
+      "raw_source": "FA RSS"
+    },
+    {
+      "headline": "China's Trade Policy Shifts Burden to Asian Manufacturing Sector",
+      "brief": "China has pledged to increase global purchases while simultaneously constraining domestic spending and maintaining a weaker yuan, creating trade imbalances that disadvantage neighboring manufacturers. This policy approach redirects surplus production pressures to Asia's factory economies, potentially destabilizing regional trade relationships and economic interdependencies.",
+      "category": "economy",
+      "severity": "medium",
+      "sources_used": [
+        "The Diplomat"
+      ],
+      "original_link": "https://thediplomat.com/2026/12/chinas-upward-balance-leaves-asias-manufacturers-footing-the-bill/",
+      "published": "Thu, 24 Dec 2026 01:18:00 +0900",
+      "raw_source": "The Diplomat"
+    },
+    {
+      "headline": "Burkina Faso acquires Chinese air defense systems, signaling Beijing's defense reach",
+      "brief": "Burkina Faso has acquired sophisticated Chinese air defense systems, marking progress in the country's military capabilities. The acquisition demonstrates China's expanding defense industrial influence in West Africa and its capacity to supply advanced military technology to regional partners.",
+      "category": "military",
+      "severity": "medium",
+      "sources_used": [
+        "The Diplomat"
+      ],
+      "original_link": "https://thediplomat.com/2026/12/what-burkina-fasos-chinese-missiles-say-about-its-industrial-progress/",
+      "published": "Wed, 23 Dec 2026 21:12:00 +0900",
+      "raw_source": "The Diplomat"
+    },
+    {
+      "headline": "Chinese Foreign Minister Wang Yi addresses US-China relations at CSIS",
+      "brief": "China's Foreign Minister Wang Yi participated in a CSIS Statesmen's Forum discussion on Chinese foreign policy and US-China relations in February 2016. The forum provided a platform for high-level dialogue on bilateral relations between the two powers during a period of strategic competition.",
+      "category": "foreign_relations",
+      "severity": "medium",
+      "sources_used": [
+        "CSIS"
+      ],
+      "original_link": "https://www.csis.org/events/statesmens-forum-wang-yi-minister-foreign-affairs-prc",
+      "published": "Fri, 19 Feb 2016 22:13:26 +0000",
+      "raw_source": "CSIS"
+    },
+    {
+      "headline": "PACOM Commander Discusses Indo-Asia-Pacific Strategic Opportunities",
+      "brief": "Admiral Harry B. Harris, Commander of U.S. Pacific Command, participated in a CSIS discussion on strategic opportunities in the Indo-Asia-Pacific region. The event, held in January 2016, addressed regional military and strategic positioning in a critical area of geopolitical importance.",
+      "category": "military",
+      "severity": "medium",
+      "sources_used": [
+        "CSIS"
+      ],
+      "original_link": "https://www.csis.org/events/strategic-opportunities-indo-asia-pacific-admiral-harry-b-harris",
+      "published": "Tue, 26 Jan 2016 16:20:53 +0000",
+      "raw_source": "CSIS"
+    },
+    {
+      "headline": "Chinese MERS outbreak source remains unidentified, complicating control efforts",
+      "brief": "Health authorities in China are investigating multiple MERS virus cases with no epidemiological link identified among infected individuals, complicating outbreak containment and source identification. Scientists have emphasized the need for careful management of the situation given the unclear transmission pathway. The absence of a discernible connection between cases suggests either a common environmental source or multiple independent infection events requiring urgent investigation.",
+      "category": "economy",
+      "severity": "medium",
+      "sources_used": [
+        "BBC News"
+      ],
+      "original_link": "https://www.bbc.co.uk/news/articles/cjn55ze74y5vo?at_medium=RSS&at_campaign=rss",
+      "published": "Tue, 22 Dec 2026 18:28:47 GMT",
+      "raw_source": "BBC News"
+    },
+    {
+      "headline": "Laos arrests over 2,000 suspected scammers amid bribery allegations",
+      "brief": "Laotian authorities have arrested more than 2,000 suspected scammers, with reports indicating attempts to bribe police to secure detainees' release. Some detainees fear extradition to China and potential execution, raising questions about Laos-China cooperation on transnational crime and detention practices.",
+      "category": "foreign_relations",
+      "severity": "medium",
+      "sources_used": [
+        "Radio Free Asia"
+      ],
+      "original_link": "https://rfa.org/english/laos/2026/12/15/laos-largest-ever-mass-scammer-arrest/",
+      "published": "Tue, 15 Dec 2026 15:22:21 +0000",
       "raw_source": "Radio Free Asia"
     }
   ],
@@ -233,52 +221,52 @@
     {
       "country": "United States",
       "status": "Tense",
-      "summary": "China-U.S. relations remain strained over trade disputes, technology competition, Taiwan, and strategic rivalry despite periodic diplomatic engagement."
+      "summary": "China-U.S. relations remain strained over trade, technology competition, Taiwan, and strategic rivalry in the Indo-Pacific."
     },
     {
       "country": "Russia",
       "status": "Cooperative",
-      "summary": "China and Russia maintain a strategic partnership with deepening military, energy, and diplomatic cooperation, though China maintains careful neutrality on Ukraine."
+      "summary": "China and Russia maintain a strategic partnership strengthened by shared opposition to U.S.-led Western dominance, though with underlying asymmetries."
     },
     {
       "country": "European Union",
       "status": "Neutral",
-      "summary": "EU-China relations are mixed, balancing economic interdependence with growing concerns over intellectual property, competition, and geopolitical alignment."
+      "summary": "EU-China relations are mixed, balancing economic interdependence with growing security concerns over technology, human rights, and geopolitical alignment."
     },
     {
       "country": "Taiwan",
       "status": "Hostile",
-      "summary": "China views Taiwan as a breakaway province and maintains military pressure while rejecting its separate political status and democracy."
+      "summary": "China views Taiwan as a renegade province and maintains military pressure while rejecting Taiwan's separate political status."
     },
     {
       "country": "Japan",
       "status": "Tense",
-      "summary": "China-Japan relations are characterized by historical grievances, territorial disputes over the Senkaku Islands, and strategic competition in East Asia."
+      "summary": "China-Japan relations are strained due to historical disputes, East China Sea territorial tensions, and strategic competition in the region."
     },
     {
       "country": "India",
       "status": "Tense",
-      "summary": "Border tensions, territorial disputes in Ladakh, and strategic rivalry have made China-India relations increasingly adversarial despite trade ties."
+      "summary": "China-India relations remain tense following their 2020 border clash, with ongoing border disputes and strategic competition in South Asia."
     },
     {
       "country": "Saudi Arabia",
       "status": "Cooperative",
-      "summary": "China and Saudi Arabia maintain pragmatic economic and energy cooperation, with China being a major customer for Saudi oil exports."
+      "summary": "China and Saudi Arabia maintain pragmatic economic and energy ties, with China positioned as a major buyer of Saudi oil and investor."
     },
     {
       "country": "Philippines",
-      "status": "Tense",
-      "summary": "Philippine-China relations fluctuate between cooperation and tension due to competing South China Sea claims and China's assertive island-building activities."
+      "status": "Neutral",
+      "summary": "China-Philippines relations fluctuate between cooperation and tension, with disputes over South China Sea resources offset by economic ties under President Marcos."
     },
     {
       "country": "Brazil",
-      "status": "Neutral",
-      "summary": "China-Brazil relations are primarily transactional, centered on trade and investment while maintaining political distance on global issues."
+      "status": "Cooperative",
+      "summary": "China and Brazil maintain cooperative economic relations as major trading partners, though Brazil increasingly balances this with Western security partnerships."
     },
     {
       "country": "Australia",
       "status": "Tense",
-      "summary": "Australia-China relations remain strained following Australian calls for COVID-19 investigations and trade restrictions, though recent signs of modest warming have emerged."
+      "summary": "China-Australia relations remain strained following Australia's security concerns, trade restrictions imposed by China, and Australia's alignment with Western alliances."
     }
   ]
 }
