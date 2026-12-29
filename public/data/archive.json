@@ -1,6 +1,249 @@
 {
   "entries": [
     {
+      "date": "2026-12-28",
+      "articles": [
+        {
+          "headline": "Trump Statements on Taiwan Depart from Established U.S. Policy",
+          "brief": "President Trump has twice stated that Taiwan is part of China, marking a significant departure from five decades of U.S. policy that has maintained strategic ambiguity on the island's status. This rhetorical shift aligns with Chinese Communist Party territorial claims and could signal a fundamental recalibration of U.S. strategic positioning in the Taiwan Strait, with potential implications for regional military balance and alliance credibility.",
+          "category": "foreign_relations",
+          "severity": "high",
+          "sources_used": [
+            "NYT > World News"
+          ],
+          "original_link": "https://www.nytimes.com/2026/12/28/us/politics/trump-taiwan-china.html",
+          "published": "Mon, 28 Dec 2026 19:57:29 +0000",
+          "raw_source": "NYT > World News"
+        },
+        {
+          "headline": "China to downgrade Uyghur language legal status in Xinjiang",
+          "brief": "China is implementing new rules effective January 1, 2027, that will prioritize Mandarin Chinese over Uyghur in government operations, education, and public services throughout Xinjiang. The policy shift raises international concerns about cultural assimilation and the diminished official role of the Uyghur language. This decision carries significant implications for minority language rights and China's approach to ethnic integration in the region.",
+          "category": "foreign_relations",
+          "severity": "high",
+          "sources_used": [
+            "Radio Free Asia"
+          ],
+          "original_link": "https://rfa.org/english/uyghur/2026/12/28/uyghur-language-legal-status-china/",
+          "published": "Mon, 28 Dec 2026 18:15:08 +0000",
+          "raw_source": "Radio Free Asia"
+        },
+        {
+          "headline": "Chinese military university procurement shows continued chip sanctions evasion",
+          "brief": "Procurement records indicate a Chinese military university is actively seeking Nvidia chips despite US export controls designed to restrict Beijing's access to advanced semiconductor technology. The incident demonstrates ongoing challenges for Washington in enforcing restrictions on dual-use technology that could support military applications. This underscores persistent gaps in the US sanctions regime targeting advanced chip exports to China.",
+          "category": "foreign_relations",
+          "severity": "high",
+          "sources_used": [
+            "Radio Free Asia"
+          ],
+          "original_link": "https://rfa.org/english/china/2026/12/28/china-military-university-nvidia-chips/",
+          "published": "Mon, 28 Dec 2026 09:23:44 +0000",
+          "raw_source": "Radio Free Asia"
+        },
+        {
+          "headline": "Trump minimizes Taiwan discussion with Xi; US arms package pending",
+          "brief": "During recent talks between Trump and Chinese President Xi Jinping, Taiwan received minimal discussion despite its strategic importance, according to Trump's characterization. Taiwan's government disputes Beijing's account of the meeting while awaiting U.S. approval of a $14 billion military arms package, highlighting ongoing tensions over the island's security arrangements amid U.S.-China diplomatic engagement.",
+          "category": "foreign_relations",
+          "severity": "high",
+          "sources_used": [
+            "Radio Free Asia"
+          ],
+          "original_link": "https://rfa.org/english/china/2026/12/18/china-trump-xi-taiwan-arms-sales/",
+          "published": "Fri, 18 Dec 2026 03:34:11 +0000",
+          "raw_source": "Radio Free Asia"
+        },
+        {
+          "headline": "China Advances Internet Sovereignty as Global Governance Model",
+          "brief": "China is promoting 'Internet sovereignty' as a foundational principle for global internet governance, emphasizing state control over digital infrastructure and content. This initiative has significant implications for international cybersecurity norms, data governance, and potential fragmentation of the global internet along geopolitical lines. The concept challenges Western-led internet governance models and could reshape international digital policy frameworks.",
+          "category": "foreign_relations",
+          "severity": "high",
+          "sources_used": [
+            "CSIS"
+          ],
+          "original_link": "https://www.csis.org/events/china-reality-check-chinas-internet-sovereignty-initiative-origins-and-consequences",
+          "published": "Tue, 16 Feb 2016 16:49:43 +0000",
+          "raw_source": "CSIS"
+        },
+        {
+          "headline": "Trump allows AI chip export restrictions bill without signature",
+          "brief": "Trump announced he will not sign legislation imposing strict limits on AI chip exports to China, citing concerns about damaging US-China relations, but will permit the bill to advance without his signature. This decision suggests a more cautious approach to technological restrictions on China compared to potential congressional priorities. The outcome indicates ongoing tension between protecting US technological advantage and maintaining economic relationships with China.",
+          "category": "economy",
+          "severity": "medium",
+          "sources_used": [
+            "BBC News"
+          ],
+          "original_link": "https://www.bbc.co.uk/news/articles/cr4ggw79p2qvo?at_medium=RSS&at_campaign=rss",
+          "published": "Mon, 28 Dec 2026 08:29:23 GMT",
+          "raw_source": "BBC News"
+        },
+        {
+          "headline": "US and China extend trade truce agreement by six months",
+          "brief": "The United States and China have agreed to extend their trade truce for an additional six months, providing temporary relief from escalating trade tensions. The agreement occurs amid broader US consideration of stricter semiconductor export restrictions targeting China, which Beijing has opposed. The extension suggests both nations are attempting to manage trade relations while disagreeing on technology sector controls.",
+          "category": "economy",
+          "severity": "medium",
+          "sources_used": [
+            "BBC News"
+          ],
+          "original_link": "https://www.bbc.co.uk/news/articles/cwr55m6j35r9o?at_medium=RSS&at_campaign=rss",
+          "published": "Thu, 24 Dec 2026 14:25:11 GMT",
+          "raw_source": "BBC News"
+        },
+        {
+          "headline": "Taiwan Disputes Trump's Reference to Island as China",
+          "brief": "President Trump referred to Taiwan as \"China\" while discussing restrictions on advanced A.I. chip sales, prompting Taiwan to reject the characterization. The incident reflects ongoing diplomatic sensitivity regarding Taiwan's political status and underscores potential policy shifts on cross-strait issues under the Trump administration.",
+          "category": "foreign_relations",
+          "severity": "medium",
+          "sources_used": [
+            "NYT > World News"
+          ],
+          "original_link": "https://www.nytimes.com/2026/12/28/world/asia/taiwan-trump-china-chips.html",
+          "published": "Mon, 28 Dec 2026 08:31:14 +0000",
+          "raw_source": "NYT > World News"
+        },
+        {
+          "headline": "China claims Trump opposition to Taiwan leader at G20 summit",
+          "brief": "China asserted that Trump opposes actions by Taiwan's leader during the G20 summit, though Washington has not confirmed this account. The summit concluded without announced agreements on AI safety or trade issues, suggesting limited progress on major negotiating priorities. The unconfirmed Chinese claim regarding Trump's Taiwan position carries significant implications for U.S.-China relations and cross-strait dynamics.",
+          "category": "foreign_relations",
+          "severity": "medium",
+          "sources_used": [
+            "Radio Free Asia"
+          ],
+          "original_link": "https://rfa.org/english/china/2026/12/16/china-trump-taiwan-leader-action/",
+          "published": "Wed, 16 Dec 2026 14:45:29 +0000",
+          "raw_source": "Radio Free Asia"
+        },
+        {
+          "headline": "China Repositions National Data Infrastructure for AI Strategic Advantage",
+          "brief": "China is shifting its data governance framework from primarily security-focused regulations toward leveraging data as a strategic economic resource for artificial intelligence development. This policy transition indicates Beijing's intent to mobilize its national data infrastructure systematically to advance AI capabilities and economic competitiveness. The move has significant implications for China's technological advancement and potential global AI market positioning.",
+          "category": "economy",
+          "severity": "medium",
+          "sources_used": [
+            "The Diplomat"
+          ],
+          "original_link": "https://thediplomat.com/2026/12/china-mobilizes-national-data-infrastructure-to-power-its-ai-economy/",
+          "published": "Mon, 28 Dec 2026 23:35:00 +0900",
+          "raw_source": "The Diplomat"
+        },
+        {
+          "headline": "Vietnam rolls out AI surveillance cameras nationwide following Chinese model",
+          "brief": "Vietnam is implementing a nationwide deployment of AI-powered surveillance cameras to monitor citizen behavior, following a pilot phase earlier in the year. The system is based on Chinese surveillance technology and practices. This expansion indicates Vietnam's adoption of advanced monitoring capabilities and closer alignment with Chinese security approaches.",
+          "category": "foreign_relations",
+          "severity": "medium",
+          "sources_used": [
+            "Radio Free Asia"
+          ],
+          "original_link": "https://rfa.org/english/vietnam/2026/12/18/vietnam-ai-cameras-china/",
+          "published": "Fri, 18 Dec 2026 19:58:35 +0000",
+          "raw_source": "Radio Free Asia"
+        },
+        {
+          "headline": "AI-enabled cyberattacks target China's banking payment systems",
+          "brief": "Chinese companies experienced a wave of artificial intelligence-powered cyberattacks over the weekend targeting direct payment links between banks and corporate accounts, prompting firms to disconnect systems from the internet as a precaution. The attacks exploited vulnerabilities in financial infrastructure to compromise accounts and steal funds, with similar incidents previously reported in Hong Kong. This incident highlights growing threats to China's financial system security and may prompt enhanced cybersecurity protocols across the banking sector.",
+          "category": "economy",
+          "severity": "medium",
+          "sources_used": [
+            "Banking & Finance - South China Morning Post"
+          ],
+          "original_link": "https://www.scmp.com/economy/policy/article/3379536/unplug-internet-chinese-firms-scramble-halt-cyberattacks-bank-payment-links",
+          "published": "Mon, 28 Dec 2026 09:01:07 +0000",
+          "raw_source": "Banking & Finance - South China Morning Post"
+        },
+        {
+          "headline": "China's Central Bank and Securities Regulator Coordinate Market Stabilization",
+          "brief": "China's central bank governor and securities regulator held formal talks to strengthen market-stabilization measures amid declining trading activity in the country's stock market. The coordination effort aims to jointly deploy support tools to maintain equity market stability. This represents Beijing's continued regulatory focus on preventing further market deterioration during a period of weak investor sentiment.",
+          "category": "economy",
+          "severity": "medium",
+          "sources_used": [
+            "Banking & Finance - South China Morning Post"
+          ],
+          "original_link": "https://www.scmp.com/business/banking-finance/article/3379283/chinas-central-bank-securities-watchdog-vow-coordination-stabilise-stock-market",
+          "published": "Thu, 24 Dec 2026 11:49:37 +0000",
+          "raw_source": "Banking & Finance - South China Morning Post"
+        },
+        {
+          "headline": "Bangladesh border town sees increased security ahead of Hasina return",
+          "brief": "Security forces have heightened their presence in a Bangladesh border town as Awami League activists prepare for ex-Prime Minister Sheikh Hasina's planned return, with supporters erecting barricades in the area. The deployment reflects concerns about potential civil unrest surrounding her homecoming. This development may signal deeper political instability and factional tensions within Bangladesh's domestic security environment.",
+          "category": "foreign_relations",
+          "severity": "medium",
+          "sources_used": [
+            "BBC News"
+          ],
+          "original_link": "https://www.bbc.co.uk/news/articles/cqrkk011ggjno?at_medium=RSS&at_campaign=rss",
+          "published": "Sat, 26 Dec 2026 16:14:23 GMT",
+          "raw_source": "BBC News"
+        },
+        {
+          "headline": "China Dominates Kazakhstan's Critical Raw Materials Infrastructure",
+          "brief": "China has established significant structural control over Kazakhstan's critical raw materials (CRM) sector through infrastructure development, despite the EU being the largest buyer of Kazakhstan's CRM exports excluding copper. This disparity indicates China's growing economic influence over resource supply chains strategically important to both the EU and global markets. The implication suggests potential vulnerabilities in Western access to critical materials as Chinese involvement in extraction and processing deepens.",
+          "category": "economy",
+          "severity": "medium",
+          "sources_used": [
+            "The Diplomat"
+          ],
+          "original_link": "https://thediplomat.com/2026/12/kazakhstans-critical-raw-materials-kazakh-owned-chinese-built-but-where-is-the-eu/",
+          "published": "Fri, 25 Dec 2026 22:04:00 +0900",
+          "raw_source": "The Diplomat"
+        },
+        {
+          "headline": "Myanmar president visits Hong Kong to strengthen China ties",
+          "brief": "Myanmar's President Min Aung Hlaing will conduct a two-day official visit to Hong Kong next week, meeting with Chief Executive John Lee Ka-chiu at Government House. The visit is part of a broader trip to China focused on deepening economic and other bilateral cooperation between Myanmar and China. This engagement reflects Myanmar's strategic alignment with Beijing and China's efforts to strengthen regional relationships.",
+          "category": "foreign_relations",
+          "severity": "medium",
+          "sources_used": [
+            "Hong Kong - South China Morning Post"
+          ],
+          "original_link": "https://www.scmp.com/news/hong-kong/article/3379545/myanmars-president-meet-john-lee-during-2-day-hong-kong-visit",
+          "published": "Mon, 28 Dec 2026 08:25:53 +0000",
+          "raw_source": "Hong Kong - South China Morning Post"
+        },
+        {
+          "headline": "Hong Kong security controls expand into civilian daily life",
+          "brief": "A US congressional report documents the widening application of national security measures in Hong Kong, extending beyond traditional security domains into everyday civilian activities including access to books and publications. The expansion of security controls into routine aspects of daily life indicates Beijing's intensifying governance approach in Hong Kong, with potential implications for freedoms and international perceptions of autonomy in the territory.",
+          "category": "foreign_relations",
+          "severity": "medium",
+          "sources_used": [
+            "Radio Free Asia"
+          ],
+          "original_link": "https://rfa.org/english/china/2026/12/17/china-us-congressional-report-hong-kong/",
+          "published": "Thu, 17 Dec 2026 15:00:24 +0000",
+          "raw_source": "Radio Free Asia"
+        },
+        {
+          "headline": "China restricts Christian holiday celebrations amid nationalist campaigns",
+          "brief": "Chinese Christians are experiencing increased restrictions on religious gatherings as government-backed campaigns discourage celebration of Western holidays including Christmas. The trend reflects broader efforts to promote nationalist values and control religious practice, potentially indicating tightening state oversight of faith communities. This may signal evolving restrictions on religious freedom and Western cultural expressions within China.",
+          "category": "foreign_relations",
+          "severity": "medium",
+          "sources_used": [
+            "Radio Free Asia"
+          ],
+          "original_link": "https://rfa.org/english/china/2026/12/25/china-christans-face-growing-pressure/",
+          "published": "Fri, 25 Dec 2026 07:25:41 +0000",
+          "raw_source": "Radio Free Asia"
+        },
+        {
+          "headline": "Laos villagers protest Chinese mining project over water concerns",
+          "brief": "Hundreds of villagers in Laos staged a rare public protest against a Chinese-backed mining operation, citing fears of contaminated water supplies and environmental degradation. The demonstration reflects growing tensions between local populations and Chinese economic interests in Southeast Asia, potentially straining Beijing's Belt and Road Initiative investments and bilateral relations with Laos.",
+          "category": "foreign_relations",
+          "severity": "medium",
+          "sources_used": [
+            "Radio Free Asia"
+          ],
+          "original_link": "https://rfa.org/english/laos/2026/12/23/laos-mining-villagers-protest-china/",
+          "published": "Wed, 23 Dec 2026 18:53:01 +0000",
+          "raw_source": "Radio Free Asia"
+        }
+      ],
+      "metrics": {
+        "sources_scanned": 7,
+        "articles_total": 19,
+        "high_priority": 5,
+        "by_category": {
+          "economy": 6,
+          "foreign_relations": 13
+        },
+        "updated_at": "2026-12-28T20:27:50.206205Z"
+      }
+    },
+    {
       "date": "2026-12-27",
       "articles": [
         {
@@ -21214,202 +21457,6 @@
           "foreign_relations": 5
         },
         "updated_at": "2026-09-28T17:52:48.660339Z"
-      }
-    },
-    {
-      "date": "2026-09-27",
-      "articles": [
-        {
-          "headline": "US and China compete for AI supremacy amid control concerns",
-          "brief": "The US and China are engaged in strategic competition to achieve artificial intelligence dominance while both nations emphasize maintaining human oversight of AI systems. Trump and Xi's recent face-to-face engagement reflects the high-stakes nature of the AI race, which has significant implications for global technological leadership and military capabilities. This competition underscores the critical importance of AI development as a strategic priority for both major powers.",
-          "category": "military",
-          "severity": "high",
-          "sources_used": [
-            "BBC News"
-          ],
-          "original_link": "https://www.bbc.co.uk/news/articles/c6gqdgg8w59xo?at_medium=RSS&at_campaign=rss",
-          "published": "Wed, 23 Sep 2026 22:01:17 GMT",
-          "raw_source": "BBC News"
-        },
-        {
-          "headline": "North Korea opens border crossings with China and Russia",
-          "brief": "North Korea is preparing to open two new border crossings with China and Russia, signaling deepened trilateral cooperation among the three countries. Experts assess these infrastructure developments as indicative of strengthened economic and political ties between Pyongyang, Beijing, and Moscow, potentially reshaping regional alignment dynamics.",
-          "category": "foreign_relations",
-          "severity": "medium",
-          "sources_used": [
-            "Radio Free Asia"
-          ],
-          "original_link": "https://rfa.org/english/korea/2026/09/04/north-korea-bridge-china-russia-tumen-yalu/",
-          "published": "Fri, 04 Sep 2026 19:39:19 +0000",
-          "raw_source": "Radio Free Asia"
-        },
-        {
-          "headline": "Philippines' South China Sea claims gain visibility amid disputed waters",
-          "brief": "A viral moment has elevated public awareness of the Philippines' legally-backed maritime claims in the South China Sea dispute with China. However, experts assess that increased visibility is unlikely to produce concrete diplomatic or territorial concessions in the near term, with the regional status quo expected to persist.",
-          "category": "foreign_relations",
-          "severity": "medium",
-          "sources_used": [
-            "Radio Free Asia"
-          ],
-          "original_link": "https://rfa.org/english/southchinasea/2026/09/17/philippines-china-teodoro-note-rebuke/",
-          "published": "Thu, 17 Sep 2026 00:41:40 +0000",
-          "raw_source": "Radio Free Asia"
-        },
-        {
-          "headline": "China implements tech secret exit rules affecting Taiwanese visitors",
-          "brief": "China has launched new regulations restricting the departure of individuals with access to technology secrets, potentially affecting Taiwanese visitors and nationals. Analysts interpret the measure as part of intensifying competition with the United States over artificial intelligence development and technological advancement. The policy could complicate cross-strait travel and raise concerns about arbitrary detention of tech sector professionals.",
-          "category": "foreign_relations",
-          "severity": "medium",
-          "sources_used": [
-            "Radio Free Asia"
-          ],
-          "original_link": "https://rfa.org/english/china/2026/09/22/taiwan-china-ai-exit-rules/",
-          "published": "Tue, 22 Sep 2026 22:02:30 +0000",
-          "raw_source": "Radio Free Asia"
-        },
-        {
-          "headline": "China Develops Space Infrastructure Through Global South Projects",
-          "brief": "China is establishing space-related infrastructure in developing nations through bilateral agreements that could provide operational advantages in outer space activities. These projects, developed outside traditional multilateral frameworks, represent a strategic approach to securing space capabilities and positioning. The development highlights China's broader efforts to expand its space operational reach globally.",
-          "category": "military",
-          "severity": "medium",
-          "sources_used": [
-            "The Diplomat"
-          ],
-          "original_link": "https://thediplomat.com/2026/09/the-militarization-of-outer-space-chinese-infrastructure-in-the-global-south/",
-          "published": "Sat, 26 Sep 2026 01:00:00 +0900",
-          "raw_source": "The Diplomat"
-        },
-        {
-          "headline": "China's Party Discipline System Maintains Political Control",
-          "brief": "China's Communist Party employs an extensive internal discipline mechanism to enforce party compliance and sustain institutional cohesion. The system's effectiveness in preventing factional splits and maintaining central authority represents a significant structural advantage for regime continuity. This disciplinary apparatus has proven instrumental in enabling the party's organizational resilience over decades.",
-          "category": "economy",
-          "severity": "medium",
-          "sources_used": [
-            "FA RSS"
-          ],
-          "original_link": "https://www.foreignaffairs.com/china/chinas-purges-are-working-designed",
-          "published": "Thu, 17 Sep 2026 00:00:00 -0400",
-          "raw_source": "FA RSS"
-        },
-        {
-          "headline": "China Views AI Safety Warnings as Western Competitive Strategy",
-          "brief": "Chinese officials and industry actors perceive international artificial intelligence safety concerns as a Western tactic to impede Chinese technological advancement rather than legitimate safety measures. This skepticism reflects Beijing's strategic concern that AI governance frameworks could be weaponized to maintain U.S. technological superiority and constrain China's AI sector development.",
-          "category": "foreign_relations",
-          "severity": "medium",
-          "sources_used": [
-            "NYT > World News"
-          ],
-          "original_link": "https://www.nytimes.com/2026/09/27/world/asia/china-us-ai-distrust.html",
-          "published": "Sun, 27 Sep 2026 04:01:24 +0000",
-          "raw_source": "NYT > World News"
-        },
-        {
-          "headline": "Hong Kong regulators detail yuan strategy following Beijing coordination",
-          "brief": "Hong Kong's banking and securities regulators are preparing to announce details of a new offshore yuan development strategy following the city's first five-year plan and meetings with Beijing officials. The Securities and Futures Commission and Hong Kong Monetary Authority will provide specific implementation details this week. This coordinated effort signals Beijing and Hong Kong's commitment to enhancing the city's role as a global offshore yuan hub and financial center.",
-          "category": "economy",
-          "severity": "medium",
-          "sources_used": [
-            "Banking & Finance - South China Morning Post"
-          ],
-          "original_link": "https://www.scmp.com/business/banking-finance/article/3368367/hong-kong-regulators-flesh-out-new-yuan-strategy-after-beijing-meetings?utm_source=rss_feed",
-          "published": "Tue, 22 Sep 2026 09:30:07 +0000",
-          "raw_source": "Banking & Finance - South China Morning Post"
-        },
-        {
-          "headline": "Uyghur advocate criticizes China's pre-summit human rights warnings",
-          "brief": "Uyghur rights advocate Rebiya Kadeer has criticized China's warning against discussing human rights issues ahead of a Trump-Xi summit, characterizing such statements as atypical of a strong nation. The criticism highlights ongoing tensions between China's sovereignty concerns and international human rights advocacy, potentially complicating diplomatic discussions between Washington and Beijing.",
-          "category": "foreign_relations",
-          "severity": "medium",
-          "sources_used": [
-            "Radio Free Asia"
-          ],
-          "original_link": "https://rfa.org/english/uyghur/2026/09/23/uyghur-xi-trump-china-summit-human-rights/",
-          "published": "Wed, 23 Sep 2026 21:18:38 +0000",
-          "raw_source": "Radio Free Asia"
-        },
-        {
-          "headline": "Xi Jinping's US visit signals leadership strength before political reshuffle",
-          "brief": "Xi Jinping's upcoming visit to Washington will serve as a demonstration of his political authority to China's elite ahead of major leadership changes expected next year. The visit represents an opportunity for Xi to project stability and control domestically while managing critical US-China relations. The timing suggests the visit is as much a domestic political signal as a diplomatic engagement.",
-          "category": "foreign_relations",
-          "severity": "medium",
-          "sources_used": [
-            "Radio Free Asia"
-          ],
-          "original_link": "https://rfa.org/english/china/2026/09/19/xi-jinping-visit-washington-economy/",
-          "published": "Sat, 19 Sep 2026 02:00:32 +0000",
-          "raw_source": "Radio Free Asia"
-        },
-        {
-          "headline": "Thousands protest Xi's Washington state visit over human rights",
-          "brief": "Over 3,000 protesters from Tibetan, Uyghur, Hong Kong, and Chinese dissident communities demonstrated during Chinese President Xi's state visit to Washington, demanding human rights and political freedoms. The large-scale protests highlight ongoing international concern regarding China's domestic governance and represent potential friction in U.S.-China bilateral relations during high-level diplomatic engagement.",
-          "category": "foreign_relations",
-          "severity": "medium",
-          "sources_used": [
-            "The Diplomat"
-          ],
-          "original_link": "https://thediplomat.com/2026/09/xi-youre-not-welcome-as-trump-hosts-chinas-leader-thousands-protest-in-washington/",
-          "published": "Fri, 25 Sep 2026 23:48:00 +0900",
-          "raw_source": "The Diplomat"
-        },
-        {
-          "headline": "China's State Media Controls Information Flow on Trump-Xi Summit",
-          "brief": "Official Chinese outlets extensively covered Xi Jinping's U.S. visit, but public awareness and opinion remain difficult to assess due to information control mechanisms. This visibility gap between state narrative and public understanding reflects broader patterns of media management in China and may complicate efforts to gauge genuine domestic support for diplomatic initiatives.",
-          "category": "foreign_relations",
-          "severity": "medium",
-          "sources_used": [
-            "The Diplomat"
-          ],
-          "original_link": "https://thediplomat.com/2026/09/chinas-visibility-gap-around-the-trump-xi-summit/",
-          "published": "Sat, 26 Sep 2026 01:44:00 +0900",
-          "raw_source": "The Diplomat"
-        },
-        {
-          "headline": "Trump-Xi Summit Produces Positive Rhetoric but Limited Concrete Agreements",
-          "brief": "A recent Trump-Xi summit demonstrated improved diplomatic atmospherics between the US and China, yet yielded minimal substantive progress on key areas of bilateral friction. The lack of tangible agreements suggests underlying strategic tensions remain unresolved despite the cordial tone of the meeting.",
-          "category": "foreign_relations",
-          "severity": "medium",
-          "sources_used": [
-            "The Diplomat"
-          ],
-          "original_link": "https://thediplomat.com/2026/09/trump-xi-summit-heavy-of-vibes-light-on-substance/",
-          "published": "Fri, 25 Sep 2026 22:22:00 +0900",
-          "raw_source": "The Diplomat"
-        },
-        {
-          "headline": "Hong Kong banks close 40% of branches amid digital shift",
-          "brief": "Hong Kong's banking sector has reduced physical branches by 40% to approximately 900 locations from 1,500 in recent years, despite maintaining a stable number of licensed banks around 150. This consolidation reflects broader industry shift toward digital banking services and changing consumer behavior. The branch closures may impact financial accessibility for segments of the population, particularly elderly residents, while reducing operational costs for financial institutions.",
-          "category": "economy",
-          "severity": "medium",
-          "sources_used": [
-            "Banking & Finance - South China Morning Post"
-          ],
-          "original_link": "https://www.scmp.com/business/banking-finance/article/3368820/why-hong-kong-banks-have-shut-down-40-branches-recent-years?utm_source=rss_feed",
-          "published": "Fri, 25 Sep 2026 10:01:50 +0000",
-          "raw_source": "Banking & Finance - South China Morning Post"
-        },
-        {
-          "headline": "China's Xi seeks trade and Taiwan progress amid diplomatic visit",
-          "brief": "Chinese leadership pursued negotiations on trade, technology, and Taiwan issues during a high-level diplomatic engagement but achieved limited concrete gains on priority objectives. The outcome suggests diplomatic constraints on Beijing's strategic agenda regarding technology access and cross-strait issues, with implications for US-China bilateral relations and regional stability.",
-          "category": "foreign_relations",
-          "severity": "medium",
-          "sources_used": [
-            "BBC News"
-          ],
-          "original_link": "https://www.bbc.co.uk/news/articles/cr93e4x7kdjjo?at_medium=RSS&at_campaign=rss",
-          "published": "Fri, 25 Sep 2026 03:57:09 GMT",
-          "raw_source": "BBC News"
-        }
-      ],
-      "metrics": {
-        "sources_scanned": 6,
-        "articles_total": 15,
-        "high_priority": 1,
-        "by_category": {
-          "military": 2,
-          "foreign_relations": 10,
-          "economy": 3
-        },
-        "updated_at": "2026-09-27T14:54:48.234139Z"
       }
     }
   ]
