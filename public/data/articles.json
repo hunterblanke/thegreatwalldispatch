@@ -1,22 +1,94 @@
 {
-  "date": "2026-12-30",
+  "date": "2026-12-31",
   "metrics": {
     "sources_scanned": 7,
-    "articles_total": 20,
-    "high_priority": 1,
+    "articles_total": 17,
+    "high_priority": 3,
     "by_category": {
       "economy": 9,
-      "foreign_relations": 9,
-      "military": 2
+      "foreign_relations": 7,
+      "military": 1
     },
-    "updated_at": "2026-12-30T20:38:57.629169Z"
+    "updated_at": "2026-12-31T17:37:40.499263Z"
   },
   "articles": [
     {
-      "headline": "China Tackles AI-Powered Cyberattacks Threatening Financial Systems",
-      "brief": "China is experiencing a surge in artificial intelligence-assisted cyberattacks extending beyond financial institutions, with Beijing directing businesses to disconnect compromised networks. Chinese firms lag Western competitors in cybersecurity investment and preparedness, creating significant vulnerability to financial losses. This cyber threat represents a material risk to China's economic security and business continuity across multiple sectors.",
-      "category": "economy",
+      "headline": "Chinese military university procures Nvidia chips despite US export controls",
+      "brief": "Procurement records indicate a Chinese military university is actively seeking advanced Nvidia chips in violation of US export restrictions designed to limit Beijing's access to dual-use semiconductor technology. The incident demonstrates ongoing challenges for the United States in enforcing technology export controls and suggests potential gaps in supply chain monitoring. This highlights the persistent tension between Washington's semiconductor export policy and China's military modernization efforts.",
+      "category": "foreign_relations",
       "severity": "high",
+      "sources_used": [
+        "Radio Free Asia"
+      ],
+      "original_link": "https://rfa.org/english/china/2026/12/28/china-military-university-nvidia-chips/",
+      "published": "Mon, 28 Dec 2026 09:23:44 +0000",
+      "raw_source": "Radio Free Asia"
+    },
+    {
+      "headline": "China implements mandatory atheist education for Uyghur minorities",
+      "brief": "China has introduced new education and language policies targeting Muslim Uyghurs that mandate atheist instruction and restrict religious practice transmission. These measures threaten the preservation of ethnic minorities' cultural and religious traditions in Xinjiang. The policies reflect Beijing's intensified assimilation efforts and may further strain China's international relations with Muslim-majority nations and Western governments concerned about minority rights.",
+      "category": "foreign_relations",
+      "severity": "high",
+      "sources_used": [
+        "Radio Free Asia"
+      ],
+      "original_link": "https://rfa.org/english/china/2026/12/22/china-xinjiang-uyghur-education-regulation/",
+      "published": "Tue, 22 Dec 2026 21:55:38 +0000",
+      "raw_source": "Radio Free Asia"
+    },
+    {
+      "headline": "Israeli-American strike kills Iranian leadership; regime activates contingency plan",
+      "brief": "According to the New York Times, an early phase of Israeli and American military operations resulted in the deaths of Supreme Leader Ayatollah Ali Khamenei and senior Iranian military officials. Iran's government subsequently activated Plan 110, its contingency protocol for leadership succession and strategic response. This represents a significant escalation with implications for regional stability and Iran's military command structure.",
+      "category": "military",
+      "severity": "high",
+      "sources_used": [
+        "NYT > World News"
+      ],
+      "original_link": "https://www.nytimes.com/2026/12/31/world/middleeast/iran-planning-israel-us-strikes-khamenei.html",
+      "published": "Thu, 31 Dec 2026 11:01:54 +0000",
+      "raw_source": "NYT > World News"
+    },
+    {
+      "headline": "Trump Administration Bans Chinese Vehicles from US Market",
+      "brief": "The Trump administration has signed legislation prohibiting Chinese automobiles from entering the US market, marking one of the most significant motor industry actions by Washington in decades. The measure cites national security concerns and job protection as justifications. This action signals an escalating trade barrier between the US and China with potential implications for global automotive supply chains and bilateral economic relations.",
+      "category": "economy",
+      "severity": "medium",
+      "sources_used": [
+        "BBC News"
+      ],
+      "original_link": "https://www.bbc.co.uk/news/articles/cr622xg3x9z9o?at_medium=RSS&at_campaign=rss",
+      "published": "Thu, 31 Dec 2026 07:20:23 GMT",
+      "raw_source": "BBC News"
+    },
+    {
+      "headline": "US implements ban on Chinese vehicles citing subsidies and competition",
+      "brief": "The United States has banned Chinese automobiles, citing concerns over state subsidies that artificially lower prices and advanced technology capabilities in Chinese vehicles. This protectionist measure reflects broader US efforts to shield domestic automotive industries from Chinese competition and addresses structural economic concerns about subsidized exports.",
+      "category": "economy",
+      "severity": "medium",
+      "sources_used": [
+        "BBC News"
+      ],
+      "original_link": "https://www.bbc.co.uk/news/articles/c6kgxrvmg0m7o?at_medium=RSS&at_campaign=rss",
+      "published": "Thu, 31 Dec 2026 15:16:36 GMT",
+      "raw_source": "BBC News"
+    },
+    {
+      "headline": "Taiwan's nuclear referendum victory insufficient for energy independence",
+      "brief": "Taiwan approved another nuclear energy referendum, but nuclear power alone cannot resolve the island's energy security challenges. The result highlights Taiwan's ongoing struggle to balance electricity demand with limited energy resources, a vulnerability with strategic implications given its critical position in cross-strait dynamics. Energy security constraints may affect Taiwan's economic resilience and military readiness amid regional tensions.",
+      "category": "economy",
+      "severity": "medium",
+      "sources_used": [
+        "The Diplomat"
+      ],
+      "original_link": "https://thediplomat.com/2026/12/nuclear-power-alone-wont-solve-taiwans-energy-security-woes/",
+      "published": "Thu, 31 Dec 2026 03:48:00 +0900",
+      "raw_source": "The Diplomat"
+    },
+    {
+      "headline": "China Battles Surge in AI-Assisted Cyberattacks Against Businesses",
+      "brief": "China is experiencing a significant increase in artificial intelligence-assisted cyberattacks targeting financial and business systems, prompting government intervention. Chinese firms face heightened vulnerability due to lower cybersecurity investment compared to Western counterparts, potentially exposing them to substantial financial losses. The widening cyber threat represents an emerging economic risk requiring immediate corporate and policy response.",
+      "category": "economy",
+      "severity": "medium",
       "sources_used": [
         "Banking & Finance - South China Morning Post"
       ],
@@ -25,56 +97,20 @@
       "raw_source": "Banking & Finance - South China Morning Post"
     },
     {
-      "headline": "Trump allows AI chip export restrictions bill without signature",
-      "brief": "Former President Trump stated he would not sign legislation imposing strict limits on AI chip exports to China, citing concerns about US-China relations, but allowed the bill to proceed without his signature. The decision reflects ongoing tensions over technology competition with China while avoiding direct presidential opposition. This approach preserves options for future policy adjustments while permitting regulatory constraints on sensitive semiconductor exports.",
-      "category": "economy",
-      "severity": "medium",
-      "sources_used": [
-        "BBC News"
-      ],
-      "original_link": "https://www.bbc.co.uk/news/articles/cr4ggw79p2qvo?at_medium=RSS&at_campaign=rss",
-      "published": "Mon, 28 Dec 2026 08:29:23 GMT",
-      "raw_source": "BBC News"
-    },
-    {
-      "headline": "Hong Kong Monetary Authority launches AI cybersecurity defense trials",
-      "brief": "The Hong Kong Monetary Authority plans to establish a dedicated cybersecurity track within its generative AI sandbox program in 2027 to test AI-powered defense tools against growing sophisticated cyber threats in the financial sector. This initiative addresses rising cybersecurity incidents affecting Hong Kong's financial services industry by enabling practical testing of defensive AI applications. The move reflects increasing concerns about AI-enabled threats to financial system security in one of the world's major financial hubs.",
-      "category": "economy",
-      "severity": "medium",
-      "sources_used": [
-        "Banking & Finance - South China Morning Post"
-      ],
-      "original_link": "https://www.scmp.com/business/banking-finance/article/3379776/ai-vs-ai-hong-kong-plans-cyber-defence-trials-financial-security-threats-grow",
-      "published": "Wed, 30 Dec 2026 07:00:08 +0000",
-      "raw_source": "Banking & Finance - South China Morning Post"
-    },
-    {
-      "headline": "AI-enabled cyberattacks target Chinese bank payment systems",
-      "brief": "Mainland Chinese corporations experienced a wave of artificial intelligence-enabled cyberattacks targeting direct payment links between banks and companies, prompting firms to disconnect computers from the internet as a precautionary measure. The attacks, which resulted in unauthorized fund transfers from corporate accounts, represent an escalating threat to China's financial infrastructure and business operations. This incident follows similar cyberattacks in Hong Kong, suggesting a broader regional vulnerability in banking payment systems.",
-      "category": "economy",
-      "severity": "medium",
-      "sources_used": [
-        "Banking & Finance - South China Morning Post"
-      ],
-      "original_link": "https://www.scmp.com/economy/policy/article/3379536/unplug-internet-chinese-firms-scramble-halt-cyberattacks-bank-payment-links",
-      "published": "Mon, 28 Dec 2026 09:01:07 +0000",
-      "raw_source": "Banking & Finance - South China Morning Post"
-    },
-    {
-      "headline": "China to reduce Uyghur language legal status starting 2027",
-      "brief": "China is implementing new rules effective January 1, 2027, that will prioritize Mandarin Chinese over Uyghur language in government, education, and public services within the Uyghur region. The policy shift raises international concerns about cultural assimilation and may further strain China's relations with rights advocates and foreign governments.",
+      "headline": "China expands internet censorship through regional firewall deployment",
+      "brief": "Beijing has intensified internet controls under the guise of an anti-fraud campaign, with users reporting increased obstacles to accessing overseas websites. The expansion of regional firewalls represents a deepening of China's information control infrastructure, with potential implications for digital communication between China and foreign entities.",
       "category": "foreign_relations",
       "severity": "medium",
       "sources_used": [
         "Radio Free Asia"
       ],
-      "original_link": "https://rfa.org/english/uyghur/2026/12/28/uyghur-language-legal-status-china/",
-      "published": "Mon, 28 Dec 2026 18:15:08 +0000",
+      "original_link": "https://rfa.org/english/china/2026/12/29/china-internet-control-great-firewall/",
+      "published": "Tue, 29 Dec 2026 10:29:55 +0000",
       "raw_source": "Radio Free Asia"
     },
     {
-      "headline": "Tibetan activists report assaults at G20 summit",
-      "brief": "Rights advocates documented assaults on Tibetan activists during a G20 meeting, citing China's ability to suppress dissent on the international stage. The incident raises concerns that member nations' economic interests may limit collective responses to Beijing's human rights practices. This dynamic potentially affects the efficacy of multilateral organizations in addressing governance issues.",
+      "headline": "China's alleged assaults on Tibetan activists at G20 prompt concerns",
+      "brief": "Rights advocates reported assaults on Tibetan activists during G20 meetings, raising questions about China's ability to project influence at international forums. The incidents highlight tensions between economic cooperation with Beijing and human rights concerns among participating nations. The alleged incidents underscore broader concerns about whether collective international responses to China can be maintained when economic interests are prioritized.",
       "category": "foreign_relations",
       "severity": "medium",
       "sources_used": [
@@ -85,92 +121,20 @@
       "raw_source": "Radio Free Asia"
     },
     {
-      "headline": "China Becomes World's Leading Car Exporter, Reshapes Global Automotive Markets",
-      "brief": "China has surpassed all other countries in vehicle exports over the past six years, with electric and internal combustion vehicle shipments expanding tenfold to capture market share across Latin America and Southeast Asia. Chinese automaker BYD now rivals Ford and Volkswagen in market valuation, while China ranks second globally in automotive component exports at $59 billion annually. The expansion remains largely invisible in the U.S. market due to tariffs and regulations, but signals a significant structural shift in global automotive industry competition.",
-      "category": "economy",
-      "severity": "medium",
-      "sources_used": [
-        "FA RSS"
-      ],
-      "original_link": "https://www.foreignaffairs.com/china/real-threat-chinese-car-dominance",
-      "published": "Thu, 24 Dec 2026 04:00:00 -0500",
-      "raw_source": "FA RSS"
-    },
-    {
-      "headline": "US and China pursue divergent AI development strategies and applications",
-      "brief": "According to The Diplomat, US and Chinese AI companies are developing technologies for fundamentally different purposes rather than directly competing in the same domain. This divergence suggests the two countries are optimizing AI capabilities for distinct national priorities, with potential implications for military, economic, and technological competition.",
-      "category": "military",
-      "severity": "medium",
-      "sources_used": [
-        "The Diplomat"
-      ],
-      "original_link": "https://thediplomat.com/2026/12/what-ai-competition-china-and-the-us-are-running-different-races/",
-      "published": "Wed, 30 Dec 2026 04:40:00 +0900",
-      "raw_source": "The Diplomat"
-    },
-    {
-      "headline": "China-backed Vietnamese auto plant risks Western trade restrictions",
-      "brief": "A $319 million Chinese-backed automotive venture in Vietnam could leave the country with excess production capacity if Western markets impose trade restrictions on Chinese-made vehicles. The arrangement potentially exposes Vietnam to conflicting trade pressures between its Chinese investors and Western trading partners, creating economic vulnerability dependent on evolving U.S. and EU trade policies.",
+      "headline": "Chinese rights lawyer released after detention over church assistance",
+      "brief": "Zhou Shifeng, a prominent Chinese rights lawyer, was freed following detention amid increased restrictions on Christmas church activities. His detention appears linked to legal assistance he provided to a church, indicating continued government pressure on religious organizations and their legal advocates. The incident reflects ongoing tensions between Beijing's regulatory control over religious practice and civil society actors.",
       "category": "foreign_relations",
       "severity": "medium",
       "sources_used": [
         "Radio Free Asia"
       ],
-      "original_link": "https://rfa.org/english/vietnam/2026/12/30/vietnam-china-automotive-plant/",
-      "published": "Wed, 30 Dec 2026 17:21:14 +0000",
+      "original_link": "https://rfa.org/english/china/2026/12/24/china-arrests-lawyer-church-christmas/",
+      "published": "Thu, 24 Dec 2026 20:36:10 +0000",
       "raw_source": "Radio Free Asia"
     },
     {
-      "headline": "Mongolia Navigates Strategic Balance Between Russian and Chinese Powers",
-      "brief": "Mongolia faces increasing pressure to manage its relationships with both Russia and China as geopolitical tensions in the region intensify. Ulaanbaatar's balancing act between its two giant neighbors has significant implications for regional stability and Mongolia's strategic autonomy. The country's diplomatic approach will likely influence broader East Asian security dynamics and power competition in Central Asia.",
-      "category": "foreign_relations",
-      "severity": "medium",
-      "sources_used": [
-        "The Diplomat"
-      ],
-      "original_link": "https://thediplomat.com/2026/12/mongolias-relations-with-russia-and-china/",
-      "published": "Wed, 30 Dec 2026 01:01:00 +0900",
-      "raw_source": "The Diplomat"
-    },
-    {
-      "headline": "Myanmar and Hong Kong agree to strengthen law enforcement cooperation",
-      "brief": "Myanmar President Min Aung Hlaing met with Hong Kong Chief Executive John Lee Ka-chiu to discuss mutual concerns and potential cooperation on cross-border fraud prevention. The visit, part of Min Aung Hlaing's broader China trip, reflects efforts by both territories to deepen law enforcement ties and regional coordination. This cooperation signals strengthening diplomatic and security relationships in Southeast Asia-China relations.",
-      "category": "foreign_relations",
-      "severity": "medium",
-      "sources_used": [
-        "Hong Kong - South China Morning Post"
-      ],
-      "original_link": "https://www.scmp.com/news/hong-kong/politics/article/3379838/hong-kong-myanmar-vow-closer-law-enforcement-ties-fight-cross-border-scams",
-      "published": "Wed, 30 Dec 2026 10:53:13 +0000",
-      "raw_source": "Hong Kong - South China Morning Post"
-    },
-    {
-      "headline": "Laos villagers protest Chinese-backed mining project over water concerns",
-      "brief": "Hundreds of villagers in Laos staged a rare public protest against a Chinese-backed mining operation, citing fears of contaminated water supplies and environmental degradation. The demonstration reflects growing local opposition to Chinese investment projects in Southeast Asia and suggests potential friction between Beijing's economic interests and community resistance in the region. This incident may complicate China's Belt and Road Initiative activities and regional relationships.",
-      "category": "foreign_relations",
-      "severity": "medium",
-      "sources_used": [
-        "Radio Free Asia"
-      ],
-      "original_link": "https://rfa.org/english/laos/2026/12/23/laos-mining-villagers-protest-china/",
-      "published": "Wed, 23 Dec 2026 18:53:01 +0000",
-      "raw_source": "Radio Free Asia"
-    },
-    {
-      "headline": "Hong Kong records highest delistings in three years amid regulatory tightening",
-      "brief": "Hong Kong is experiencing its highest number of mandatory delistings in three years as regulators enforce stricter compliance standards and raise listing requirements. This trend is expected to continue into next year, creating significant headwinds for mainland Chinese companies seeking Hong Kong listings despite the city's IPO market remaining the world's second-largest by fundraising volume.",
-      "category": "economy",
-      "severity": "medium",
-      "sources_used": [
-        "Banking & Finance - South China Morning Post"
-      ],
-      "original_link": "https://www.scmp.com/business/markets/article/3378825/hong-kong-records-highest-number-mandatory-delistings-3-years-amid-tighter-rules",
-      "published": "Wed, 30 Dec 2026 06:00:08 +0000",
-      "raw_source": "Banking & Finance - South China Morning Post"
-    },
-    {
-      "headline": "China incentivizes SOEs to stabilize stock market through buybacks",
-      "brief": "China's state asset regulator is directing major state-owned enterprises to increase share buybacks and equity stakes while adjusting performance metrics to reward market-stabilizing activities. This policy shift signals government concern about stock market volatility and represents a structural intervention to use SOE capital as a stabilizing mechanism. The move reflects Beijing's prioritization of financial stability through direct state sector involvement in equity markets.",
+      "headline": "China Directs SOEs to Increase Market Stabilization Activities",
+      "brief": "China's state asset watchdog (SASAC) is restructuring performance metrics for state-owned enterprises to incentivize share buybacks and market stabilization efforts. By adjusting assessment criteria to reward market-stabilizing actions and overlook associated negative impacts, Beijing is institutionalizing SOE intervention in stock market support. This signals Beijing's commitment to preventing market volatility through direct state-sector engagement.",
       "category": "economy",
       "severity": "medium",
       "sources_used": [
@@ -181,76 +145,76 @@
       "raw_source": "Banking & Finance - South China Morning Post"
     },
     {
-      "headline": "Chinese dissidents challenge Beijing's diplomatic influence at G20",
-      "brief": "Exiled Chinese activists staged a brief protest at a G20 summit, highlighting ongoing efforts to maintain their democracy movement despite Beijing's expanding international reach. The incident illustrates tensions between China's growing global diplomatic presence and the activities of opposition groups operating abroad. This reflects broader challenges for democratic movements in countering Chinese government influence in international forums.",
-      "category": "foreign_relations",
+      "headline": "Chinese, Hong Kong stocks suffer worst performance as stimulus fails",
+      "brief": "Mainland Chinese and Hong Kong stock markets declined significantly in 2026, with the CSI 300 Index falling 14 percent and the Hang Seng Index dropping 11 percent, underperforming global markets. The poor performance resulted from Beijing's reluctance to implement large-scale stimulus measures combined with tighter global liquidity conditions that triggered capital outflows. This divergence from stronger U.S. market performance signals investor concerns about China's economic trajectory and policy response.",
+      "category": "economy",
       "severity": "medium",
       "sources_used": [
-        "Radio Free Asia"
+        "Banking & Finance - South China Morning Post"
       ],
-      "original_link": "https://rfa.org/english/china/2026/12/21/china-dissidents-g20-protest/",
-      "published": "Mon, 21 Dec 2026 19:19:04 +0000",
-      "raw_source": "Radio Free Asia"
+      "original_link": "https://www.scmp.com/business/china-business/article/3379834/mainland-china-hong-kong-stocks-end-bruising-year-after-stimulus-hopes-fade-whats-next",
+      "published": "Thu, 31 Dec 2026 09:00:11 +0000",
+      "raw_source": "Banking & Finance - South China Morning Post"
     },
     {
-      "headline": "China Advances Internet Sovereignty as Global Governing Concept",
-      "brief": "China is promoting Internet sovereignty as a foundational principle for global Internet governance, representing a significant shift from the current international framework. This initiative has implications for how nations regulate digital infrastructure, data flows, and information control across borders. The concept could reshape international norms around state authority over digital domains and global cybersecurity standards.",
+      "headline": "Chinese Foreign Minister Wang Yi Discusses US-China Relations",
+      "brief": "China's Foreign Minister Wang Yi participated in a CSIS Statesmen's Forum webcast to discuss Chinese foreign policy and US-China bilateral relations. The forum provided an opportunity for direct communication on strategic issues between the two powers. Such high-level diplomatic engagements are significant indicators of bilateral dialogue channels and priorities in US-China relations.",
       "category": "foreign_relations",
       "severity": "medium",
       "sources_used": [
         "CSIS"
       ],
-      "original_link": "https://www.csis.org/events/china-reality-check-chinas-internet-sovereignty-initiative-origins-and-consequences",
-      "published": "Tue, 16 Feb 2016 16:49:43 +0000",
+      "original_link": "https://www.csis.org/events/statesmens-forum-wang-yi-minister-foreign-affairs-prc",
+      "published": "Fri, 19 Feb 2016 22:13:26 +0000",
       "raw_source": "CSIS"
     },
     {
-      "headline": "Beijing Prioritizes Nationalist 'China First' Policy Framework",
-      "brief": "Patricia M. Kim analyzes China's strategic shift toward a 'China First' approach, reflecting Beijing's prioritization of national interests in economic and security policy. This strategy signals potential implications for regional stability and China's international engagement patterns. The framework represents a consolidation of nationalist economic and military priorities under central leadership.",
-      "category": "military",
+      "headline": "Hong Kong launches AI cybersecurity trials to protect financial sector",
+      "brief": "The Hong Kong Monetary Authority plans to establish a dedicated cybersecurity track within its generative AI sandbox programme in 2027 to test AI-powered defense tools against increasingly sophisticated cyber threats. This initiative reflects growing concerns about cybersecurity vulnerabilities in Hong Kong's financial sector and represents a strategic effort to maintain the competitiveness and resilience of the region's banking infrastructure amid rising digital threats.",
+      "category": "economy",
+      "severity": "medium",
+      "sources_used": [
+        "Banking & Finance - South China Morning Post"
+      ],
+      "original_link": "https://www.scmp.com/business/banking-finance/article/3379776/ai-vs-ai-hong-kong-plans-cyber-defence-trials-financial-security-threats-grow",
+      "published": "Wed, 30 Dec 2026 07:00:08 +0000",
+      "raw_source": "Banking & Finance - South China Morning Post"
+    },
+    {
+      "headline": "Hong Kong universities propose advanced tech research for Northern Metropolis",
+      "brief": "Ten Hong Kong higher education institutions have submitted proposals for sites in a planned university town, focusing on 6G networks, AI-powered manufacturing, and semiconductor research. The initiative represents China's effort to establish a regional technology innovation hub and strengthen its competitive position in emerging technologies. All publicly funded universities and major private institutions have participated, indicating coordinated advancement of strategic technology sectors.",
+      "category": "economy",
+      "severity": "medium",
+      "sources_used": [
+        "Hong Kong - South China Morning Post"
+      ],
+      "original_link": "https://www.scmp.com/news/hong-kong/education/article/3379934/least-9-institutions-bid-university-town-sites-hong-kongs-northern-metropolis",
+      "published": "Thu, 31 Dec 2026 08:07:49 +0000",
+      "raw_source": "Hong Kong - South China Morning Post"
+    },
+    {
+      "headline": "Hong Kong financial regulators face leadership transitions in 2027",
+      "brief": "Eight senior leaders across Hong Kong's financial regulatory bodies, including four CEOs and four chairpeople, will complete their terms in 2027, with some expected to remain and others to step down. This regulatory transition could impact Hong Kong's financial oversight stability and continuity of key regulatory initiatives during a critical period for the financial hub's competitiveness.",
+      "category": "economy",
+      "severity": "medium",
+      "sources_used": [
+        "Banking & Finance - South China Morning Post"
+      ],
+      "original_link": "https://www.scmp.com/business/banking-finance/article/3379820/all-change-hong-kong-faces-upheaval-8-head-regulators-due-finish-terms-2027",
+      "published": "Wed, 30 Dec 2026 23:00:16 +0000",
+      "raw_source": "Banking & Finance - South China Morning Post"
+    },
+    {
+      "headline": "India Refrains from US Condemnation Over Cuba Sovereignty",
+      "brief": "India abstained from condemning US actions regarding Cuba's sovereignty, potentially signaling diplomatic divisions within BRICS and among Global South nations. This position risks isolating India from coalition partners who have historically supported sovereignty-based foreign policy positions, indicating shifting geopolitical alignments within non-aligned movements.",
+      "category": "foreign_relations",
       "severity": "medium",
       "sources_used": [
         "The Diplomat"
       ],
-      "original_link": "https://thediplomat.com/2026/12/assessing-beijings-china-first-strategy/",
-      "published": "Thu, 31 Dec 2026 00:36:00 +0900",
+      "original_link": "https://thediplomat.com/2026/12/india-avoids-condemning-the-us-for-violating-cubas-sovereignty/",
+      "published": "Wed, 30 Dec 2026 19:04:00 +0900",
       "raw_source": "The Diplomat"
-    },
-    {
-      "headline": "China restricts Christian religious gatherings amid nationalist campaign",
-      "brief": "Chinese Christians are experiencing increased restrictions on religious gatherings and celebrations, coinciding with government campaigns discouraging Western holiday observances. The restrictions reflect broader nationalist policies that limit religious practice and Western cultural influence. This development indicates potential escalation of religious constraints within China's domestic policy framework.",
-      "category": "foreign_relations",
-      "severity": "medium",
-      "sources_used": [
-        "Radio Free Asia"
-      ],
-      "original_link": "https://rfa.org/english/china/2026/12/25/china-christans-face-growing-pressure/",
-      "published": "Fri, 25 Dec 2026 07:25:41 +0000",
-      "raw_source": "Radio Free Asia"
-    },
-    {
-      "headline": "Chinese chip firms surge in Hong Kong IPO debuts, closing 2026 calendar",
-      "brief": "Two Chinese semiconductor companies, CVA Innovation and XTX, more than doubled their share prices on Hong Kong stock exchange debuts, with CVA's retail tranche receiving exceptional oversubscription of over 6,377 times. The listings conclude Hong Kong's IPO calendar for 2026 after two other firms postponed their offerings, suggesting continued investor appetite for China's domestic chip sector despite broader market conditions.",
-      "category": "economy",
-      "severity": "medium",
-      "sources_used": [
-        "Banking & Finance - South China Morning Post"
-      ],
-      "original_link": "https://www.scmp.com/business/markets/article/3379745/mainland-chinese-chip-firms-cva-and-xtx-surge-debut-hong-kong-wraps-ipo-calendar",
-      "published": "Wed, 30 Dec 2026 02:27:23 +0000",
-      "raw_source": "Banking & Finance - South China Morning Post"
-    },
-    {
-      "headline": "Hong Kong targets tech and Southeast Asian listings in 2027",
-      "brief": "Hong Kong's Financial Services Secretary announced plans to attract technology company and Southeast Asian firm listings in 2027 to reinforce the city's position as a regional fundraising hub. The initiative includes measures to promote Hong Kong's gold market and broader capital market development. This strategy reflects efforts to maintain Hong Kong's competitive advantage in capital markets amid regional financial competition.",
-      "category": "economy",
-      "severity": "medium",
-      "sources_used": [
-        "Banking & Finance - South China Morning Post"
-      ],
-      "original_link": "https://www.scmp.com/business/banking-finance/article/3379539/hong-kong-target-tech-firms-southeast-asian-companies-listings-2027-minister",
-      "published": "Mon, 28 Dec 2026 08:00:12 +0000",
-      "raw_source": "Banking & Finance - South China Morning Post"
     }
   ],
   "deep_dive": {
@@ -269,52 +233,52 @@
     {
       "country": "United States",
       "status": "Tense",
-      "summary": "China-US relations remain strained over trade, technology competition, Taiwan, and strategic rivalry despite limited high-level diplomatic engagement."
+      "summary": "China-US relations remain strained due to trade tensions, technology competition, geopolitical rivalry, and disagreements over Taiwan and human rights."
     },
     {
       "country": "Russia",
       "status": "Cooperative",
-      "summary": "China and Russia maintain a strategic partnership with deepening economic and military cooperation, though China maintains strategic autonomy regarding Ukraine."
+      "summary": "China and Russia have strengthened their strategic partnership since Russia's invasion of Ukraine, with enhanced military, energy, and diplomatic coordination."
     },
     {
       "country": "European Union",
       "status": "Neutral",
-      "summary": "EU-China relations are mixed, balancing trade interdependence with growing concerns over human rights, technological competition, and geopolitical alignment with the US."
+      "summary": "China-EU relations are mixed, balancing economic interdependence with growing security concerns over technology, human rights, and geopolitical alignment."
     },
     {
       "country": "Taiwan",
       "status": "Hostile",
-      "summary": "China views Taiwan as a renegade province and has increased military pressure, while maintaining that peaceful reunification remains its preference."
+      "summary": "China maintains a hostile stance toward Taiwan, increasing military pressure and threatening the status quo while rejecting Taiwan's democratic governance."
     },
     {
       "country": "Japan",
       "status": "Tense",
-      "summary": "China-Japan relations are strained due to historical disputes, territorial disagreements over the Senkaku Islands, and strategic competition in East Asia."
+      "summary": "China-Japan relations remain tense due to historical grievances, territorial disputes over the Senkaku Islands, and strategic competition in East Asia."
     },
     {
       "country": "India",
       "status": "Tense",
-      "summary": "China-India relations remain tense following the 2020 border clash and unresolved territorial disputes in the Ladakh region, though bilateral engagement continues."
+      "summary": "China-India relations are strained following their 2020 border clash in Ladakh and ongoing territorial disputes, with military tensions persisting along the LAC."
     },
     {
       "country": "Saudi Arabia",
       "status": "Cooperative",
-      "summary": "China maintains strong economic and energy ties with Saudi Arabia while avoiding involvement in regional political conflicts."
+      "summary": "China and Saudi Arabia maintain cooperative relations centered on energy trade, investment, and strategic partnership within the broader Middle East region."
     },
     {
       "country": "Philippines",
       "status": "Neutral",
-      "summary": "Philippine-China relations fluctuate between cooperation on economic issues and tensions over South China Sea territorial disputes and fishing rights."
+      "summary": "China-Philippines relations fluctuate between cooperation on economic issues and tensions over South China Sea territorial disputes and maritime incidents."
     },
     {
       "country": "Brazil",
-      "status": "Cooperative",
-      "summary": "China and Brazil maintain pragmatic economic and trade relations, with China being Brazil's largest trading partner despite occasional diplomatic differences."
+      "status": "Neutral",
+      "summary": "China-Brazil relations are pragmatically cooperative on trade and investment while maintaining political distance on global governance issues."
     },
     {
       "country": "Australia",
       "status": "Tense",
-      "summary": "China-Australia relations have remained strained since 2020 over COVID-19 investigations, national security concerns, and trade restrictions, though some recent thawing has occurred."
+      "summary": "China-Australia relations remain tense following Australia's security concerns, trade disputes, and alignment with US-led Indo-Pacific strategies."
     }
   ]
 }
