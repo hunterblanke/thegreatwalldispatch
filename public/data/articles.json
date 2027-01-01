@@ -1,20 +1,32 @@
 {
-  "date": "2026-12-31",
+  "date": "2027-01-01",
   "metrics": {
-    "sources_scanned": 7,
-    "articles_total": 17,
-    "high_priority": 3,
+    "sources_scanned": 6,
+    "articles_total": 21,
+    "high_priority": 5,
     "by_category": {
       "economy": 9,
-      "foreign_relations": 7,
-      "military": 1
+      "foreign_relations": 9,
+      "military": 3
     },
-    "updated_at": "2026-12-31T17:37:40.499263Z"
+    "updated_at": "2027-01-01T17:49:53.637514Z"
   },
   "articles": [
     {
-      "headline": "Chinese military university procures Nvidia chips despite US export controls",
-      "brief": "Procurement records indicate a Chinese military university is actively seeking advanced Nvidia chips in violation of US export restrictions designed to limit Beijing's access to dual-use semiconductor technology. The incident demonstrates ongoing challenges for the United States in enforcing technology export controls and suggests potential gaps in supply chain monitoring. This highlights the persistent tension between Washington's semiconductor export policy and China's military modernization efforts.",
+      "headline": "US Chip Restrictions May Trigger Chinese Rare Earth Export Controls",
+      "brief": "Washington's semiconductor export restrictions targeting China could prompt Beijing to reinstate controls on rare earth elements, critical materials essential for advanced military and technology applications. Such an escalation would represent a significant shift in US-China economic competition with potential implications for global supply chains and military capabilities. The potential tit-for-tat measures indicate renewed risk of comprehensive trade restrictions between the two powers.",
+      "category": "economy",
+      "severity": "high",
+      "sources_used": [
+        "The Diplomat"
+      ],
+      "original_link": "https://thediplomat.com/2026/12/is-the-china-us-trade-war-about-to-restart/",
+      "published": "Thu, 31 Dec 2026 22:51:00 +0900",
+      "raw_source": "The Diplomat"
+    },
+    {
+      "headline": "Chinese military university procurement circumvents US chip export restrictions",
+      "brief": "Procurement records indicate a Chinese military university is actively seeking Nvidia chips despite US export controls designed to restrict Beijing's access to advanced semiconductor technology. The incident demonstrates gaps in enforcement of US export restrictions targeting military applications and highlights ongoing challenges in preventing technology transfer to Chinese defense institutions.",
       "category": "foreign_relations",
       "severity": "high",
       "sources_used": [
@@ -25,44 +37,44 @@
       "raw_source": "Radio Free Asia"
     },
     {
-      "headline": "China implements mandatory atheist education for Uyghur minorities",
-      "brief": "China has introduced new education and language policies targeting Muslim Uyghurs that mandate atheist instruction and restrict religious practice transmission. These measures threaten the preservation of ethnic minorities' cultural and religious traditions in Xinjiang. The policies reflect Beijing's intensified assimilation efforts and may further strain China's international relations with Muslim-majority nations and Western governments concerned about minority rights.",
+      "headline": "China to downgrade Uyghur language legal status starting 2027",
+      "brief": "New regulations effective January 1, 2027, will prioritize Mandarin Chinese over Uyghur in government, education, and public services across Xinjiang. The policy shift raises international concerns about cultural assimilation and has significant implications for minority language rights in the region.",
       "category": "foreign_relations",
       "severity": "high",
       "sources_used": [
         "Radio Free Asia"
       ],
-      "original_link": "https://rfa.org/english/china/2026/12/22/china-xinjiang-uyghur-education-regulation/",
-      "published": "Tue, 22 Dec 2026 21:55:38 +0000",
+      "original_link": "https://rfa.org/english/uyghur/2026/12/28/uyghur-language-legal-status-china/",
+      "published": "Mon, 28 Dec 2026 18:15:08 +0000",
       "raw_source": "Radio Free Asia"
     },
     {
-      "headline": "Israeli-American strike kills Iranian leadership; regime activates contingency plan",
-      "brief": "According to the New York Times, an early phase of Israeli and American military operations resulted in the deaths of Supreme Leader Ayatollah Ali Khamenei and senior Iranian military officials. Iran's government subsequently activated Plan 110, its contingency protocol for leadership succession and strategic response. This represents a significant escalation with implications for regional stability and Iran's military command structure.",
-      "category": "military",
+      "headline": "Myanmar junta peace talks lack credibility as major armed groups boycott",
+      "brief": "Myanmar's military junta is pursuing peace negotiations to address the country's ongoing civil war, but the talks face significant skepticism due to the absence of major armed groups. Previous peace initiatives have consistently failed to achieve lasting resolution. The continued exclusion of key armed factions undermines prospects for successful conflict resolution and indicates persistent instability in the region.",
+      "category": "foreign_relations",
       "severity": "high",
       "sources_used": [
-        "NYT > World News"
+        "Radio Free Asia"
       ],
-      "original_link": "https://www.nytimes.com/2026/12/31/world/middleeast/iran-planning-israel-us-strikes-khamenei.html",
-      "published": "Thu, 31 Dec 2026 11:01:54 +0000",
-      "raw_source": "NYT > World News"
+      "original_link": "https://rfa.org/english/myanmar/2026/12/30/myanmar-junta-peace-talk-skepticism/",
+      "published": "Wed, 30 Dec 2026 08:19:56 +0000",
+      "raw_source": "Radio Free Asia"
     },
     {
-      "headline": "Trump Administration Bans Chinese Vehicles from US Market",
-      "brief": "The Trump administration has signed legislation prohibiting Chinese automobiles from entering the US market, marking one of the most significant motor industry actions by Washington in decades. The measure cites national security concerns and job protection as justifications. This action signals an escalating trade barrier between the US and China with potential implications for global automotive supply chains and bilateral economic relations.",
-      "category": "economy",
-      "severity": "medium",
+      "headline": "China Promotes Internet Sovereignty as Global Governance Model",
+      "brief": "China is advancing 'Internet sovereignty' as a key governing principle for the global Internet, according to CSIS analysis. This initiative aims to establish state control over digital infrastructure and content within national borders, potentially fragmenting the currently interconnected global Internet. The concept carries significant implications for international cybersecurity, information control, and geopolitical competition in cyberspace.",
+      "category": "foreign_relations",
+      "severity": "high",
       "sources_used": [
-        "BBC News"
+        "CSIS"
       ],
-      "original_link": "https://www.bbc.co.uk/news/articles/cr622xg3x9z9o?at_medium=RSS&at_campaign=rss",
-      "published": "Thu, 31 Dec 2026 07:20:23 GMT",
-      "raw_source": "BBC News"
+      "original_link": "https://www.csis.org/events/china-reality-check-chinas-internet-sovereignty-initiative-origins-and-consequences",
+      "published": "Tue, 16 Feb 2016 16:49:43 +0000",
+      "raw_source": "CSIS"
     },
     {
-      "headline": "US implements ban on Chinese vehicles citing subsidies and competition",
-      "brief": "The United States has banned Chinese automobiles, citing concerns over state subsidies that artificially lower prices and advanced technology capabilities in Chinese vehicles. This protectionist measure reflects broader US efforts to shield domestic automotive industries from Chinese competition and addresses structural economic concerns about subsidized exports.",
+      "headline": "US Implements Ban on Chinese Vehicle Imports",
+      "brief": "The United States has banned Chinese automobiles, citing concerns over both technological advancement and state subsidies that artificially lower prices. This trade action reflects broader US efforts to protect its domestic automotive industry from competition it views as unfairly advantaged by Chinese government support. The measure carries significant implications for US-China economic relations and the global automotive supply chain.",
       "category": "economy",
       "severity": "medium",
       "sources_used": [
@@ -73,20 +85,80 @@
       "raw_source": "BBC News"
     },
     {
-      "headline": "Taiwan's nuclear referendum victory insufficient for energy independence",
-      "brief": "Taiwan approved another nuclear energy referendum, but nuclear power alone cannot resolve the island's energy security challenges. The result highlights Taiwan's ongoing struggle to balance electricity demand with limited energy resources, a vulnerability with strategic implications given its critical position in cross-strait dynamics. Energy security constraints may affect Taiwan's economic resilience and military readiness amid regional tensions.",
-      "category": "economy",
+      "headline": "Taiwan's Willingness to Defend Itself Remains Strong Despite Politics",
+      "brief": "According to reporting in The Diplomat, Taiwanese citizens demonstrate substantial resolve to defend their territory, particularly among those with a strong national identity. This sentiment persists despite domestic political divisions, suggesting potential military resilience in the event of conflict. The finding has implications for Taiwan's deterrence posture and calculations regarding cross-strait security dynamics.",
+      "category": "military",
       "severity": "medium",
       "sources_used": [
         "The Diplomat"
       ],
-      "original_link": "https://thediplomat.com/2026/12/nuclear-power-alone-wont-solve-taiwans-energy-security-woes/",
-      "published": "Thu, 31 Dec 2026 03:48:00 +0900",
+      "original_link": "https://thediplomat.com/2027/01/dont-be-fooled-by-political-gridlock-taiwanese-will-fight-for-taiwan/",
+      "published": "Fri, 01 Jan 2027 02:45:00 +0900",
       "raw_source": "The Diplomat"
     },
     {
-      "headline": "China Battles Surge in AI-Assisted Cyberattacks Against Businesses",
-      "brief": "China is experiencing a significant increase in artificial intelligence-assisted cyberattacks targeting financial and business systems, prompting government intervention. Chinese firms face heightened vulnerability due to lower cybersecurity investment compared to Western counterparts, potentially exposing them to substantial financial losses. The widening cyber threat represents an emerging economic risk requiring immediate corporate and policy response.",
+      "headline": "US Military Action in Cuba Raises Taiwan Security Concerns",
+      "brief": "A recent US military strike on Cuba has prompted regional security concerns across Asia, particularly regarding implications for Taiwan's defense posture. The incident demonstrates potential US willingness to undertake unilateral military actions that could affect broader Indo-Pacific security dynamics. Asian nations are reassessing strategic calculations regarding great power military intervention and regional stability.",
+      "category": "military",
+      "severity": "medium",
+      "sources_used": [
+        "The Diplomat"
+      ],
+      "original_link": "https://thediplomat.com/2027/01/what-the-us-strike-on-cuba-means-for-taiwan/",
+      "published": "Fri, 01 Jan 2027 00:20:00 +0900",
+      "raw_source": "The Diplomat"
+    },
+    {
+      "headline": "China-US Relations Remain Focus of Beijing's Diplomatic Agenda",
+      "brief": "China's foreign minister identified the state of China-U.S. relations as a key diplomatic priority, suggesting continued emphasis on bilateral engagement despite ongoing tensions. The characterization indicates Beijing views the relationship status quo as significant enough to warrant sustained high-level attention in 2026.",
+      "category": "foreign_relations",
+      "severity": "medium",
+      "sources_used": [
+        "The Diplomat"
+      ],
+      "original_link": "https://thediplomat.com/2027/01/china-us-relations-in-2026-surprises-and-the-status-quo/",
+      "published": "Fri, 01 Jan 2027 01:18:00 +0900",
+      "raw_source": "The Diplomat"
+    },
+    {
+      "headline": "Trump's Taiwan Rhetoric Requires Assessment Beyond Public Statements",
+      "brief": "Former President Trump has made statements perceived as favorable toward China regarding Taiwan, though the article suggests examining actual policy implications rather than relying solely on rhetoric. The analysis indicates potential divergence between Trump's public statements and substantive policy direction on cross-strait issues. This distinction is significant for assessing actual U.S. strategic posture toward Taiwan and the broader Indo-Pacific military balance.",
+      "category": "military",
+      "severity": "medium",
+      "sources_used": [
+        "The Diplomat"
+      ],
+      "original_link": "https://thediplomat.com/2026/12/trumps-china-friendly-remarks-may-be-less-than-meets-the-eye/",
+      "published": "Thu, 31 Dec 2026 23:29:00 +0900",
+      "raw_source": "The Diplomat"
+    },
+    {
+      "headline": "Buddhist Enthronement in Mongolia Challenges China's Tibet Authority",
+      "brief": "A Buddhist religious succession in Mongolia has provoked Chinese objections due to its implications for Beijing's claims over Tibetan Buddhism and by extension, Tibet itself. The Jebtsundamba lineage represents a competing authority structure that undermines China's efforts to consolidate control over Tibetan religious institutions and their leadership. This dispute reflects broader tensions between Beijing's assertions of sovereignty over Tibetan religious matters and independent religious authority centers in the region.",
+      "category": "foreign_relations",
+      "severity": "medium",
+      "sources_used": [
+        "Radio Free Asia"
+      ],
+      "original_link": "https://rfa.org/english/tibet/2027/01/01/tibet-mongolia-buddhist-enthronement-china/",
+      "published": "Fri, 01 Jan 2027 08:45:56 +0000",
+      "raw_source": "Radio Free Asia"
+    },
+    {
+      "headline": "Chinese-backed Vietnam auto plant risks Western trade restrictions",
+      "brief": "A $319 million Chinese-backed automotive manufacturing venture in Vietnam could expose the country to trade restrictions from the U.S. and EU if Western markets impose tariffs on Chinese vehicles or components. Economists warn Vietnam may face excess production capacity if access to Western markets is curtailed, creating economic vulnerabilities tied to geopolitical trade tensions.",
+      "category": "foreign_relations",
+      "severity": "medium",
+      "sources_used": [
+        "Radio Free Asia"
+      ],
+      "original_link": "https://rfa.org/english/vietnam/2026/12/30/vietnam-china-automotive-plant/",
+      "published": "Wed, 30 Dec 2026 17:21:14 +0000",
+      "raw_source": "Radio Free Asia"
+    },
+    {
+      "headline": "China Combats Rising AI-Assisted Cyberattacks Targeting Business Systems",
+      "brief": "China is experiencing a surge in artificial intelligence-assisted cyberattacks extending beyond financial sectors, prompting government intervention to contain the threat. Chinese businesses lag behind Western counterparts in cybersecurity investment and preparedness, creating significant vulnerability to financial losses and operational disruption. The widening attack surface signals potential economic risks across multiple industry sectors.",
       "category": "economy",
       "severity": "medium",
       "sources_used": [
@@ -97,44 +169,8 @@
       "raw_source": "Banking & Finance - South China Morning Post"
     },
     {
-      "headline": "China expands internet censorship through regional firewall deployment",
-      "brief": "Beijing has intensified internet controls under the guise of an anti-fraud campaign, with users reporting increased obstacles to accessing overseas websites. The expansion of regional firewalls represents a deepening of China's information control infrastructure, with potential implications for digital communication between China and foreign entities.",
-      "category": "foreign_relations",
-      "severity": "medium",
-      "sources_used": [
-        "Radio Free Asia"
-      ],
-      "original_link": "https://rfa.org/english/china/2026/12/29/china-internet-control-great-firewall/",
-      "published": "Tue, 29 Dec 2026 10:29:55 +0000",
-      "raw_source": "Radio Free Asia"
-    },
-    {
-      "headline": "China's alleged assaults on Tibetan activists at G20 prompt concerns",
-      "brief": "Rights advocates reported assaults on Tibetan activists during G20 meetings, raising questions about China's ability to project influence at international forums. The incidents highlight tensions between economic cooperation with Beijing and human rights concerns among participating nations. The alleged incidents underscore broader concerns about whether collective international responses to China can be maintained when economic interests are prioritized.",
-      "category": "foreign_relations",
-      "severity": "medium",
-      "sources_used": [
-        "Radio Free Asia"
-      ],
-      "original_link": "https://rfa.org/english/tibet/2026/12/21/tibet-g20-transnational-repression-concerns/",
-      "published": "Mon, 21 Dec 2026 20:49:08 +0000",
-      "raw_source": "Radio Free Asia"
-    },
-    {
-      "headline": "Chinese rights lawyer released after detention over church assistance",
-      "brief": "Zhou Shifeng, a prominent Chinese rights lawyer, was freed following detention amid increased restrictions on Christmas church activities. His detention appears linked to legal assistance he provided to a church, indicating continued government pressure on religious organizations and their legal advocates. The incident reflects ongoing tensions between Beijing's regulatory control over religious practice and civil society actors.",
-      "category": "foreign_relations",
-      "severity": "medium",
-      "sources_used": [
-        "Radio Free Asia"
-      ],
-      "original_link": "https://rfa.org/english/china/2026/12/24/china-arrests-lawyer-church-christmas/",
-      "published": "Thu, 24 Dec 2026 20:36:10 +0000",
-      "raw_source": "Radio Free Asia"
-    },
-    {
-      "headline": "China Directs SOEs to Increase Market Stabilization Activities",
-      "brief": "China's state asset watchdog (SASAC) is restructuring performance metrics for state-owned enterprises to incentivize share buybacks and market stabilization efforts. By adjusting assessment criteria to reward market-stabilizing actions and overlook associated negative impacts, Beijing is institutionalizing SOE intervention in stock market support. This signals Beijing's commitment to preventing market volatility through direct state-sector engagement.",
+      "headline": "China Incentivizes SOEs to Support Stock Market Stability",
+      "brief": "China's state asset regulator is encouraging state-owned enterprises to increase share buybacks and stakes while adjusting performance metrics to reward market-stabilizing activities. This policy shift signals government concern about stock market volatility and represents a strategic use of state-controlled entities as tools for economic stabilization, potentially indicating broader market confidence issues.",
       "category": "economy",
       "severity": "medium",
       "sources_used": [
@@ -145,8 +181,20 @@
       "raw_source": "Banking & Finance - South China Morning Post"
     },
     {
-      "headline": "Chinese, Hong Kong stocks suffer worst performance as stimulus fails",
-      "brief": "Mainland Chinese and Hong Kong stock markets declined significantly in 2026, with the CSI 300 Index falling 14 percent and the Hang Seng Index dropping 11 percent, underperforming global markets. The poor performance resulted from Beijing's reluctance to implement large-scale stimulus measures combined with tighter global liquidity conditions that triggered capital outflows. This divergence from stronger U.S. market performance signals investor concerns about China's economic trajectory and policy response.",
+      "headline": "Hong Kong records highest mandatory delistings in three years",
+      "brief": "Hong Kong is experiencing its highest number of mandatory delistings in three years as regulators enforce stricter rules and raise requirements for trading resumption, with further delistings expected into next year. This enforcement wave contrasts sharply with Hong Kong's strong IPO market performance as second-largest globally, while creating headwinds for mainland Chinese firms seeking Hong Kong listings.",
+      "category": "economy",
+      "severity": "medium",
+      "sources_used": [
+        "Banking & Finance - South China Morning Post"
+      ],
+      "original_link": "https://www.scmp.com/business/markets/article/3378825/hong-kong-records-highest-number-mandatory-delistings-3-years-amid-tighter-rules",
+      "published": "Wed, 30 Dec 2026 06:00:08 +0000",
+      "raw_source": "Banking & Finance - South China Morning Post"
+    },
+    {
+      "headline": "China stocks decline sharply as Beijing withholds stimulus measures",
+      "brief": "Mainland Chinese and Hong Kong stock indices fell significantly in 2026, with the CSI 300 declining 14 percent and the Hang Seng dropping 11 percent, underperforming global markets. The decline reflects Beijing's reluctance to implement large-scale stimulus measures combined with tighter global liquidity conditions that triggered capital outflows. This divergence from stronger U.S. market performance suggests potential economic policy concerns and capital flight risks that warrant monitoring.",
       "category": "economy",
       "severity": "medium",
       "sources_used": [
@@ -157,20 +205,32 @@
       "raw_source": "Banking & Finance - South China Morning Post"
     },
     {
-      "headline": "Chinese Foreign Minister Wang Yi Discusses US-China Relations",
-      "brief": "China's Foreign Minister Wang Yi participated in a CSIS Statesmen's Forum webcast to discuss Chinese foreign policy and US-China bilateral relations. The forum provided an opportunity for direct communication on strategic issues between the two powers. Such high-level diplomatic engagements are significant indicators of bilateral dialogue channels and priorities in US-China relations.",
+      "headline": "Laotian villagers protest Chinese mining project over water concerns",
+      "brief": "Hundreds of residents in Laos staged a rare public protest against a Chinese-backed mining operation, citing fears of contaminated water supplies and environmental degradation. The demonstration reflects growing local opposition to Chinese resource extraction projects in Southeast Asia and potential strain on Beijing's relationships with neighboring countries dependent on Chinese investment.",
       "category": "foreign_relations",
       "severity": "medium",
       "sources_used": [
-        "CSIS"
+        "Radio Free Asia"
       ],
-      "original_link": "https://www.csis.org/events/statesmens-forum-wang-yi-minister-foreign-affairs-prc",
-      "published": "Fri, 19 Feb 2016 22:13:26 +0000",
-      "raw_source": "CSIS"
+      "original_link": "https://rfa.org/english/laos/2026/12/23/laos-mining-villagers-protest-china/",
+      "published": "Wed, 23 Dec 2026 18:53:01 +0000",
+      "raw_source": "Radio Free Asia"
     },
     {
-      "headline": "Hong Kong launches AI cybersecurity trials to protect financial sector",
-      "brief": "The Hong Kong Monetary Authority plans to establish a dedicated cybersecurity track within its generative AI sandbox programme in 2027 to test AI-powered defense tools against increasingly sophisticated cyber threats. This initiative reflects growing concerns about cybersecurity vulnerabilities in Hong Kong's financial sector and represents a strategic effort to maintain the competitiveness and resilience of the region's banking infrastructure amid rising digital threats.",
+      "headline": "China-Kazakhstan Transport Corridor Poised for Record Growth in 2027",
+      "brief": "Following negotiations and agreements throughout 2026, the Trans-Caspian International Transport Route is expected to achieve record activity in 2027, strengthening economic and logistical ties between China and Kazakhstan. This development indicates deepening infrastructure integration along China's Belt and Road initiatives in Central Asia. The corridor's expansion could enhance China's trade connectivity to European markets while increasing Beijing's strategic influence in the region.",
+      "category": "economy",
+      "severity": "medium",
+      "sources_used": [
+        "The Diplomat"
+      ],
+      "original_link": "https://thediplomat.com/2026/12/the-middle-corridor-to-further-strengthen-sino-kazakh-relations/",
+      "published": "Thu, 31 Dec 2026 23:28:00 +0900",
+      "raw_source": "The Diplomat"
+    },
+    {
+      "headline": "Hong Kong financial regulator plans AI cybersecurity trials for 2027",
+      "brief": "The Hong Kong Monetary Authority will launch a dedicated cybersecurity track within its generative AI sandbox program next year to test AI-powered defense tools against increasingly sophisticated cyber threats targeting the financial sector. This initiative reflects growing concerns over cybersecurity incidents and aims to strengthen Hong Kong's financial system resilience through practical testing of emerging AI security applications.",
       "category": "economy",
       "severity": "medium",
       "sources_used": [
@@ -181,40 +241,28 @@
       "raw_source": "Banking & Finance - South China Morning Post"
     },
     {
-      "headline": "Hong Kong universities propose advanced tech research for Northern Metropolis",
-      "brief": "Ten Hong Kong higher education institutions have submitted proposals for sites in a planned university town, focusing on 6G networks, AI-powered manufacturing, and semiconductor research. The initiative represents China's effort to establish a regional technology innovation hub and strengthen its competitive position in emerging technologies. All publicly funded universities and major private institutions have participated, indicating coordinated advancement of strategic technology sectors.",
-      "category": "economy",
+      "headline": "Hong Kong faces significant political transition in 2027",
+      "brief": "Hong Kong will hold multiple major political events in 2027, including a chief executive election and district council polls, coinciding with the 30th anniversary of the city's return to Chinese rule. The 1,500-member Election Committee will select the next chief executive in March, marking a pivotal moment for Hong Kong's governance structure. These concurrent political processes may shape the trajectory of Hong Kong's autonomy and governance framework under Beijing's oversight.",
+      "category": "foreign_relations",
       "severity": "medium",
       "sources_used": [
         "Hong Kong - South China Morning Post"
       ],
-      "original_link": "https://www.scmp.com/news/hong-kong/education/article/3379934/least-9-institutions-bid-university-town-sites-hong-kongs-northern-metropolis",
-      "published": "Thu, 31 Dec 2026 08:07:49 +0000",
+      "original_link": "https://www.scmp.com/news/hong-kong/politics/article/3379996/2027-shaping-pivotal-year-hong-kong-politics-5-things-watch",
+      "published": "Fri, 01 Jan 2027 09:00:12 +0000",
       "raw_source": "Hong Kong - South China Morning Post"
     },
     {
-      "headline": "Hong Kong financial regulators face leadership transitions in 2027",
-      "brief": "Eight senior leaders across Hong Kong's financial regulatory bodies, including four CEOs and four chairpeople, will complete their terms in 2027, with some expected to remain and others to step down. This regulatory transition could impact Hong Kong's financial oversight stability and continuity of key regulatory initiatives during a critical period for the financial hub's competitiveness.",
+      "headline": "Hong Kong records 360 million passenger trips in 2026",
+      "brief": "Hong Kong achieved record passenger traffic of over 360 million trips in 2026, with total throughput rising 9 percent year-on-year across all checkpoints. Visitor arrivals from outside mainland China grew 4 percent despite global instability, reaching post-pandemic highs. The data suggests Hong Kong's continued recovery as a regional transportation and tourism hub.",
       "category": "economy",
-      "severity": "medium",
+      "severity": "low",
       "sources_used": [
-        "Banking & Finance - South China Morning Post"
+        "Hong Kong - South China Morning Post"
       ],
-      "original_link": "https://www.scmp.com/business/banking-finance/article/3379820/all-change-hong-kong-faces-upheaval-8-head-regulators-due-finish-terms-2027",
-      "published": "Wed, 30 Dec 2026 23:00:16 +0000",
-      "raw_source": "Banking & Finance - South China Morning Post"
-    },
-    {
-      "headline": "India Refrains from US Condemnation Over Cuba Sovereignty",
-      "brief": "India abstained from condemning US actions regarding Cuba's sovereignty, potentially signaling diplomatic divisions within BRICS and among Global South nations. This position risks isolating India from coalition partners who have historically supported sovereignty-based foreign policy positions, indicating shifting geopolitical alignments within non-aligned movements.",
-      "category": "foreign_relations",
-      "severity": "medium",
-      "sources_used": [
-        "The Diplomat"
-      ],
-      "original_link": "https://thediplomat.com/2026/12/india-avoids-condemning-the-us-for-violating-cubas-sovereignty/",
-      "published": "Wed, 30 Dec 2026 19:04:00 +0900",
-      "raw_source": "The Diplomat"
+      "original_link": "https://www.scmp.com/news/hong-kong/hong-kong-economy/article/3380054/hong-kong-caps-2026-record-360-million-passenger-trips-arrivals-jump-11",
+      "published": "Fri, 01 Jan 2027 08:48:18 +0000",
+      "raw_source": "Hong Kong - South China Morning Post"
     }
   ],
   "deep_dive": {
@@ -233,22 +281,22 @@
     {
       "country": "United States",
       "status": "Tense",
-      "summary": "China-US relations remain strained due to trade tensions, technology competition, geopolitical rivalry, and disagreements over Taiwan and human rights."
+      "summary": "China-US relations remain strained due to trade tensions, technology competition, geopolitical rivalry, and disputes over Taiwan and the South China Sea."
     },
     {
       "country": "Russia",
       "status": "Cooperative",
-      "summary": "China and Russia have strengthened their strategic partnership since Russia's invasion of Ukraine, with enhanced military, energy, and diplomatic coordination."
+      "summary": "China and Russia maintain a strategic partnership with deepening economic and military ties, though China maintains careful distance from Russia's Ukraine conflict."
     },
     {
       "country": "European Union",
       "status": "Neutral",
-      "summary": "China-EU relations are mixed, balancing economic interdependence with growing security concerns over technology, human rights, and geopolitical alignment."
+      "summary": "EU-China relations are pragmatically mixed, balancing economic interdependence with growing concerns over human rights, technology standards, and strategic autonomy."
     },
     {
       "country": "Taiwan",
       "status": "Hostile",
-      "summary": "China maintains a hostile stance toward Taiwan, increasing military pressure and threatening the status quo while rejecting Taiwan's democratic governance."
+      "summary": "China maintains a hostile posture toward Taiwan's elected government, viewing it as a breakaway province and refusing to renounce the use of force for unification."
     },
     {
       "country": "Japan",
@@ -258,27 +306,27 @@
     {
       "country": "India",
       "status": "Tense",
-      "summary": "China-India relations are strained following their 2020 border clash in Ladakh and ongoing territorial disputes, with military tensions persisting along the LAC."
+      "summary": "China-India relations are strained following border clashes in 2020 and ongoing territorial disputes along their Himalayan frontier, coupled with strategic rivalry."
     },
     {
       "country": "Saudi Arabia",
       "status": "Cooperative",
-      "summary": "China and Saudi Arabia maintain cooperative relations centered on energy trade, investment, and strategic partnership within the broader Middle East region."
+      "summary": "China maintains cooperative relations with Saudi Arabia, centered on oil trade, infrastructure investment under Belt and Road Initiative, and regional diplomatic engagement."
     },
     {
       "country": "Philippines",
       "status": "Neutral",
-      "summary": "China-Philippines relations fluctuate between cooperation on economic issues and tensions over South China Sea territorial disputes and maritime incidents."
+      "summary": "China-Philippines relations fluctuate between cooperation on economic issues and tension over South China Sea territorial claims and fishing rights disputes."
     },
     {
       "country": "Brazil",
-      "status": "Neutral",
-      "summary": "China-Brazil relations are pragmatically cooperative on trade and investment while maintaining political distance on global governance issues."
+      "status": "Cooperative",
+      "summary": "China-Brazil relations are cooperative, anchored by significant trade volumes, investment in natural resources, and participation in multilateral forums like BRICS."
     },
     {
       "country": "Australia",
       "status": "Tense",
-      "summary": "China-Australia relations remain tense following Australia's security concerns, trade disputes, and alignment with US-led Indo-Pacific strategies."
+      "summary": "China-Australia relations remain tense following Australia's 2020 call for an independent COVID-19 investigation and concerns over foreign interference and technology security."
     }
   ]
 }
